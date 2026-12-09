@@ -1,0 +1,21 @@
+# PHPStan for the APEX Corporate sub-theme. No baseline: a baseline shipped
+# with a release is a list of problems a contributor is told to ignore. A
+# suppression, if one is ever needed, goes in `ignoreErrors` with its reason.
+#
+# tests/ is excluded because the test class extends
+# `Drupal\Tests\apex_theme\Functional\SubThemeRenderTestBase`, which lives
+# in the apex_theme project. Analyzed alone, this package cannot resolve it
+# and every inherited method is reported as undefined. Needs checking: whether
+# the exclusion is still required on drupal.org, where apex_theme is installed
+# as a dependency.
+parameters:
+  level: 6
+  paths:
+    - .
+  excludePaths:
+    - '*/node_modules/*'
+    - 'tests/*'
+  # `.theme` is not a PHP extension PHPStan knows by default.
+  fileExtensions:
+    - php
+    - theme

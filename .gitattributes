@@ -1,0 +1,8 @@
+# Keep development files out of the release tarball that drupal.org builds
+# from a tag. `export-ignore` affects only that tarball; the files stay in git.
+#
+# `tests/`, phpcs.xml, phpstan.neon and .gitlab-ci.yml are deliberately not
+# ignored: drupal.org runs the tests and looks for the other three at the
+# project root.
+/.gitattributes    export-ignore
+/.DS_Store         export-ignore

@@ -1,0 +1,21 @@
+# Config schema for the APEX Corporate theme.
+#
+# A theme's `<theme>.settings` object gets no schema unless the theme declares
+# one: core has no `*.settings` wildcard, since
+# TypedConfigManager::getFallbackName() replaces only the last segment and
+# determineType() then returns `undefined`
+# (core/lib/Drupal/Core/Config/TypedConfigManager.php:245-252). Core's olivero,
+# claro, stark and default_admin each declare theirs.
+#
+# `type: apex_theme.settings`, not `theme_settings`: once a builder saves the
+# theme-settings form, this object holds the same key set as apex_theme's
+# (every `apex_<module>.theme_settings` fragment that
+# ApexConfigSchemaInfo::configSchemaInfoAlter() merges into the base), so the
+# ~237 APEX keys stay declared in one place. `theme_settings` alone would
+# leave every APEX key without a schema.
+#
+# Add keys below only if they belong to this vertical alone; a shared key
+# belongs in its owning module's fragment.
+apex_corporate.settings:
+  type: apex_theme.settings
+  label: 'APEX Corporate theme settings'

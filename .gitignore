@@ -1,1 +1,38 @@
+# Files that must never enter this project's drupal.org repository.
+#
+# .gitattributes controls what the release tarball leaves out. This file
+# controls what stays on disk but out of the repository. A tracked file is
+# never untracked by an entry here.
+
+# --- OS and editor noise -----------------------------------------------------
 .DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# --- Dependencies, installed rather than committed ---------------------------
+/vendor/
+/node_modules/
+composer.lock
+package-lock.json
+
+# --- Tooling caches ----------------------------------------------------------
+.phpunit.result.cache
+.phpcs.cache
+.stylelintcache
+.eslintcache
+.twig-cs-fixer.cache
+
+# --- Build output ------------------------------------------------------------
+/dist/
+/build/
+
+# --- Local assistant working files -------------------------------------------
+.claude/
+
+# --- Python caches left by local scripts (added 2026-12-09) -----------------
+__pycache__/
+*.pyc

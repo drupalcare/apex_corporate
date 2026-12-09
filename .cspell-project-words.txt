@@ -1,0 +1,12 @@
+# cspell dictionary for this theme.
+#
+# Each APEX theme is its own drupal.org project, and the cspell job there reads
+# this file from the project root, so a copy per theme is intended.
+#
+# Add real words and APEX machine names only. American English is the house
+# style, so a British spelling is a misspelling to correct, not a word to add.
+loginoverlay
+mainnavigation
+searchoverlay
+socialicons
+useraccountmenu

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Coding standard for APEX Corporate: Drupal and DrupalPractice. Every path
+  resolves from inside this folder, so the file works the same in a
+  drupal.org release and in a checkout.
+
+  - `extensions` is limited to PHP files; CSS and JavaScript have their own
+    checks.
+  - Line length is not checked in tests and Markdown files, as in Drupal core's
+    own ruleset.
+  - The @author tag is allowed.
+  - `ValidFunctionName` strict mode is off. Strict mode rejects two adjacent
+    capitals, so a test named testRendersACard would fail; with it off,
+    snake_case method names are still flagged.
+-->
+<ruleset name="APEX Corporate">
+  <description>APEX Corporate sub-theme coding standards - Drupal + DrupalPractice.</description>
+
+  <file>.</file>
+
+  <arg name="extensions" value="php,module,inc,install,test,profile,theme"/>
+
+  <exclude-pattern>*/node_modules/*</exclude-pattern>
+
+  <rule ref="Drupal"/>
+  <rule ref="DrupalPractice"/>
+
+  <rule ref="Drupal.Commenting.DocComment.AuthorTag">
+    <severity>0</severity>
+  </rule>
+  <rule ref="DrupalPractice.Commenting.AuthorTag">
+    <severity>0</severity>
+  </rule>
+
+  <rule ref="Drupal.Files.LineLength.TooLong">
+    <exclude-pattern>*.md</exclude-pattern>
+    <exclude-pattern>*/tests/*</exclude-pattern>
+  </rule>
+
+  <rule ref="Drupal.NamingConventions.ValidFunctionName">
+    <properties>
+      <property name="strict" value="false"/>
+    </properties>
+  </rule>
+</ruleset>
