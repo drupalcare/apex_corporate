@@ -1,0 +1,53 @@
+/**
+ * @file
+ * APEX Corporate: the footer columns (logo, headings, social links), layout and type only.
+ *
+ * Source: the approved mockup, mockups/view/corporate/v001/home.html (.ft).
+ * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
+ * Verdicts (CSS-10): SUB, Corporate's own look; APEX has no setting for the footer
+ * logo size or the heading style. The footer menu's three columns need an APEX menu
+ * type that shows every level open (BLOCKERS.md); the "This site" lines' icon size
+ * is a Paragraphs Bundles field, never CSS (the icon list replaces them).
+ */
+
+@layer apex.subtheme {
+  /* The footer logo: 58px wide (36px high) from the left, as in the mockup; the box is sized, as PB draws the drawing at its box's full width. */
+  .hx-sc-footer-block-block-footer-first-one .pb-svg--art {
+    inline-size: calc(var(--apex-px48) + var(--apex-px10));
+  }
+
+  .hx-sc-footer-block-block-footer-first-one .pb-image__inner {
+    justify-content: flex-start;
+  }
+
+  /* The name under it: bold, as the mockup's brand line. */
+  .hx-sc-footer-block-block-footer-first-one :where(p:first-child a) {
+    font-weight: var(--apex-font-semibold);
+    text-decoration-line: none;
+  }
+
+  /* Column headings: the APEX base text size (16px), medium, capitals with 0.07em between letters, 12px above the lines, as in the mockup. */
+  :where(.hx-sc-footer-block-block-footer-second-one, .hx-sc-footer-block-block-nav-footer-one) h2 {
+    margin: 0 0 var(--apex-px12);
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    font-family: inherit;
+    font-size: var(--apex-text-base);
+    font-weight: var(--apex-font-medium);
+  }
+
+  /* Social links: small icons beside their underlined names, side by side, as in the mockup. */
+  .hx-sc-social-links .apex-social__list {
+    justify-content: flex-start;
+    gap: var(--apex-px24);
+  }
+
+  .hx-sc-social-links .apex-social__icon {
+    inline-size: var(--apex-px16);
+    block-size: var(--apex-px16);
+  }
+
+  .hx-sc-social-links .apex-social__label {
+    text-decoration-line: underline;
+  }
+}

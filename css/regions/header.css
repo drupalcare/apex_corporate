@@ -1,0 +1,33 @@
+/**
+ * @file
+ * APEX Corporate: the header region (logo and site name), layout and type only.
+ *
+ * Source: the approved mockup, mockups/view/corporate/v001/home.html (.hd, .brand).
+ * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
+ * Verdicts (CSS-10): SUB, Corporate's own look; APEX has no setting for the logo
+ * size or the branding gap. The sticky header is the APEX setting
+ * style__header_sticky_on, written by mockup-to-spec.py. The mockup's 1px line
+ * under the header is not drawn: it would style the region box (CSS-28) and
+ * APEX has no header border setting (BLOCKERS.md).
+ */
+
+@layer apex.subtheme {
+  /* Logo 36px high, as in the mockup. */
+  .hx-sc-site-logo .apex-branding__logo-svg > :where(svg) {
+    inline-size: auto;
+    block-size: calc(var(--apex-px32) + var(--apex-px4));
+  }
+
+  .hx-sc-site-logo .apex-branding__wrapper {
+    align-items: center;
+    gap: var(--apex-px10);
+  }
+
+  /* The site name: the heading font (APEX's site-name list holds display faces only), semibold, slightly tight, no heading margin in the bar. */
+  .hx-sc-site-logo .site-name {
+    margin: 0;
+    letter-spacing: -0.02em;
+    font-family: var(--apex-font-heading, inherit);
+    font-weight: var(--apex-font-semibold);
+  }
+}
