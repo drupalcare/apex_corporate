@@ -1,0 +1,21 @@
+/**
+ * @file
+ * APEX Corporate: the footer brand name beside the logo.
+ *
+ * The name is a link in a Paragraphs Bundles text paragraph, and Paragraphs
+ * Bundles resets its links outside any cascade layer, so this override lives
+ * here, also outside a layer, naming the PB class (CSS-88 exception).
+ * Layout (logo and name in one row): css/regions/footer.css.
+ * Source: mockups/view/corporate/v001/home.html (.site-name: 600 1.375rem/1,
+ * heading font, -0.02em).
+ * Color: css/scheme/apex_corporate-scheme.css.
+ */
+
+.hx-sc-footer-block-block-footer-first-one .paragraphs-bundles p:first-child a[href] {
+  letter-spacing: -0.02em;
+  text-decoration-line: none;
+  font-family: var(--apex-font-heading, inherit);
+  font-size: var(--apex-text-lg);
+  font-weight: var(--apex-font-semibold);
+  line-height: var(--apex-leading-none);
+}

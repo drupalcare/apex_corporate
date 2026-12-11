@@ -22,4 +22,18 @@
     border-style: solid;
     font-weight: var(--apex-font-semibold);
   }
+
+  /* "Contact": a filled button with no underline, as in the mockup (colors: css/scheme/apex_corporate-scheme.css). */
+  .hx-sc-main-menu .hx-sc-menu-call {
+    border-block-end-width: 0;
+    border-radius: var(--apex-px2) 0 0 var(--apex-px2);
+  }
+
+  /* Its dropdown arrow joins the button, split by a thin light line, as in the mockup. */
+  .hx-sc-main-menu .hx-sc-menu-call + .apex-menu__toggler {
+    align-self: stretch;
+    border-width: 0 0 0 var(--apex-border-thin);
+    border-style: solid;
+    border-radius: 0 var(--apex-px2) var(--apex-px2) 0;
+  }
 }

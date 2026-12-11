@@ -16,3 +16,21 @@
 .hx-sc-main-menu :where(.is-active > .apex-menu__link) {
   border-color: transparent transparent var(--apex-scheme-accent);
 }
+
+/* "Contact" in the main menu: the region's button colors, as the mockup's filled button. */
+.hx-sc-main-menu .hx-sc-menu-call,
+.hx-sc-main-menu .hx-sc-menu-call + .apex-menu__toggler {
+  color: var(--r-button-text);
+  border-color: var(--r-button-text);
+  background-color: var(--r-button-background);
+}
+
+.hx-sc-main-menu .hx-sc-menu-call:hover {
+  color: var(--r-button-text-hover);
+  background-color: var(--r-button-background-hover);
+}
+
+/* Footer brand name (css/pb/footer-brand.css sets its size): the footer's heading color, as in the mockup. */
+.hx-sc-footer-block-block-footer-first-one .paragraphs-bundles p:first-child a[href] {
+  color: var(--r-heading);
+}
