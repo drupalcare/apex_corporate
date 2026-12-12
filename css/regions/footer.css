@@ -21,10 +21,22 @@
     justify-content: flex-start;
   }
 
-  /* The name under it: bold, as the mockup's brand line. */
-  .hx-sc-footer-block-block-footer-first-one :where(p:first-child a) {
-    font-weight: var(--apex-font-semibold);
-    text-decoration-line: none;
+  /* The logo and the name in one row, the name 12px after the 58px logo and centred on its 36px height, the text below
+     it, as in the mockup: the logo and the text paragraphs share one grid cell, and the name line is set in past the logo. */
+  .hx-sc-footer-block-block-footer-first-one {
+    display: grid;
+  }
+
+  .hx-sc-footer-block-block-footer-first-one > :where(*) {
+    grid-area: 1 / 1;
+  }
+
+  .hx-sc-footer-block-block-footer-first-one :where(p:first-child) {
+    display: flex;
+    align-items: center;
+    min-block-size: calc(var(--apex-px32) + var(--apex-px4));
+    margin-block-start: 0;
+    margin-inline-start: calc(var(--apex-px48) + var(--apex-px10) + var(--apex-px12));
   }
 
   /* Column headings: the APEX base text size (16px), medium, capitals with 0.07em between letters, 12px above the lines, as in the mockup. */
@@ -41,6 +53,7 @@
   .hx-sc-social-links .apex-social__list {
     justify-content: flex-start;
     gap: var(--apex-px24);
+    padding-inline: 0;
   }
 
   .hx-sc-social-links .apex-social__icon {

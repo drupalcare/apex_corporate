@@ -5,6 +5,7 @@ global:
       css/regions/main-menu.css: {}
       css/regions/footer.css: {}
       css/pb/highlight-alert.css: {}
+      css/pb/footer-brand.css: {}
   dependencies:
     - apex_theme/global
 
