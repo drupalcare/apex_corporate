@@ -12,7 +12,7 @@ php: 8.3
 
 libraries:
   - apex_corporate/global
-  - apex_corporate/reading_progress
+  - apex_corporate/link_labels
   - apex_corporate/scheme
 
 # The 28 regions of apex_theme, declared again because Drupal does not

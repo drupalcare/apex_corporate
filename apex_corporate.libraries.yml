@@ -19,14 +19,15 @@ scheme:
   dependencies:
     - apex_corporate/global
 
-# Reading progress bar on insight articles (feature CO2).
-reading_progress:
+# Labels on links that leave the site or open a file, email or phone (feature CO1); stands aside when the External Links module is active.
+link_labels:
   css:
     component:
-      css/components/reading-progress.css: {}
+      css/components/link-labels.css: {}
   js:
-    js/reading-progress.js: {}
+    js/link-labels.js: {}
   dependencies:
     - core/drupal
+    - core/drupalSettings
     - core/once
     - apex_corporate/global

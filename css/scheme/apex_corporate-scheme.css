@@ -34,8 +34,3 @@
 .hx-sc-footer-block-block-footer-first-one .paragraphs-bundles p:first-child a[href] {
   color: var(--r-heading);
 }
-
-/* Reading progress bar (css/components/reading-progress.css sets its size): the scheme's accent. */
-.apex-corporate-progress {
-  background-color: var(--apex-scheme-accent);
-}
