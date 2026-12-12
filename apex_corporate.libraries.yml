@@ -18,3 +18,15 @@ scheme:
       css/scheme/apex_corporate-scheme.css: {}
   dependencies:
     - apex_corporate/global
+
+# Reading progress bar on insight articles (feature CO2).
+reading_progress:
+  css:
+    component:
+      css/components/reading-progress.css: {}
+  js:
+    js/reading-progress.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - apex_corporate/global
