@@ -1,18 +1,41 @@
 /**
  * @file
- * APEX Corporate: the footer columns (logo, headings, social links), layout and type only.
+ * APEX Corporate: the footer columns, the footer menu, "This site" and the copyright line, layout and type only.
  *
- * Source: the approved mockup, mockups/view/corporate/v001/home.html (.ft).
+ * Source: the approved mockup, mockups/view/corporate/v001/home.html (.ft, .ft-top, .soc, .nf, .fm, .cr).
  * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
  * Verdicts (CSS-10): SUB, Corporate's own look; APEX has no setting for the footer
- * logo size, the heading style or blocks in columns inside the footer navigation
- * region. The footer menu is one menu block per heading (footer-menu-split.php),
- * so every column shows its links open; the "This site" lines' icon size is a
- * Paragraphs Bundles field, never CSS.
+ * logo size, the heading style, the column grid of the footer menu or the footer text size.
+ * The text of the Paragraphs Bundles blocks (headings, icon rows, paragraphs) is in css/pb/footer-brand.css,
+ * outside any layer, because Paragraphs Bundles styles it outside any layer.
  */
 
 @layer apex.subtheme {
-  /* The footer logo: 58px wide (36px high) from the left, as in the mockup; the box is sized, as PB draws the drawing at its box's full width. */
+  /* Footer text: 17px as in the mockup, also on phones (APEX's base size shrinks there). */
+  :where(.apex-footer, .apex-nav-footer) {
+    --apex-text-base: 1.0625rem;
+
+    font-size: 1.0625rem;
+  }
+
+  /* Copyright text: 16px as in the mockup, also on phones. */
+  :where(.apex-copyright) {
+    --apex-text-base: 1rem;
+
+    font-size: 1rem;
+  }
+
+  /* The two footer columns: 44px above and 32px below the columns, none inside each column, as in the mockup (.ft-top). */
+  .apex-footer__inner {
+    padding-block: calc(var(--apex-px32) + var(--apex-px12)) var(--apex-px32);
+    gap: calc(var(--apex-px24) + var(--apex-px4));
+  }
+
+  .apex-footer__slot-inner {
+    padding-block: 0;
+  }
+
+  /* The logo: 58px wide (36px high) from the left, as in the mockup; the box is sized, as PB draws the drawing at its box's full width. */
   .hx-sc-footer-block-block-footer-first-one .pb-svg--art {
     inline-size: calc(var(--apex-px48) + var(--apex-px10));
   }
@@ -21,7 +44,7 @@
     justify-content: flex-start;
   }
 
-  /* The logo and the name in one row, the name 12px after the 58px logo and centred on its 36px height, the text below
+  /* The logo and the name in one row, the name 12px after the 58px logo and centered on its 36px height, the text below
      it, as in the mockup: the logo and the text paragraphs share one grid cell, and the name line is set in past the logo. */
   .hx-sc-footer-block-block-footer-first-one {
     display: grid;
@@ -39,47 +62,174 @@
     margin-inline-start: calc(var(--apex-px48) + var(--apex-px10) + var(--apex-px12));
   }
 
-  /* Column headings: the APEX base text size (16px), medium, capitals with 0.07em between letters, 12px above the lines, as in the mockup. */
-  :where(.hx-sc-footer-block-block-footer-second-one, .hx-sc-footer-block-block-nav-footer-one, [id^="block-apex-corporate-footer-"]) h2 {
-    margin: 0 0 var(--apex-px12);
-    letter-spacing: 0.07em;
-    text-transform: uppercase;
-    font-family: inherit;
-    font-size: var(--apex-text-base);
-    font-weight: var(--apex-font-medium);
+  /* Social links: 18px icons beside their underlined names, 24px between, 42px rows, 14px under the text, as in the mockup. */
+  .hx-sc-social-links {
+    margin-block: calc(var(--apex-px12) + var(--apex-px2)) 0;
   }
 
-  /* Social links: small icons beside their underlined names, side by side, as in the mockup. */
   .hx-sc-social-links .apex-social__list {
     justify-content: flex-start;
     gap: var(--apex-px24);
-    padding-inline: 0;
+    padding: 0;
+  }
+
+  .hx-sc-social-links .apex-social__link {
+    gap: var(--apex-px8);
+    padding: 0;
+    min-block-size: calc(var(--apex-px32) + var(--apex-px10));
   }
 
   .hx-sc-social-links .apex-social__icon {
-    inline-size: var(--apex-px16);
-    block-size: var(--apex-px16);
+    inline-size: calc(var(--apex-px16) + var(--apex-px2));
+    block-size: calc(var(--apex-px16) + var(--apex-px2));
   }
 
   .hx-sc-social-links .apex-social__label {
+    font-size: inherit;
     text-decoration-line: underline;
   }
 
-  /* The footer menus and "This site": four columns side by side, one under another on narrow screens, as in the mockup. */
-  .apex-region--nav-footer:has(> [id^="block-apex-corporate-footer-"]) {
+  /* The footer menu and "This site": a line above each, 28px above and below, as in the mockup. */
+  .apex-region--nav-footer {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
-    gap: var(--apex-container-gap);
-  }
-
-  /* Footer menus: one link per line, 36px lines, the icon before its words, as in the mockup. */
-  :where([id^="block-apex-corporate-footer-"]) .apex-menu__menubar {
-    flex-direction: column;
-    align-items: flex-start;
     gap: 0;
   }
 
-  :where([id^="block-apex-corporate-footer-"]) .apex-menu__link {
-    min-block-size: calc(var(--apex-px32) + var(--apex-px4));
+  .apex-nav-footer__inner {
+    padding-block: 0;
+  }
+
+  .apex-region--nav-footer > * {
+    padding-block: calc(var(--apex-px24) + var(--apex-px4));
+    border-block-start: var(--apex-border-thin) solid var(--r-border);
+  }
+
+  /* The menu columns: the three headings side by side with 24px between, as in the mockup; the lists are always open. */
+  .hx-sc-menu .apex-menu__menubar {
+    display: grid;
+    gap: calc(var(--apex-px24) + var(--apex-px4)) var(--apex-px24);
+  }
+
+  .hx-sc-menu .apex-menu__item--menubar {
+    display: block;
+  }
+
+  /* The column heading: capitals, 0.07em between letters, 8px above the links, no arrow, as in the mockup (16px, medium). */
+  .hx-sc-menu .apex-menu__toggler--parent {
+    display: block;
+    inline-size: auto;
+    min-block-size: 0;
+    margin-block-end: var(--apex-px8);
+    padding: 0;
+    text-align: start;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    pointer-events: none;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: var(--apex-font-medium);
+    line-height: 1.4;
+  }
+
+  .hx-sc-menu .apex-menu__toggler-icon {
+    display: none;
+  }
+
+  /* The words inside the heading and the links take the sizes above (their spans carry APEX's own). */
+  .hx-sc-menu .apex-menu__toggler--parent > span,
+  .hx-sc-menu .apex-menu__submenu .apex-menu__link > span {
+    font-size: inherit;
+    line-height: inherit;
+  }
+
+  /* Footer links: one per line, 36px rows, the 18px icon 8px before its words, as in the mockup. */
+  .hx-sc-menu .apex-menu__submenu {
+    position: static;
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+  }
+
+  .hx-sc-menu .apex-menu__submenu .apex-menu__link {
+    gap: var(--apex-px8);
+    min-block-size: 0;
+    padding: 7px 0;
+    line-height: 1.3;
+  }
+
+  .hx-sc-menu .apex-menu__icon {
+    inline-size: calc(var(--apex-px16) + var(--apex-px2));
+    block-size: calc(var(--apex-px16) + var(--apex-px2));
+    margin-inline-end: 0;
+  }
+
+  /* The copyright line: 18px above and below, the credit pushed to the right, as in the mockup. */
+  .apex-copyright__inner {
+    padding-block: calc(var(--apex-px16) + var(--apex-px2));
+  }
+
+  .hx-sc-copyright .apex-copyright-block__primary {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: var(--apex-px8) var(--apex-px32);
+    line-height: 1.55;
+  }
+
+  .hx-sc-copyright .apex-copyright-block__primary-right {
+    margin-inline-start: auto;
+    text-align: end;
+  }
+
+  .hx-sc-copyright .apex-copyright-block {
+    font-size: 1rem;
+  }
+
+  .hx-sc-copyright :where(a, span) {
+    font-size: inherit;
+  }
+
+  @media (min-width: 48rem) {
+    /* Two footer columns side by side, 48px apart, as in the mockup. */
+    .apex-footer__inner {
+      gap: var(--apex-px48);
+    }
+
+    /* The menu three columns wide next to "This site", which is set in 20px, as in the mockup. */
+    .apex-region--nav-footer {
+      grid-template-columns: 3fr 1fr;
+    }
+
+    .apex-region--nav-footer > * {
+      padding-block-end: calc(var(--apex-px32) + var(--apex-px8));
+    }
+
+    .apex-region--nav-footer > .hx-sc-footer-block-block-nav-footer-one {
+      padding-inline-start: calc(var(--apex-px16) + var(--apex-px4));
+    }
+
+    .hx-sc-menu .apex-menu__menubar {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  /* Phone: the copyright line from the left, then the designer credit on one line at the right, 8px under it, as in the mockup (its copyright row wraps; the second part is right-aligned). */
+  @media (max-width: 47.99rem) {
+    .hx-sc-copyright .apex-copyright-block {
+      text-align: start;
+    }
+
+    .hx-sc-copyright .apex-copyright-block__primary {
+      gap: var(--apex-px8);
+    }
+
+    .hx-sc-copyright .apex-copyright-block__primary-right {
+      display: block;
+      text-align: end;
+    }
+
+    .hx-sc-copyright .apex-copyright-block__primary-right > span {
+      display: inline;
+    }
   }
 }

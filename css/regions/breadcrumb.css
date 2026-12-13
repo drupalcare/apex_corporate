@@ -1,0 +1,33 @@
+/**
+ * @file
+ * APEX Corporate: the breadcrumb row on inner pages, layout and type only.
+ * Values from the mockup's own breadcrumb rules (hatchout_eggs/mockups/sites/c/corporate/_work, every inner page).
+ */
+
+@layer apex.subtheme {
+  /* No lines above or below, 16px text, 44px link rows, 20px separators, as in the mockup. */
+  .apex-breadcrumb {
+    border-block: 0;
+  }
+
+  .apex-breadcrumb .apex-breadcrumb__nav {
+    --apex-breadcrumb-font-size: 1rem;
+    --apex-text-2xs: 1rem;
+  }
+
+  .apex-breadcrumb .apex-breadcrumb__menu a {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: calc(var(--apex-px48) - var(--apex-px4));
+  }
+
+  .apex-breadcrumb .apex-breadcrumb__sep {
+    inline-size: var(--apex-px20);
+    block-size: var(--apex-px20);
+  }
+
+  /* The row is as tall as its links: no padding above or below, as in the mockup. */
+  .apex-breadcrumb > .apex-container__inner {
+    padding-block: 0;
+  }
+}

@@ -113,8 +113,9 @@
 
 /* Section headings: 26 to 36px at weight 600, in the heading role (mockup h2 and h1, h2, h3 rule).
    Beats paragraphs_bundles/css/paragraphs-bundles-custom.css:119, which sets the color to inherit
-   for every heading inside .pb-ui-inner (0,2,0), so the role is read here (0,3,1). */
-.hx-pg-home .paragraphs-bundles .pb-ui-inner h2 {
+   for every heading inside .pb-ui-inner (0,2,0), so the role is read here (0,4,1). Main region only: the footer
+   headings keep their own size (css/pb/footer-brand.css). */
+.hx-pg-home .apex-main .paragraphs-bundles .pb-ui-inner h2 {
   letter-spacing: -0.02em;
   color: var(--r-heading);
   font-size: clamp(1.625rem, 1.3rem + 1.2vw, 2.25rem);

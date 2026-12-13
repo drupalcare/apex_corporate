@@ -64,7 +64,11 @@
   --r-heading: var(--apex-scheme-ink-light);
   --r-link: var(--apex-scheme-ink-light);
   --r-link-hover: var(--apex-scheme-ink-light);
-  --r-border: color-mix(in sRGB, var(--apex-scheme-ink-light) 35%, var(--apex-scheme-primary));
+  --r-border: #5b8ca0;
+  --r-button-background: var(--apex-scheme-ink-light);
+  --r-button-text: var(--apex-scheme-primary);
+  --r-button-background-hover: #e3eef1;
+  --r-button-text-hover: var(--apex-scheme-primary);
 
   color: var(--r-text);
   background-color: var(--r-background);
@@ -76,9 +80,20 @@
   --r-heading: var(--apex-scheme-ink-light);
   --r-link: var(--apex-scheme-ink-light);
   --r-link-hover: var(--apex-scheme-ink-light);
-  --r-border: color-mix(in sRGB, var(--apex-scheme-ink-light) 45%, var(--apex-scheme-secondary));
+  --r-border: #8fbcbd;
+  --r-button-background: var(--apex-scheme-ink-light);
+  --r-button-text: var(--apex-scheme-primary);
+  --r-button-background-hover: #e3eef1;
+  --r-button-text-hover: var(--apex-scheme-primary);
 
   color: var(--r-text);
+  background-color: var(--r-background);
+}
+
+/* Home page ground: the mockup's #f6f8fa (palette.md, :root above), as the content region's own role. */
+.hx-pg-home .apex-region--content {
+  --r-background: #f6f8fa;
+
   background-color: var(--r-background);
 }
 
