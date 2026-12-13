@@ -30,7 +30,26 @@
   background-color: var(--r-button-background-hover);
 }
 
+/* "Contact": its icon and label take the button's text color, not the menu's. */
+.hx-sc-menu-call :where(.apex-menu__icon, .apex-menu__url-title--enabled) {
+  color: inherit;
+}
+
+/* The search button: no ground, the region's line and heading color, as in the mockup. */
+.apex-overlay-search__trigger--open > button {
+  color: var(--r-heading);
+  border-color: var(--r-border);
+  background-color: transparent;
+}
+
 /* Footer brand name (css/pb/footer-brand.css sets its size): the footer's heading color, as in the mockup. */
 .hx-sc-footer-block-block-footer-first-one .paragraphs-bundles p:first-child a[href] {
   color: var(--r-heading);
+}
+
+/* The open phone menu drops under the header (css/regions/main-menu.css), so it carries the header's own ground. */
+@media (max-width: 61.9988rem) {
+  .hx-sc-main-menu .apex-menu__responsive {
+    background-color: var(--r-background);
+  }
 }

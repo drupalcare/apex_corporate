@@ -9,17 +9,25 @@
  */
 
 @layer apex.subtheme {
-  /* 12px between items, as in the mockup (13px there; 12 is the nearest token, CSS-36). */
+  /* No inline padding on the links and 12px between items, as in the mockup (13px there; 12 is the nearest token, CSS-36). */
   .hx-sc-main-menu {
+    --apex-menu-padding-inline: 0;
+    --apex-menu-gap: var(--apex-px12);
+
     /* The dropdown arrow sits right after its label, small, as in the mockup (24px button, 16px arrow). */
     --apex-menu-toggler-size: var(--apex-px24);
     --apex-menu-toggler-icon-size: var(--apex-px16);
   }
 
-  /* Semibold labels and an underline on the current page, as in the mockup (2px). Its color: css/scheme/apex_corporate-scheme.css. */
+  /* Medium labels, semibold with an underline on the current page, as in the mockup (2px). Its color: css/scheme/apex_corporate-scheme.css. */
   .hx-sc-main-menu .apex-menu__link {
     border-width: 0 0 var(--apex-px2);
     border-style: solid;
+    font-weight: var(--apex-font-medium);
+  }
+
+  .hx-sc-main-menu [aria-current="page"],
+  .hx-sc-main-menu :where(.is-active > .apex-menu__link) {
     font-weight: var(--apex-font-semibold);
   }
 
@@ -27,6 +35,9 @@
   .hx-sc-main-menu .hx-sc-menu-call {
     border-block-end-width: 0;
     border-radius: var(--apex-px2) 0 0 var(--apex-px2);
+    padding-block: var(--apex-px10);
+    padding-inline: var(--apex-px14);
+    min-block-size: calc(var(--apex-px32) + var(--apex-px12));
   }
 
   /* Its dropdown arrow joins the button, split by a thin light line, as in the mockup. */
@@ -35,5 +46,38 @@
     border-width: 0 0 0 var(--apex-border-thin);
     border-style: solid;
     border-radius: 0 var(--apex-px2) var(--apex-px2) 0;
+  }
+
+  /* Below the fold (APEX's 992 menu breakpoint) the menu button stays in the header row, as in the mockup (62px
+   * "Menu"); the open list drops under the header at full width. The mockup puts search before the button; APEX's
+   * header layout CSS (outside any CSS layer, apex_layout) fixes the order brand, menu, utilities, so the two are swapped. APEX puts the whole
+   * nav on its own row (apex_menu breakpoints/standard/apex-menu-standard-992.css:138) and stretches the button
+   * (apex_theme css/base/apex-svg-toggle.css:21). */
+  @media (max-width: 61.9988rem) {
+    .apex-header__inner {
+      position: relative;
+      z-index: var(--apex-z-dropdown);
+    }
+
+    .apex-header__inner > .hx-sc-main-menu {
+      position: static;
+      inline-size: auto;
+    }
+
+    .hx-sc-main-menu .apex-menu__inner {
+      position: static;
+    }
+
+    .hx-sc-main-menu .apex-menu__mobile,
+    .hx-sc-main-menu .mobile-menubar-toggler-button {
+      inline-size: auto;
+    }
+
+    .hx-sc-main-menu .apex-menu__responsive {
+      position: absolute;
+      inset-block-start: 100%;
+      inset-inline: 0;
+      z-index: var(--apex-menu-z-base);
+    }
   }
 }
