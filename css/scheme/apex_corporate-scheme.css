@@ -1,3 +1,4 @@
+/* cspell:ignore vvja vvjb */
 /**
  * @file
  * APEX Corporate: color declarations of the theme's own CSS (website rule CSS-87).
@@ -52,4 +53,71 @@
   .hx-sc-main-menu .apex-menu__responsive {
     background-color: var(--r-background);
   }
+}
+
+/* Home page sections (css/pb/sections.css sets their size and spacing): the mockup's band roles,
+   taken from the scheme's own seeds. */
+.hx-sc-prose-simple:has(+ .hx-sc-rows-vvjb-ledger),
+.hx-sc-rows-vvjb-ledger {
+  --r-background: var(--apex-scheme-primary);
+  --r-text: var(--apex-scheme-ink-light);
+  --r-heading: var(--apex-scheme-ink-light);
+  --r-link: var(--apex-scheme-ink-light);
+  --r-link-hover: var(--apex-scheme-ink-light);
+  --r-border: color-mix(in sRGB, var(--apex-scheme-ink-light) 35%, var(--apex-scheme-primary));
+
+  color: var(--r-text);
+  background-color: var(--r-background);
+}
+
+.hx-sc-features-two-columns-signup {
+  --r-background: var(--apex-scheme-secondary);
+  --r-text: var(--apex-scheme-ink-light);
+  --r-heading: var(--apex-scheme-ink-light);
+  --r-link: var(--apex-scheme-ink-light);
+  --r-link-hover: var(--apex-scheme-ink-light);
+  --r-border: color-mix(in sRGB, var(--apex-scheme-ink-light) 45%, var(--apex-scheme-secondary));
+
+  color: var(--r-text);
+  background-color: var(--r-background);
+}
+
+/* Heading rows and the closing band: rules in the heading color. */
+.hx-sc-prose-simple:has(+ .hx-sc-band-slideshow-pillar),
+.hx-sc-prose-simple:has(+ .hx-sc-band-grid),
+.hx-sc-prose-simple:has(+ .hx-sc-cards-card-spotlight),
+.hx-sc-prose-simple:has(+ .hx-sc-rows-vvja-faq),
+.hx-sc-prose-simple-action-band {
+  border-color: var(--r-heading);
+}
+
+.hx-sc-prose-simple:has(+ .hx-sc-rows-vvjb-ledger) {
+  border-color: var(--r-border);
+}
+
+/* Hero buttons (the closing band's buttons are in css/pb/sections.css): the first filled with the button roles, the second outlined. */
+.hx-it-block-apex-corporate-hero-home-hero-statement-i1 a {
+  color: var(--r-button-text);
+  border-color: var(--r-button-background);
+  background-color: var(--r-button-background);
+}
+
+.hx-it-block-apex-corporate-hero-home-hero-statement-i1 a:hover {
+  color: var(--r-button-text-hover);
+  background-color: var(--r-button-background-hover);
+}
+
+.hx-it-block-apex-corporate-hero-home-hero-statement-i1 a + a {
+  color: var(--r-heading);
+  border-color: var(--r-heading);
+  background-color: transparent;
+}
+
+.hx-it-block-apex-corporate-hero-home-hero-statement-i1 a + a:hover {
+  color: var(--r-background);
+  background-color: var(--r-heading);
+}
+
+.hx-it-block-apex-corporate-hero-home-hero-statement-i1 h3 {
+  border-color: var(--r-heading);
 }

@@ -1,0 +1,198 @@
+/* cspell:ignore vvja vvjb */
+/**
+ * @file
+ * APEX Corporate: the home page content sections, layout, spacing and type only.
+ *
+ * Source: the approved mockup, mockups/view/corporate/v001/home.html (its inline
+ * style: .hero, .strip, .line, .navy, .teal, .cta, .ab, .sign). Colors are in
+ * css/scheme/apex_corporate-scheme.css (CSS-87). Lives in css/pb/, outside any layer,
+ * because Paragraphs Bundles' own CSS is outside any layer and resets links and buttons
+ * inside .paragraphs-bundles with `all: unset`
+ * (paragraphs_bundles/css/paragraphs-bundles-base.css:93-99); selectors stay at
+ * 0,2,0. Section heading paragraphs carry no item class, so each is found by the
+ * section that follows it: .hx-sc-prose-simple:has(+ .hx-sc-<next>).
+ * The mockup's own fonts (Inter Tight, Source Sans 3) are the site's font
+ * settings, not set here.
+ */
+
+/* Hero: the statement (first column). Mockup .hero h1 / .intro / .btn / .fig. */
+.hx-it-block-apex-corporate-hero-home-hero-statement-i1 {
+  padding-block: clamp(28px, 3.4vw, 48px) clamp(36px, 4vw, 56px);
+}
+
+.hx-it-block-apex-corporate-hero-home-hero-statement-i1 h1 {
+  letter-spacing: -0.03em;
+  font-size: clamp(2.375rem, 1.6rem + 3.2vw, 4.75rem);
+  line-height: 1.04;
+  max-inline-size: 17ch;
+  margin-block: var(--apex-px14) 0;
+}
+
+/* The mockup's .label (16px, 500, uppercase, text role). The selector is 0,4,1 so it beats the
+   section-heading rule below (.hx-pg-home .paragraphs-bundles .pb-ui-inner h2, 0,3,1), which
+   otherwise made this label 36px in the heading role. */
+.hx-pg-home .paragraphs-bundles.hx-it-block-apex-corporate-hero-home-hero-statement-i1 .pb-ui-inner h2 {
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--r-text);
+  font-size: var(--apex-text-base);
+  font-weight: 500;
+  line-height: 1.4;
+  margin-block: 2.25rem var(--apex-px12);
+}
+
+.hx-it-block-apex-corporate-hero-home-hero-statement-i1 h3 {
+  margin-block-end: var(--apex-px8);
+  padding-block-start: var(--apex-px14);
+  border-block-start: 1px solid;
+  font-size: clamp(2.5rem, 2rem + 1.4vw, 3.25rem);
+  line-height: 1;
+}
+
+/* The two buttons: 48px high, square-cornered, an arrow after the first. */
+.hx-it-block-apex-corporate-hero-home-hero-statement-i1 a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-inline-end: var(--apex-px12);
+  padding: var(--apex-px10) 1.375rem;
+  text-decoration: none;
+  border: 1px solid;
+  border-radius: var(--apex-px2);
+  font-weight: 600;
+  line-height: 1.2;
+  gap: var(--apex-px10);
+  min-block-size: 3rem;
+}
+
+/* Section heading rows: a rule above, a 3px rule below (mockup .line and .strip).
+   Every selector below names .paragraphs-bundles (CSS-88 exception for css/pb/). */
+.paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-band-slideshow-pillar),
+.paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-band-grid),
+.paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-rows-vvjb-ledger),
+.paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-cards-card-spotlight),
+.paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-rows-vvja-faq) {
+  padding-block: clamp(40px, 4.6vw, 68px) var(--apex-px20);
+  border-block-start: 1px solid;
+  border-block-end: 3px solid;
+}
+
+/* The strip: number and heading left, text and link right (mockup .strip, from 62rem).
+   The body field's paragraphs and heading become grid items of .pb-content__full. */
+@media (min-width: 62rem) {
+  .paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-band-slideshow-pillar), :has(+ .hx-sc-band-grid), :has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-cards-card-spotlight), :has(+ .hx-sc-rows-vvja-faq)) .pb-content__full {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: end;
+    gap: var(--apex-px12);
+  }
+
+  .paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-band-slideshow-pillar), :has(+ .hx-sc-band-grid), :has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-cards-card-spotlight), :has(+ .hx-sc-rows-vvja-faq)) .field--name-pb-content-body {
+    display: contents;
+  }
+
+  .paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-band-slideshow-pillar), :has(+ .hx-sc-band-grid), :has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-cards-card-spotlight), :has(+ .hx-sc-rows-vvja-faq)) .field--name-pb-content-body > :first-child {
+    grid-area: 1 / 1;
+  }
+
+  .paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-band-slideshow-pillar), :has(+ .hx-sc-band-grid), :has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-cards-card-spotlight), :has(+ .hx-sc-rows-vvja-faq)) .field--name-pb-content-body > h2 {
+    grid-area: 2 / 1;
+  }
+
+  .paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-band-slideshow-pillar), :has(+ .hx-sc-band-grid), :has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-cards-card-spotlight), :has(+ .hx-sc-rows-vvja-faq)) .field--name-pb-content-body > :last-child {
+    grid-area: 1 / 2;
+    justify-self: end;
+    text-align: end;
+  }
+
+  .paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-band-slideshow-pillar), :has(+ .hx-sc-band-grid), :has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-cards-card-spotlight), :has(+ .hx-sc-rows-vvja-faq)) .field--name-pb-content-link {
+    grid-area: 2 / 2;
+    justify-self: end;
+  }
+}
+
+/* Section headings: 26 to 36px at weight 600, in the heading role (mockup h2 and h1, h2, h3 rule).
+   Beats paragraphs_bundles/css/paragraphs-bundles-custom.css:119, which sets the color to inherit
+   for every heading inside .pb-ui-inner (0,2,0), so the role is read here (0,3,1). */
+.hx-pg-home .paragraphs-bundles .pb-ui-inner h2 {
+  letter-spacing: -0.02em;
+  color: var(--r-heading);
+  font-size: clamp(1.625rem, 1.3rem + 1.2vw, 2.25rem);
+  font-weight: 600;
+  line-height: 1.12;
+}
+
+/* The slides, the flip-card grid, the ledger, the cards and the FAQ sit on the page gutter. */
+.paragraphs-bundles.hx-sc-band-slideshow-pillar,
+.paragraphs-bundles.hx-sc-band-grid,
+.paragraphs-bundles.hx-sc-rows-vvjb-ledger,
+.paragraphs-bundles.hx-sc-cards-card-spotlight,
+.paragraphs-bundles.hx-sc-rows-vvja-faq {
+  padding-block-end: clamp(40px, 4.6vw, 68px);
+}
+
+/* Navy results: heading row and ledger share one band (mockup .navy). */
+.paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-rows-vvjb-ledger),
+.paragraphs-bundles.hx-sc-rows-vvjb-ledger {
+  padding-inline: clamp(16px, 3.4vw, 48px);
+}
+
+/* Signup band (mockup .teal + .pad + .sign). */
+.paragraphs-bundles.hx-sc-features-two-columns-signup {
+  padding-block: clamp(40px, 4.6vw, 68px);
+  padding-inline: clamp(16px, 3.4vw, 48px);
+}
+
+/* Closing band (mockup .cta + .ab). The action band pattern already lays out text left and
+   buttons right; its title, button and secondary-link rules are 0,4,0 to 0,5,1
+   (paragraphs_bundles_patterns/patterns/simple_bundle/action_band/pb-pattern-simple-action-band.css:25-29, 52-74),
+   so each override repeats that pattern's classes plus .hx-sc-prose-simple-action-band. */
+.paragraphs-bundles.hx-sc-prose-simple-action-band {
+  padding-inline: clamp(16px, 3.4vw, 48px);
+  border-block-start: 1px solid;
+}
+
+/* The pattern's inner box already pads 48px; the mockup's .pad is 40 to 68px in total, so the inner box carries it. */
+.paragraphs-bundles.hx-sc-prose-simple-action-band > .pb-ui-inner {
+  padding-block: clamp(40px, 4.6vw, 68px);
+}
+
+.paragraphs-bundles.paragraph--type--simple-bundle.pb-pattern--simple-action-band.hx-sc-prose-simple-action-band .pb-content__title {
+  font-size: clamp(1.875rem, 1.4rem + 1.9vw, 3rem);
+  font-weight: 600;
+  line-height: 1.12;
+}
+
+.paragraphs-bundles.paragraph--type--simple-bundle.pb-pattern--simple-action-band.hx-sc-prose-simple-action-band .field--name-pb-content-body {
+  margin-block-start: var(--apex-px12);
+  font-size: var(--apex-text-lg);
+}
+
+.paragraphs-bundles.paragraph--type--simple-bundle.pb-pattern--simple-action-band.hx-sc-prose-simple-action-band .field--name-pb-content-link a,
+.paragraphs-bundles.paragraph--type--simple-bundle.pb-pattern--simple-action-band.hx-sc-prose-simple-action-band .field--name-pb-content-link-secondary a {
+  padding: var(--apex-px10) 1.375rem;
+  text-decoration: none;
+  border: 1px solid;
+  border-radius: var(--apex-px2);
+  min-block-size: 3.5rem;
+}
+
+/* Roles only (no new colors): the first button is filled with the button roles, the second is outlined in the heading role. */
+.paragraphs-bundles.paragraph--type--simple-bundle.pb-pattern--simple-action-band.hx-sc-prose-simple-action-band .field--name-pb-content-link a {
+  color: var(--r-button-text);
+  border-color: var(--r-button-background);
+  background-color: var(--r-button-background);
+}
+
+.paragraphs-bundles.paragraph--type--simple-bundle.pb-pattern--simple-action-band.hx-sc-prose-simple-action-band .field--name-pb-content-link-secondary a {
+  color: var(--r-heading);
+  border-color: var(--r-heading);
+  background-color: transparent;
+}
+
+/* The mockup's phone rules: buttons stack. */
+@media (max-width: 47.99rem) {
+  .hx-it-block-apex-corporate-hero-home-hero-statement-i1 a {
+    margin-block-end: var(--apex-px12);
+  }
+}
