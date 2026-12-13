@@ -12,6 +12,17 @@
  */
 
 @layer apex.subtheme {
+  /* One 68px row at every width, no padding above or below, a 1px line under it, as in the mockup (.hd-in min-height
+     68px, .hd border-bottom; line color: css/scheme/apex_corporate-scheme.css). */
+  .apex-header__inner {
+    min-block-size: calc(var(--apex-px48) + var(--apex-px16) + var(--apex-px4));
+    padding-block: 0;
+  }
+
+  .apex-header {
+    border-block-end: var(--apex-border-thin) solid;
+  }
+
   /* Logo 36px high, as in the mockup. */
   .hx-sc-site-logo .apex-branding__logo-svg > :where(svg) {
     inline-size: auto;

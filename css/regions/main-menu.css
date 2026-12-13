@@ -9,10 +9,10 @@
  */
 
 @layer apex.subtheme {
-  /* No inline padding on the links and 12px between items, as in the mockup (13px there; 12 is the nearest token, CSS-36). */
-  .hx-sc-main-menu {
+  /* No inline padding on the links and 13px between items, as in the mockup. The variables are set on the menu itself (APEX sets them on .apex-menu). */
+  .hx-sc-main-menu.apex-menu {
     --apex-menu-padding-inline: 0;
-    --apex-menu-gap: var(--apex-px12);
+    --apex-menu-gap: calc(var(--apex-px12) + var(--apex-border-thin));
 
     /* The dropdown arrow sits right after its label, small, as in the mockup (24px button, 16px arrow). */
     --apex-menu-toggler-size: var(--apex-px24);
@@ -46,6 +46,20 @@
     border-width: 0 0 0 var(--apex-border-thin);
     border-style: solid;
     border-radius: 0 var(--apex-px2) var(--apex-px2) 0;
+  }
+
+  /* From the fold up the menu fills the row between the brand and search, its items at the end, 50px links, as in the
+     mockup (.mm justify-content flex-end, links 12px above and below). */
+  @media (min-width: 62rem) {
+    .apex-header__inner > .hx-sc-main-menu {
+      flex: 1 1 auto;
+      margin-inline-start: 0;
+    }
+
+    .hx-sc-main-menu .apex-menu__menubar {
+      justify-content: flex-end;
+      gap: calc(var(--apex-px12) + var(--apex-border-thin));
+    }
   }
 
   /* Below the fold (APEX's 992 menu breakpoint) the menu button stays in the header row, as in the mockup (62px

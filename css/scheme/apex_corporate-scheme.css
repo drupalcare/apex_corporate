@@ -136,3 +136,8 @@
 .hx-it-block-apex-corporate-hero-home-hero-statement-i1 h3 {
   border-color: var(--r-heading);
 }
+
+/* The header's bottom line (css/regions/header.css draws it): the heading color, as in the mockup (.hd). */
+.apex-header {
+  border-color: var(--r-heading);
+}
