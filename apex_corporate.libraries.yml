@@ -10,6 +10,7 @@ global:
       css/pb/highlight-alert.css: {}
       css/pb/footer-brand.css: {}
       css/pb/sections.css: {}
+      css/pb/page-hero.css: {}
   dependencies:
     - apex_theme/global
 

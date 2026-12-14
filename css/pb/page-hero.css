@@ -1,0 +1,73 @@
+/* cspell:ignore keyline pagehead */
+/**
+ * @file
+ * APEX Corporate: the hero keyline block that carries the page title on inner pages, layout only.
+ *
+ * Source: the approved mockup, mockups/view/corporate/v001/contact.html (inline style, every inner page):
+ * `.paragraphs-bundles.pb-hero.pb-pattern--hero-keyline .hero-bundle-inner{padding-inline:0}` and
+ * `... .pb-hero__text-inner{padding-inline:0}`, so the title starts on the 48px page gutter (measured 1440: x48).
+ * Lives in css/pb/, outside any cascade layer, because the Paragraphs Bundles hero pattern rules it overrides are
+ * outside any layer too (hero_bundle/keyline/pb-pattern-hero-keyline.css, inside a container query); the extra
+ * .pb-ui-row class keeps these above them at 0,5,0.
+ */
+
+.paragraphs-bundles.pb-hero.pb-pattern--hero-keyline .hero-bundle-inner.pb-ui-row,
+.paragraphs-bundles.pb-hero.pb-pattern--hero-keyline .pb-hero__text-inner.pb-ui-row {
+  padding-inline: 0;
+}
+
+/* The text column fills its wrapper and sits at its start edge (mockup: 742px wide at 1440, no 38rem cap, no centring
+   margin); the pattern caps it at 38rem from 80rem and centres it. */
+.paragraphs-bundles.pb-hero.pb-pattern--hero-keyline .pb-hero__text-inner.pb-ui-row {
+  margin-inline: 0;
+  max-inline-size: none;
+}
+
+/* The hero block is at least 31rem high (mockup `.hero-bundle-inner{min-block-size:31rem!important}`); !important as in the mockup. */
+.paragraphs-bundles.pb-hero.pb-pattern--hero-keyline .hero-bundle-inner.pb-ui-row {
+  min-block-size: 31rem !important;
+}
+
+/* The line under the title: 19px, up to 56ch, no margins (mockup `.pb-hero__text-inner p{font-size:1.1875rem;max-width:56ch}`
+   on a reset paragraph); the site's text field added 17px margins above and below, which moved the title. */
+.paragraphs-bundles.pb-hero.pb-pattern--hero-keyline .pb-hero__text-inner.pb-ui-row p {
+  font-size: 1.1875rem;
+  max-inline-size: 56ch;
+  margin-block: 0;
+}
+
+/* The hero starts right under the header, with no 24px of container padding above it (mockup: the hero's top edge is the
+   header's bottom edge, y151 at 1440). Inside the theme layer: APEX's container padding is in layer apex.layout. */
+@layer apex.subtheme {
+  .apex-hero > .apex-hero__inner {
+    padding-block-start: 0;
+  }
+}
+
+/* Article and announcement heads (Essay pattern placed in the hero region): 32px on a phone growing to 52px on a 1.05
+   line (mockup article-erp-close.html `[data-section=pagehead-article] .pb-sl-text--essay .pb-content__title`, and
+   51.2px measured on announcement.html at 1440). APEX scales every h1 in the hero region by --apex-hero-title-scale
+   (apex_theme typography/apex-typography-base.css, layer apex.tokens), which made these 76px; weight 600 as the mockup's h1. */
+.apex-hero .paragraphs-bundles.pb-sl-text--essay h1.pb-content__title {
+  font-size: clamp(2rem, 1.4rem + 2vw, 3.25rem);
+  font-weight: 600;
+  line-height: 1.05;
+}
+
+/* Picture-and-text heads, and the person page head in its layout columns: mockup about-this-design.html and
+   person-helena-vasquez.html `.pair h1`, 2.375rem to 3.5rem on a
+   1.05 line, weight 600 from the body. apex_patterns css/pb-sl-two-col.css sets the column title at 0,5,0. */
+.apex-main .paragraphs-bundles.pb-sl.pb-sl-two-col--picture-text :is(h1.pb-content__title.pb-content__title.pb-content__title, .field--name-pb-content-body h1),
+.page-node-type-apex-person .apex-main .paragraphs-bundles.pb-sl.pb-sl-two-col--layout :is(h1.pb-content__title.pb-content__title.pb-content__title, .field--name-pb-content-body h1) {
+  margin-block: 8px 16px;
+  font-size: clamp(2.375rem, 1.6rem + 2vw, 3.5rem);
+  font-weight: 600;
+  line-height: 1.05;
+}
+
+/* The system pages (page not found, site map): mockup `.sys h1.sys__title`, the same on all 12 sites. */
+:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-page-not-found) .paragraphs-bundles.pb-sl.hx-sc-intro-simple-intro h1.pb-content__title {
+  font-size: clamp(2.1rem, 1.6rem + 2vw, 3.2rem);
+  font-weight: 700;
+  line-height: 1.1;
+}
