@@ -93,5 +93,11 @@
       inset-inline: 0;
       z-index: var(--apex-menu-z-base);
     }
+
+    /* The open list's links: 17px, 50px rows, as in the mockup at 390 (APEX's fluid base gives 14px and 42px rows). */
+    .hx-sc-main-menu .apex-menu__link--main {
+      font-size: 1.0625rem;
+      min-block-size: 50px;
+    }
   }
 }
