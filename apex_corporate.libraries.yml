@@ -9,11 +9,11 @@ global:
       css/regions/breadcrumb.css: {}
       css/pb/highlight-alert.css: {}
       css/pb/footer-brand.css: {}
+      css/pb/patterns.css: {}
       css/pb/sections.css: {}
       css/pb/page-hero.css: {}
   dependencies:
     - apex_theme/global
-
 
 # Color declarations, kept apart from layout (website rule CSS-87); attached
 # after global in apex_corporate.info.yml.

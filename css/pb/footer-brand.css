@@ -101,3 +101,9 @@
   align-items: flex-start;
   justify-content: flex-start;
 }
+
+/* The name line is set in past the 58px logo, which shares its grid cell (css/regions/footer.css). The margin reset above
+   took that away. */
+.hx-sc-footer-block-block-footer-first-one .pb-simple__inner p:first-child {
+  margin-inline-start: 70px;
+}

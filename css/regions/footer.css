@@ -142,9 +142,15 @@
     line-height: inherit;
   }
 
-  /* Footer links: one per line, 36px rows, the 18px icon 8px before its words, as in the mockup. */
-  .hx-sc-menu .apex-menu__submenu {
+  /* Footer links: always open under their heading (the footer has no menu to open), one per line, 36px rows, the 18px icon 8px before its words, as in the mockup. */
+  .hx-sc-menu.apex-menu--type-basic .apex-menu__default ul.apex-menu__submenu {
     position: static;
+    visibility: visible;
+    opacity: 1;
+    box-shadow: none;
+  }
+
+  .hx-sc-menu .apex-menu__submenu {
     display: flex;
     flex-direction: column;
     padding: 0;
