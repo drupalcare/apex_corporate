@@ -538,3 +538,9 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
 }
 
 /* End of log in. */
+
+/* Round 38, pages by their mockups */
+/* Announcement opening: the essay sits on the page ground, no panel. */
+.hx-pg-article-announcement .apex-hero .pb-sl-text--essay.pb-sl-text--essay.pb-sl-text--essay {
+  background: transparent;
+}

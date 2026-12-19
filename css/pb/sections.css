@@ -3260,3 +3260,187 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
 }
 
 /* End of log in. */
+
+/* Round 38, pages by their mockups */
+/* Announcement opening: text and cover side by side (3fr 2fr), no panel; the cover fills the row height and is cropped. */
+@media (min-width: 62rem) {
+  .hx-pg-article-announcement .apex-hero .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns {
+    padding-block: 78px 66px;
+  }
+
+  .hx-pg-article-announcement .apex-hero .pb-two-columns--l8-l4.pb-two-columns--l8-l4 {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    align-items: stretch;
+    column-gap: 56px;
+  }
+
+  .hx-pg-article-announcement .apex-hero .pb-sl-text--essay.pb-sl-text--essay.pb-sl-text--essay {
+    padding: 0;
+  }
+
+  .hx-pg-article-announcement .apex-hero .pb-sl-text--essay.pb-sl-text--essay .pb-content__full {
+    gap: 32px;
+  }
+
+  .hx-pg-article-announcement .apex-hero .pb-sl-text--essay .field--name-pb-content-body,
+  .hx-pg-article-announcement .apex-hero .pb-sl-text--essay .apex-field--text-formatted {
+    font-size: 18px;
+    line-height: 1.75;
+  }
+
+  .hx-pg-article-announcement .apex-hero .pb-sl-text--essay .apex-field--text-formatted p {
+    margin-block-end: 18px;
+    font-size: 18px;
+    line-height: 1.75;
+  }
+
+  .hx-pg-article-announcement .apex-hero .pb-sl-text--essay .apex-field--text-formatted h2 {
+    margin-block-end: 11px;
+    font-size: 31.25px;
+    line-height: 1.25;
+  }
+
+  .hx-pg-article-announcement .apex-hero .pb-image .pb-image__wrapper {
+    position: relative;
+    overflow: hidden;
+    flex: 1 1 auto;
+    min-block-size: 0;
+  }
+
+  .hx-pg-article-announcement .apex-hero .pb-image .pb-svg--art {
+    position: absolute;
+    inset: 0;
+    block-size: 100%;
+  }
+
+  .hx-pg-article-announcement .apex-hero .pb-image .pb-svg--art svg {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: 50%;
+    translate: -50% 0;
+    inline-size: auto;
+    max-inline-size: none;
+    block-size: 100%;
+  }
+}
+
+/* Event: the accordion column ends with its list, the bands breathe 66px like the mockup. */
+@media (min-width: 62rem) {
+  .apex-page .hx-pg-page-event .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(2) {
+    padding-block-end: 66px;
+  }
+
+  .apex-page .hx-pg-page-event .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(2) .pb-col-left > .pb-layout-col__content > .paragraphs-bundles {
+    padding-block-end: 0;
+  }
+
+  .apex-page .hx-pg-page-event .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(4) {
+    padding-block: 66px;
+  }
+}
+
+/* Announcement opening on a phone: the essay uses the full width, no side panel padding. */
+@media (max-width: 61.99rem) {
+  .hx-pg-article-announcement .apex-hero .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns {
+    padding-block: 32px 40px;
+  }
+
+  .hx-pg-article-announcement .apex-hero .pb-sl-text--essay.pb-sl-text--essay.pb-sl-text--essay {
+    padding: 0 0 32px;
+  }
+
+  .hx-pg-article-announcement .apex-hero .pb-sl-text--essay .field--name-pb-content-body,
+  .hx-pg-article-announcement .apex-hero .pb-sl-text--essay .apex-field--text-formatted {
+    max-inline-size: none;
+  }
+
+  .hx-pg-article-announcement .apex-hero .pb-sl-text--essay .apex-field--text-formatted p {
+    font-size: 18px;
+    line-height: 1.75;
+  }
+}
+
+/* Round 38b, phone */
+@media (max-width: 47.9375rem) {
+  /* Event: tighter bands and panels. */
+  body .apex-page .apex-main .hx-pg-page-event .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
+    padding-block: 40px;
+  }
+
+  body .apex-page .apex-main .hx-pg-page-event .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:last-child {
+    padding-block: 40px;
+  }
+
+  body .apex-page .apex-main .hx-pg-page-event .hx-it-content-page-event-team-speaker-i2.hx-it-content-page-event-team-speaker-i2.hx-it-content-page-event-team-speaker-i2.hx-it-content-page-event-team-speaker-i2.hx-it-content-page-event-team-speaker-i2,
+  body .apex-page .apex-main .hx-pg-page-event .hx-it-content-page-event-form-register-i1.hx-it-content-page-event-form-register-i1.hx-it-content-page-event-form-register-i1.hx-it-content-page-event-form-register-i1.hx-it-content-page-event-form-register-i1,
+  body .apex-page .apex-main .hx-pg-page-event .hx-it-content-page-event-form-register-i2.hx-it-content-page-event-form-register-i2.hx-it-content-page-event-form-register-i2.hx-it-content-page-event-form-register-i2.hx-it-content-page-event-form-register-i2 {
+    padding: 20px;
+  }
+
+  /* Announcement: hero picture cropped to a square. */
+  body.hx-pg-article-announcement .apex-hero .pb-image__wrapper:has(> .pb-svg--art) {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 1;
+  }
+
+  body.hx-pg-article-announcement .apex-hero .pb-image__wrapper > .pb-svg--art.pb-svg--art {
+    position: absolute;
+    display: block;
+    inset: 0;
+  }
+
+  body.hx-pg-article-announcement .apex-hero .pb-image__wrapper > .pb-svg--art svg {
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline-start: 50%;
+    translate: -50% -24%;
+    inline-size: 100%;
+    max-inline-size: none;
+    block-size: auto;
+  }
+
+  /* Announcement: fact links on their own line, with an arrow. */
+  .apex-page .apex-main .hx-pg-article-announcement .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body > dl > dd {
+    display: grid;
+  }
+
+  .apex-page .apex-main .hx-pg-article-announcement .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body > dl > dd > a {
+    display: flex;
+    align-items: center;
+    gap: 0.4em;
+    padding-block: 10px;
+  }
+
+  .apex-page .apex-main .hx-pg-article-announcement .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body > dl > dd > a::after {
+    content: "\2192" / "";
+  }
+
+  /* Announcement: rule under the "More announcements" strip. */
+  .apex-page .apex-main .hx-pg-article-announcement .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2) > .pb-ui-inner {
+    padding-block-end: 20px;
+    border-block-end: 2px solid var(--r-heading);
+  }
+
+  .apex-page .apex-main .hx-pg-article-announcement .pb-sl-listing.pb-sl-listing.pb-sl-listing {
+    padding-block-start: 12px;
+  }
+}
+
+/* Round 38c, phone */
+@media (max-width: 47.9375rem) {
+  /* Event: panels keep 20px, same selector shape as the two equal columns rule. */
+  .apex-page .apex-main .hx-pg-page-event .paragraphs-bundles.pb-layout:is(.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout, .hx-sc-band-two-columns.hx-sc-band-two-columns) .pb-two-columns--l6-l6 :is(.pb-col-left, .pb-col-right):not(:has(.pb-grid)) > .pb-layout-col__content > .paragraphs-bundles:has(> .pb-simple__inner),
+  .apex-page .apex-main .hx-pg-page-event .hx-sc-band-two-columns.hx-sc-band-two-columns:last-child .pb-col-right > .pb-layout-col__content > .paragraphs-bundles {
+    padding: 20px;
+  }
+
+  /* Event: agenda accordion without the extra padding above and below. */
+  body .apex-page .apex-main .hx-pg-page-event .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-sl-accordion--timeline.pb-accordion.pb-accordion.pb-accordion {
+    padding-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-page-event .paragraphs-bundles.pb-accordion.pb-accordion.pb-accordion :is(.pb-is-expand-all, .pb-is-collapse-all) {
+    margin-block-start: 0;
+  }
+}
