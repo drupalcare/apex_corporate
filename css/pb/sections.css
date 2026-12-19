@@ -3444,3 +3444,82 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
     margin-block-start: 0;
   }
 }
+
+/* Round 42 */
+@media (min-width: 62rem) {
+  /* Case studies: numbers band and list spacing match the mockup. */
+  .apex-page .apex-main .hx-pg-listing-case-studies .pb-sl-grid--stats.pb-sl-grid--stats.pb-sl-grid--stats {
+    padding-block-end: 71px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-case-studies .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette {
+    padding-block-start: 20px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-case-studies .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row .views-field-fw-row-text p {
+    margin-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-case-studies .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row:not(:first-child) h3.field-content {
+    font-size: 1.4rem;
+    line-height: 1.25;
+  }
+
+  /* Case studies: the quote row sits closer to the rule above it. */
+  .apex-page .apex-main .hx-pg-listing-case-studies .hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight {
+    padding-block: 67px 66px;
+  }
+}
+
+/* Round 42, phone */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-listing-case-studies .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row .views-field-fw-row-text p {
+    margin-block: 8px 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-case-studies .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row:not(:first-child) h3.field-content {
+    font-size: 1.4rem;
+    line-height: 1.25;
+  }
+}
+
+/* Round 42b, phone */
+@media (max-width: 47.9375rem) {
+  /* Case studies: the cards run the full content width. */
+  body .apex-page .apex-main .hx-pg-listing-case-studies .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .pb-content__full {
+    padding-inline: 0;
+  }
+
+  /* Case studies: smaller card titles. */
+  body .apex-page .apex-main .hx-pg-listing-case-studies .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row.views-row:not(:first-child) h3.field-content {
+    font-size: 1.1786rem;
+    line-height: 1.25;
+  }
+
+  /* Case studies: the first summary in the body font, regular. */
+  body .apex-page .apex-main .hx-pg-listing-case-studies .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row.views-row:first-child .views-field-fw-row-text {
+    font-family: inherit;
+    font-style: normal;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-case-studies .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row.views-row:first-child .views-field-fw-row-text p {
+    font-size: 15.661px;
+    line-height: 1.55;
+  }
+
+  /* Case studies: the number tiles use the 48px icon. */
+  body .apex-page .apex-main .hx-pg-listing-case-studies .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats .pb-icon__header .icon-wrapper {
+    inline-size: 48px;
+    block-size: 48px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-case-studies .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats .pb-icon__header .icon-wrapper :is(.pb-svg, svg) {
+    inline-size: 48px;
+    block-size: 48px;
+  }
+
+  /* Case studies: tile padding as in the mockup. */
+  body .apex-page .apex-main .hx-pg-listing-case-studies .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats .pb-icon__inner {
+    padding-block: 26px;
+  }
+}
