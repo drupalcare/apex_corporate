@@ -3723,3 +3723,10 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
     margin-block-end: 0;
   }
 }
+
+/* Round 46, text overlaps */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-home .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full {
+    grid-template-rows: auto minmax(1.8rem, auto);
+  }
+}
