@@ -23,9 +23,12 @@
   max-inline-size: none;
 }
 
-/* The hero block is at least 31rem high (mockup `.hero-bundle-inner{min-block-size:31rem!important}`); !important as in the mockup. */
-.paragraphs-bundles.pb-hero.pb-pattern--hero-keyline .hero-bundle-inner.pb-ui-row {
-  min-block-size: 31rem !important;
+/* The hero block is at least 31rem high from 48rem up (mockup `.hero-bundle-inner{min-block-size:31rem!important}`, which
+   computes to auto on a phone on every keyline page); !important as in the mockup. */
+@media (min-width: 48rem) {
+  .paragraphs-bundles.pb-hero.pb-pattern--hero-keyline .hero-bundle-inner.pb-ui-row {
+    min-block-size: 31rem !important;
+  }
 }
 
 /* The line under the title: 19px, up to 56ch, no margins (mockup `.pb-hero__text-inner p{font-size:1.1875rem;max-width:56ch}`

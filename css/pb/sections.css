@@ -3785,3 +3785,26 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
     display: block;
   }
 }
+
+/* Round 63, pages by their mockups: FAQ at phone width (hero foot, accordion, action band). */
+@media (max-width: 47.9375rem) {
+  .apex-hero__inner:has(.hx-sc-hero-block-hero-faq) {
+    padding-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-page-faq .hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo .pb-sl-accordion {
+    padding-block: 2.44rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-page-faq .hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo .pb-accordion__heading {
+    font-size: 1.1786rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-page-faq .hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band .field--name-pb-content-body {
+    padding-block-end: 12px;
+  }
+
+  body .apex-page .apex-main .hx-pg-page-faq .hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band .field--name-pb-content-body p {
+    line-height: 1.55;
+  }
+}
