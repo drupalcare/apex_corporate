@@ -1782,7 +1782,7 @@
   }
 
   .apex-page .hx-pg-project-halden .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight {
-    padding-block-start: 5.5rem;
+    padding-block-start: 4.14rem;
   }
 
   .apex-page .hx-pg-listing-case-studies .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight,
@@ -3822,5 +3822,67 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
 @media (max-width: 57.99rem) {
   .hx-pg-landing-energy .hx-sc-rows-vvjf-figures .flipbox-item:first-child {
     block-size: 25rem;
+  }
+}
+
+/* Round 67, pages by their mockups: the before and after band on the case study pages sits closer to the pictures below it. */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-project-halden .hx-sc-facts-widget-compare.hx-sc-facts-widget-compare {
+    padding-block-end: 1.25rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-project-halden .hx-sc-facts-widget-compare.hx-sc-facts-widget-compare .apex-wg-compare__heading {
+    margin-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-project-halden .hx-sc-facts-widget-compare.hx-sc-facts-widget-compare .apex-wg-compare__value {
+    line-height: 1.15;
+  }
+
+  body .apex-page .apex-main .hx-pg-project-halden .hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight {
+    padding-block-end: 4.14rem;
+  }
+
+  body.hx-pg-project-halden .apex-page .apex-main .apex-main__slot-inner.apex-main__slot-inner {
+    padding-block-start: 0;
+  }
+}
+
+/* Round 67: the opening hero runs straight into the first band, as in the mockups. */
+@media (min-width: 62rem) {
+  body.hx-pg-service-finance .apex-hero > .apex-hero__inner.apex-hero__inner,
+  body.hx-pg-project-halden .apex-hero > .apex-hero__inner.apex-hero__inner {
+    padding-block-end: 0;
+  }
+}
+
+/* Round 67b, pages by their mockups: the two figures in a case study hero sit side by side, each under a rule. */
+.apex-page .paragraphs-bundles.hx-sc-hero-keyline .field--name-pb-content-body > dl {
+  display: grid;
+  grid-template-rows: auto auto;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-flow: column;
+  column-gap: 1.25rem;
+  margin-block: 1.5rem 0;
+}
+
+.apex-page .paragraphs-bundles.hx-sc-hero-keyline .field--name-pb-content-body > dl > dt {
+  padding-block-start: 0.875rem;
+  color: var(--r-heading);
+  border-block-start: 1px solid currentColor;
+  font-family: var(--apex-font-heading);
+  font-size: 3.25rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.apex-page .paragraphs-bundles.hx-sc-hero-keyline .field--name-pb-content-body > dl > dd {
+  margin: 0;
+}
+
+/* Round 67b: the article page keeps the mockup's space between the header picture and the rule above the article body. */
+@media (min-width: 62rem) {
+  body.hx-pg-article-erp-close .apex-hero > .apex-hero__inner.apex-hero__inner {
+    padding-block-end: 2.5rem;
   }
 }
