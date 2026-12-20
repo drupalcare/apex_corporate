@@ -3730,3 +3730,58 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
     grid-template-rows: auto minmax(1.8rem, auto);
   }
 }
+
+/* Round 50, pages by their mockups */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-page-faq .paragraphs-bundles.hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo {
+    padding-block: 15px 66px;
+  }
+
+  body .apex-page .apex-main .hx-pg-page-faq .hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo .pb-sl-accordion {
+    padding-block: 3rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-page-faq .hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo .pb-accordion__heading {
+    margin-block-end: 8.75px;
+  }
+
+  body .apex-page .apex-main .hx-pg-page-faq .hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo .pb-accordion__button {
+    padding-block: 12px;
+    font-size: 1.25rem;
+    line-height: 1.25;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-page-faq .paragraphs-bundles.hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo {
+    padding-block: 12px 40px;
+  }
+}
+
+/* Round 51, case studies on a phone */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-listing-case-studies .hx-sc-rows-views-gazette + .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple {
+    padding-block: 0 8px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-case-studies .hx-sc-rows-views-gazette + .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body p {
+    margin-block: 0;
+    text-align: end;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-case-studies .hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-card-text-section__inner {
+    padding: 26px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-case-studies .hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-card-text-section__inner .field--name-pb-content-body p {
+    margin-block: 12px 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-case-studies .hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-card-text-section__inner .field--name-pb-content-body p:first-child {
+    margin-block-start: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-case-studies .hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-card-text-section__inner .field--name-pb-content-body p strong {
+    display: block;
+  }
+}
