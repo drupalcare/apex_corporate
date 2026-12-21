@@ -1,0 +1,77 @@
+_meta:
+  version: '1.0'
+  entity_type: block_content
+  uuid: 482cfe49-0cae-5087-8ffd-1f752c1ea19b
+  bundle: pb_block
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  info:
+    -
+      value: 'Hero: /events/csrd-finance-systems-webinar'
+  reusable:
+    -
+      value: true
+  revision_translation_affected:
+    -
+      value: true
+  pb_content_paragraph_in_block:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f7965edf-a6cd-5b45-933b-4e9724a446ae
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Which data points need a source system, which can stay in a spreadsheet, and who signs each one. One hour, with time for your questions.</p><p>3:00 to 4:00 p.m. London time</p><p>Online</p>'
+              format: fw_basic
+          pb_content_kicker:
+            -
+              value: 'Thursday, March 11, 2027'
+          pb_content_link:
+            -
+              uri: 'internal:#registration'
+              title: Register
+              options: {  }
+          pb_content_svg_hero:
+            -
+              value: 'apex_corporate:corporate-csrd-sources-03d5f3'
+          pb_content_title:
+            -
+              value: 'CSRD reporting: what your finance systems must show'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '300'

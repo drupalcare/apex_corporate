@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 3a536ba0-142f-5983-88ff-e6c85dcbcac7
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    485563dd-3c83-5043-9f1e-3b2826e3015b: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Offices that lead this work'
+  created:
+    -
+      value: 1795910400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-offices-that-lead-this-work
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 485563dd-3c83-5043-9f1e-3b2826e3015b
+  fw_row_text:
+    -
+      value: '<p>2</p><p>Stockholm and Dublin. Stockholm covers data engineering and healthcare groups. Dublin covers life sciences and regulated reporting.</p>'
+      format: fw_basic

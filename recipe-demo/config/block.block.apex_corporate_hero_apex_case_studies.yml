@@ -1,0 +1,33 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:f1201c86-5135-5c37-9d15-ee67380923e5'
+  module:
+    - apex_block
+    - block_content
+    - system
+  theme:
+    - apex_corporate
+third_party_settings:
+  apex_block:
+    block__title_visibility: none
+    block__title_tag: h2
+    block__classes: hx-sc-hero-block-hero-apex-case-studies
+id: apex_corporate_hero_apex_case_studies
+theme: apex_corporate
+region: hero
+weight: 0
+provider: null
+plugin: 'block_content:f1201c86-5135-5c37-9d15-ee67380923e5'
+settings:
+  id: 'block_content:f1201c86-5135-5c37-9d15-ee67380923e5'
+  label: 'Hero: /apex-case-studies'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /apex-case-studies

@@ -1,0 +1,33 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:b4beea98-513e-5e4e-b552-841466850014'
+  module:
+    - apex_block
+    - block_content
+    - system
+  theme:
+    - apex_corporate
+third_party_settings:
+  apex_block:
+    block__title_visibility: none
+    block__title_tag: h2
+    block__classes: hx-sc-hero-block-hero-about-us
+id: apex_corporate_hero_about_us
+theme: apex_corporate
+region: hero
+weight: 0
+provider: null
+plugin: 'block_content:b4beea98-513e-5e4e-b552-841466850014'
+settings:
+  id: 'block_content:b4beea98-513e-5e4e-b552-841466850014'
+  label: 'Hero: /about-us'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /about-us

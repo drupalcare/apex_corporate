@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 6a02d5fa-e54c-560c-a467-ba30b5526733
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: corporate-network-gate-art.png
+  uri:
+    -
+      value: 'public://hatchout/corporate-network-gate-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 29047
+  status:
+    -
+      value: true

@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2cfc386f-b168-5234-b0a9-902b8746b4f9
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    4f4c4ae0-3250-5377-8baf-46709a6c77e7: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The 2026 Utility Outage Economics Report'
+  created:
+    -
+      value: 1795957200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-2026-utility-outage-economics-report-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 4f4c4ae0-3250-5377-8baf-46709a6c77e7
+  fw_row_text:
+    -
+      value: '<p><strong>Report.</strong> Cost per outage hour across 38 European distribution networks, with the model we used.</p><p><a href="/resources/utility-outage-economics-2026">Read the report</a></p>'
+      format: fw_basic

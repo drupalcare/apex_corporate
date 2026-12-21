@@ -1,0 +1,1102 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f19b6c8a-f6aa-5d87-b027-7aca94f355db
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    270c473f-d86b-57a7-8da0-3d5229cdc1e6: node
+    73b8c0c9-e1aa-5d61-889e-c6e2d6c99bb8: node
+    2eb852b0-3402-5652-ba40-ad51c06526f1: node
+    5b096a9e-abbb-566c-9dcf-2dc5aa60183e: node
+    2db1ed17-6060-557d-8cf4-6bdeebc08531: node
+    708a7900-b752-5fca-86e4-e15d44e80256: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Chemicals and Process'
+  created:
+    -
+      value: 1797816027
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-landing-chemicals-process
+  path:
+    -
+      alias: /industries/chemicals-and-process
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Working capital sits in stock rules written for another time. We rewrite the inventory policy and secure the plant networks for chemical producers."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e9892ba1-09c0-5e9d-bf49-edbc92aa8020
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 53ea02a5-fe74-5203-a87b-48d63609c446
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>What we see in chemicals</h2>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-chemicals-process-what-we-see-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8083e0c1-471b-5493-84d7-813b5fb44893
+                  bundle: wg_spec_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-landing-chemicals-process-what-we-see-i2 pb-sl-widget pb-sl-widget--spec'
+                  wg_content_spec_items:
+                    -
+                      term: 'Old stock rules'
+                      description: 'Safety stock was set years ago for products and volumes that have since changed.'
+                    -
+                      term: 'Cash tied in tanks'
+                      description: 'Inventory, receivables and payables are managed apart, so no one sees the whole of working capital.'
+                    -
+                      term: 'Plants run for years'
+                      description: 'A plant system is changed only at a shutdown, so a fix waits months for its window.'
+                    -
+                      term: 'Open control networks'
+                      description: 'Plant control networks were never meant to be reached from the office. Now they are.'
+                    -
+                      term: 'Costs by product unclear'
+                      description: "Shared plant costs are spread by habit, so a product's true margin is a guess."
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8fdaf180-9253-5c17-862f-364423c7aeb3
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_corporate:corporate-network-gate-466927'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-chemicals-process-what-we-see-i3
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--layout hx-sc-features-two-columns-layout'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l8_l4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1462aa79-19fe-5c97-bff7-7cfe8fda43e8
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Four of our six practices work in this sector.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All six practices'
+              options: {  }
+              target_uuid: 270c473f-d86b-57a7-8da0-3d5229cdc1e6
+              uri: 'internal:/solutions-index'
+          pb_content_title:
+            -
+              value: 'How we help'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c973138a-f620-53a6-9eea-c2b72c0f1dfa
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 67917d88-96fd-5221-8df3-23bc2d0f86a8
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 62acf79d-9db6-5b7a-a9a1-346a560bf60a
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_corporate:corporate-finance-practice-00883d'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-chemicals-process-how-we-help-2-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 0915a51b-2120-54e5-9dd7-b752f3d4f0a9
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Finance Transformation</p><h3><a href="/solutions/finance-transformation">Working capital you can see</a></h3><p>Stock, receivables and payables measured together, against a benchmark of 240 manufacturers.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-chemicals-process-how-we-help-2-i1-i2
+                  pb_content_tab_name:
+                    -
+                      value: Finance
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: aee46cda-61c4-590f-a25a-a5f317b0c5ac
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f6685b94-c786-5969-9035-91da6e21edcf
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_corporate:corporate-one-plan-cac3b3'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-chemicals-process-how-we-help-2-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 17180c07-4eec-5281-aa03-5a90a93f4da7
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Supply Chain and Operations</p><h3><a href="/solutions/supply-chain-and-operations">Stock rules for today</a></h3><p>We rewrite the inventory policy with the planners, and the stock that was held for no reason comes down.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-chemicals-process-how-we-help-2-i2-i2
+                  pb_content_tab_name:
+                    -
+                      value: Operations
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0bee077d-6e2f-5926-a774-807a0b9ddd76
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: cdecebbf-75cf-5055-bd6d-ab0d2df78fe1
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_corporate:corporate-plant-security-51bf47'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-chemicals-process-how-we-help-2-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: b158bec1-a07c-57de-bd1f-21574d393593
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Cybersecurity and Risk</p><h3><a href="/solutions/cybersecurity-and-risk">Close the routes, keep the plant running</a></h3><p>We separate control networks from office networks, one route at a time, on days the shift managers choose.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-chemicals-process-how-we-help-2-i3-i2
+                  pb_content_tab_name:
+                    -
+                      value: Security
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 027c4a45-75dc-5eeb-8cbd-296d801c7f85
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 0e9679ce-ae9f-5665-bb9c-e70fbdbf230e
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_corporate:corporate-asset-data-1ac9aa'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-chemicals-process-how-we-help-2-i4-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 882d1972-9b9b-5318-9b60-d8d4e97babec
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Data and AI Engineering</p><h3><a href="/solutions/data-and-ai-engineering">One source for plant figures</a></h3><p>Plant and finance figures in one governed layer, so a product''s margin comes from one place.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-chemicals-process-how-we-help-2-i4-i2
+                  pb_content_tab_name:
+                    -
+                      value: Data
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--tabs-folder hx-sc-band-tabs-folder'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_opacity
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: false
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 77701c4a-d83e-55c2-9154-cbd0afccdaf4
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Turn a tile to read how each number came about.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All client results'
+              options: {  }
+              target_uuid: 73b8c0c9-e1aa-5d61-889e-c6e2d6c99bb8
+              uri: 'internal:/case-studies-index'
+          pb_content_title:
+            -
+              value: 'Results in chemicals'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d822ce57-6ed6-5518-84cd-c64f69db07db
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_stats_results_in_the_sector_5
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvjf-figures
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 14507cc5-4ea0-54d3-ae0f-f38cbe658da1
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_corporate:corporate-six-sectors-d6daec'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 27eaa381-6609-5713-8988-bb00f8cb87b4
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a6653d6c-146f-5f68-81f6-cf6bed39323f
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_corporate:corporate-benchmark-c8ecb7'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-chemicals-process-sector-report-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b0de666f-de7c-5b55-8c48-740d6d597d14
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Report</p><h2>The 2026 Industrial Working Capital Benchmark</h2><p>Inventory, receivables and payables for 240 manufacturers in 9 countries, with the method behind them. Use it to test your inventory policy against the field.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Read the report'
+                      options: {  }
+                      target_uuid: 2eb852b0-3402-5652-ba40-ad51c06526f1
+                      uri: 'internal:/resources/working-capital-benchmark-2026'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-chemicals-process-sector-report-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 0f578752-59a4-5451-af8a-934f3e53c452
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 57bc1d5d-3186-5cd3-89c0-56fa78a49642
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_corporate:corporate-partner-priya-8d6e58'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-chemicals-process-sector-lead-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 35dc2d37-76df-5f0c-8674-3ea2482c7da2
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>Who leads this sector</h2><p>Priya Raman</p><p>Partner, Cybersecurity and Risk, and sector lead for Chemicals and Process. Based in Singapore.</p><p>Priya protected control systems at a chemical producer. She has led our control network reviews since they began.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Book a 30-minute call'
+                      options: {  }
+                      target_uuid: 5b096a9e-abbb-566c-9dcf-2dc5aa60183e
+                      uri: 'internal:/contact-talk-to-sales'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-chemicals-process-sector-lead-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--layout hx-sc-features-two-columns-layout'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9a0e9abd-0b2a-5d86-96ac-eae99cba9b9d
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>A report, an article and a webinar for plant and finance teams.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All insights'
+              options: {  }
+              target_uuid: 2db1ed17-6060-557d-8cf4-6bdeebc08531
+              uri: 'internal:/insights-resource-library'
+          pb_content_title:
+            -
+              value: 'Further reading'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a0621b58-3613-53ea-a08d-04821f289c05
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_rows_further_reading_5
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvja-faq
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c1a481f5-e586-5f8d-a48f-433b8aee67bb
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>A 30-minute call with Priya Raman, who leads the sector from Singapore. Bring your safety stock list.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Book a 30-minute call'
+              options: {  }
+              target_uuid: 5b096a9e-abbb-566c-9dcf-2dc5aa60183e
+              uri: 'internal:/contact-talk-to-sales'
+          pb_content_link_secondary:
+            -
+              title: 'Book a diagnostic'
+              options: {  }
+              target_uuid: 708a7900-b752-5fca-86e4-e15d44e80256
+              uri: 'internal:/solutions/two-hour-diagnostic'
+          pb_content_title:
+            -
+              value: 'Find out what your stock rules cost.'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

@@ -1,0 +1,23 @@
+_meta:
+  version: '1.0'
+  entity_type: taxonomy_term
+  uuid: f91107a1-d11b-51b7-bd6c-08ce5b689cda
+  bundle: fw_lists
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  name:
+    -
+      value: 'List: rows more announcements'
+  weight:
+    -
+      value: 30
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      langcode: en
+      alias: null

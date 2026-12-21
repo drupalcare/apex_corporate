@@ -1,0 +1,70 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: bec0d34b-5ded-5325-af79-142470fcc151
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    c2f7754b-9dd1-5c90-a320-521c1d9130bb: node
+    50d2772d-dc12-5394-904e-56a74dbbf0f2: file
+    12bdc645-00b9-5a6d-972f-d33c88533a9c: taxonomy_term
+    096138a8-707d-589f-981c-b96b9649775a: taxonomy_term
+    43bd22aa-fa6a-5b86-904e-c1fcbc6ca3e0: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Verrier Chemical: 12.4 million dollars of working capital released'
+  created:
+    -
+      value: 1795816800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-verrier-chemical-12-4-million-dollars-of-working-capital-rel-2
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"Verrier Chemical: 12.4 million dollars of working capital"}'
+  fw_row_address:
+    -
+      title: 'Verrier Chemical: 12.4 million dollars of working capital released'
+      options: {  }
+      target_uuid: c2f7754b-9dd1-5c90-a320-521c1d9130bb
+      uri: 'internal:/case-studies/verrier-chemical'
+  fw_row_image:
+    -
+      alt: 'Storage tanks and columns joined by pipes at a chemical plant.'
+      title: ''
+      width: 1600
+      height: 900
+      entity: 50d2772d-dc12-5394-904e-56a74dbbf0f2
+  fw_row_kicker:
+    -
+      value: Chemicals
+  fw_row_label:
+    -
+      value: 'A new inventory policy did it alone, with no change to the plants.'
+  fw_row_list:
+    -
+      entity: 12bdc645-00b9-5a6d-972f-d33c88533a9c
+    -
+      entity: 096138a8-707d-589f-981c-b96b9649775a
+    -
+      entity: 43bd22aa-fa6a-5b86-904e-c1fcbc6ca3e0

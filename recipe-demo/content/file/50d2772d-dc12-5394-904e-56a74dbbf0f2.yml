@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 50d2772d-dc12-5394-904e-56a74dbbf0f2
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: corporate-sector-chemicals-art.png
+  uri:
+    -
+      value: 'public://hatchout/corporate-sector-chemicals-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 20792
+  status:
+    -
+      value: true

@@ -1,0 +1,65 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c9a135da-fa37-5b1e-b9d8-3eee09ddfdcb
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    72213f3a-cabc-5d6a-b22b-c43ecb39a5fb: node
+    0d31542d-dab1-5e54-bdf8-5e11394f5331: file
+    e351f265-593f-5a6c-ad6a-dc5ffbf822c6: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Wrenlow Financial: 15 days to 5'
+  created:
+    -
+      value: 1796054400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-wrenlow-financial-15-days-to-5
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Wrenlow Financial: 15 days to 5'
+      options: {  }
+      target_uuid: 72213f3a-cabc-5d6a-b22b-c43ecb39a5fb
+      uri: 'internal:/case-studies/wrenlow-financial'
+  fw_row_image:
+    -
+      alt: 'A bank with four columns beside two stacks of coins.'
+      title: ''
+      width: 1600
+      height: 900
+      entity: 0d31542d-dab1-5e54-bdf8-5e11394f5331
+  fw_row_kicker:
+    -
+      value: 'Financial services, case study'
+  fw_row_label:
+    -
+      value: 'June 4, 2026'
+  fw_row_list:
+    -
+      entity: e351f265-593f-5a6c-ad6a-dc5ffbf822c6
+  fw_row_text:
+    -
+      value: '<p>Regulatory reports now come from one governed data layer, and no report has been late since.</p>'
+      format: fw_basic

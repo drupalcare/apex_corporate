@@ -1,0 +1,500 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f94591f2-0af5-588b-b386-ba5d20dfd6a4
+  bundle: pb_content
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'About this design'
+  created:
+    -
+      value: 1797816027
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-about-this-design
+  path:
+    -
+      alias: /about-this-design
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"About the APEX Corporate theme for Drupal: an invented consulting firm that shows the patterns, color scheme, fonts and regions."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: da40195e-98d0-5838-b849-f5620ae471b8
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5048f0d8-5b3a-556e-8114-a894c9fdc9da
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_corporate:corporate-theme-sketch-4300eb'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-this-design-callout-design-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 81169eaa-fba4-5e91-a8ec-af28c76afe10
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A real theme, an invented firm</p><h1>About this design</h1><p>This is a demo of the APEX Corporate theme for Drupal. The consulting firm, its people and results are invented. Nothing here is an offer, and no form sends or keeps your data.</p><p>We wrote a whole firm instead of filler text, so you can see how the theme holds long articles, case studies, office lists and forms. Good pages to start with are <a href="/">Home</a>, <a href="/case-studies/halden-group">a case study</a> and <a href="/industries/energy-and-utilities">an industry page</a>.</p><p>The theme was made by <a href="https://flashwebcenter.com/">Flash Web Center</a>, which builds Drupal sites like this.</p>'
+                      format: fw_full
+                  pb_content_link:
+                    -
+                      uri: 'https://www.drupal.org/project/apex_corporate'
+                      title: 'APEX Corporate, free on Drupal.org'
+                      options: {  }
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-this-design-callout-design-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3ba2701b-038c-5b5b-b950-45ad7d1e48c6
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Four things to look at while you click around.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'What the demo includes'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5e66703a-bbd0-5a33-a723-1740adbdfb31
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b2c99fb5-cf21-5346-a5da-cf424fb40ac1
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Every section is a ready-made pattern: heroes, flip cards, tabs, timelines, comparison tables and lists. Editors fill in the words.</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_corporate:corporate-icon-34a3f08ae8'
+                  pb_content_title:
+                    -
+                      value: Patterns
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-this-design-cards-design-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9edcd5de-fd86-5f2b-a3e8-97f839cd196a
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Navy, teal and copper, taken from the logo. One scheme sets the headings, links, buttons and bands on every page.</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_corporate:material/palette-1ad7dd2b'
+                  pb_content_title:
+                    -
+                      value: 'Color scheme'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-this-design-cards-design-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 79275108-e272-51c1-8d22-99bce5545ebd
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Inter Tight for headings, Source Sans 3 for reading and IBM Plex Mono for small labels. Body text is never under 16 pixels.</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_corporate:corporate-icon-f8f94e6afe'
+                  pb_content_title:
+                    -
+                      value: Fonts
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-this-design-cards-design-2-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: aefc962f-b4ef-5b63-ba3d-89fa98a25933
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The theme has 28 regions, from the top notice to the copyright line. A block moves from one to another without code.</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_corporate:corporate-icon-204fd908ab'
+                  pb_content_title:
+                    -
+                      value: Regions
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-this-design-cards-design-2-i4
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--icon-cards hx-sc-features-grid-icon-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 4
+          pb_display_grid_gap:
+            -
+              value: 16
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

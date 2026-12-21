@@ -1,0 +1,58 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: b42d6c72-da24-5a74-8eb7-a0891dfc405a
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    3f5106b6-0b13-54ae-91c2-1a62cb1f1d00: file
+    8cc588ad-2302-5352-b9d8-646ba74353c2: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Unplanned outage hours down at Merrowdale Utilities'
+  created:
+    -
+      value: 1795978800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-unplanned-outage-hours-down-at-merrowdale-utilities
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"Unplanned outage hours down at Merrowdale Utilities"}'
+  fw_row_figure:
+    -
+      value: 31%
+  fw_row_image:
+    -
+      alt: 'A map of a power network with the outages marked.'
+      title: ''
+      width: 1600
+      height: 511
+      entity: 3f5106b6-0b13-54ae-91c2-1a62cb1f1d00
+  fw_row_list:
+    -
+      entity: 8cc588ad-2302-5352-b9d8-646ba74353c2
+  fw_row_text:
+    -
+      value: '<p>Merrowdale Utilities joined its outage, asset and finance records. Crews now repair the parts most likely to fail next, before they fail.</p>'
+      format: fw_basic

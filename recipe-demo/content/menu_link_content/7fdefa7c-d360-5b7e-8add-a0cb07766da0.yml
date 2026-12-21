@@ -1,0 +1,46 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 7fdefa7c-d360-5b7e-8add-a0cb07766da0
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    9d44be46-b239-5944-a10b-c8d73dd058c2: menu_link_content
+    bd567fa5-df01-511b-a883-c71f11863a68: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: Offices
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options:
+        apex_icon:
+          svg: '<svg fill="currentColor" aria-hidden="true" class="apex-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M529.5-510.5Q550-531 550-560t-20.5-49.5Q509-630 480-630t-49.5 20.5Q410-589 410-560t20.5 49.5Q451-490 480-490t49.5-20.5ZM480-159q133-121 196.5-219.5T740-552q0-118-75.5-193T480-820q-109 0-184.5 75T220-552q0 75 65 173.5T480-159Zm0 79Q319-217 239.5-334.5T160-552q0-150 96.5-239T480-880q127 0 223.5 89T800-552q0 100-79.5 217.5T480-80Zm0-480Z"/></svg>'
+          position: before
+      target_uuid: bd567fa5-df01-511b-a883-c71f11863a68
+      uri: 'internal:/offices-locations'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 21
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:9d44be46-b239-5944-a10b-c8d73dd058c2'
+  revision_translation_affected:
+    -
+      value: true

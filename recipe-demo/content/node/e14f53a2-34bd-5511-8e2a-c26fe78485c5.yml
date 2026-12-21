@@ -1,0 +1,827 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e14f53a2-34bd-5511-8e2a-c26fe78485c5
+  bundle: apex_article
+  default_langcode: en
+  depends:
+    eb743ecf-320f-5ffb-8e90-af47287f5dab: taxonomy_term
+    64d3a086-ca7a-5957-ad06-f12fcc854a18: file
+    2db1ed17-6060-557d-8cf4-6bdeebc08531: node
+    44ad1511-a357-5b96-b74c-edd3a380f9e3: taxonomy_term
+    9fff47de-3d7e-5bb9-8680-e34950652c5b: taxonomy_term
+    6f7de389-6830-58c3-94a6-babca59c5ad1: taxonomy_term
+    230326c7-b277-5f6d-a6b9-ef6bb6aa2a2f: taxonomy_term
+    4856653e-f287-5e77-a616-a9bb9481577d: taxonomy_term
+    ec3d6bbb-efd6-50d6-83f6-8a75814095f1: taxonomy_term
+    f5aca311-a823-5d16-88f6-b9544c7dc76e: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Why ERP programs miss their close-cycle target, and the three controls that fix it'
+  created:
+    -
+      value: 1796148000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-erp-close
+  path:
+    -
+      alias: /insights/erp-close-cycle-target
+      langcode: en
+  apex_article_reading_time:
+    -
+      value: 3
+  apex_body:
+    -
+      value: '<h2>The target that slips</h2><p>Most ERP business cases carry the same line: the month-end close will fall from ten or eleven days to five. It reads well, and it is usually the first target to slip. The system goes live on time, the old one is switched off, and the next close takes as long as the last.</p><p>The reason is simple. The software automated the posting. Nobody redesigned the order in which people post, check and approve. The close is a sequence of handovers, and a faster system only means each person waits more efficiently for the one before.</p><h2>Control one: reconcile every day</h2><p>In most finance teams the bank, the stock ledger and the intercompany accounts are checked once a month, after it ends. Every error made since the first of the month then arrives on the same morning.</p><p>Move that work into the month. Pick the five accounts that cause the most late entries and reconcile them each working day, before noon. The first week is slow, because it uncovers old differences. By the third week most accounts take minutes, and a mistake is found by the person who made it, while they still remember why.</p><h2>Control two: lock the calendar</h2><p>Ask four people when the accruals are due and you often get four answers. Each department keeps its own list, so a late step is noticed only when somebody needs it.</p><p>Put every step on one calendar with a day, an hour and a name. Then lock it: after the cut-off, a late entry goes into the next month unless the controller agrees in writing. People test the lock once. When it holds, the last-minute rush stops, because there is no longer a reward for being last.</p><h2>Control three: give every journal an owner</h2><p>Manual journals are where the days go. Many exist because someone needed one years ago and no one was asked to stop it. Others repeat an entry the new system already makes.</p><p>List every manual journal for one month and write a name next to each. If nobody will sign for it, remove it. At Halden Group this exercise took the count from 340 to 61, and the ones that stayed have an owner who can explain them.</p><h2>The order matters</h2><p>Teams like to begin with the calendar, because it looks like progress. Locked too early, it only records how late everything is. Reconcile daily first, so the numbers arrive clean. Remove the journals nobody owns second. Lock the calendar last, when there is less to put on it.</p><p>Halden Group put all three in place and now closes in four days instead of eleven. The result has held for six quarters, and the controllers run it without us. None of it needed a change to the ERP.</p><h2>11 to 4</h2><p>working days to close the month at Halden Group</p><h2>340 to 61</h2><p>manual journals a month, each with a named owner</p><h2>6 quarters</h2><p>in a row at four days, run by the client’s own team</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: eb743ecf-320f-5ffb-8e90-af47287f5dab
+  apex_featured_image:
+    -
+      alt: 'Left, eleven bars that tower in the last three days. Right, four low and even bars with a check mark.'
+      title: ''
+      width: 1600
+      height: 600
+      entity: 64d3a086-ca7a-5957-ad06-f12fcc854a18
+  apex_published_date:
+    -
+      value: '2026-11-24T18:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: eea292f4-3371-5c5c-b680-470084d2ceba
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 09f7ac3d-27d3-5de0-aff4-94a30ba4c104
+                  bundle: link_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_title:
+                    -
+                      value: 'On this page'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-erp-close-prose-article-i1
+                  pb_link_section_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 22f9110f-54ed-5bb5-8a15-eef8b5f275f2
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#target'
+                              title: 'The target that slips'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-erp-close-prose-article-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 426ada51-41c3-5341-a983-d4ec4cc58110
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#daily'
+                              title: 'Control one: every day'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-erp-close-prose-article-i1-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: bd01287d-a5cd-5b4f-b877-870e390d636c
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#calendar'
+                              title: 'Control two: one calendar'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-erp-close-prose-article-i1-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: eda90994-5422-5462-9b92-de47dec68624
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#owners'
+                              title: 'Control three: an owner'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-erp-close-prose-article-i1-i4
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 87bd31f1-222f-5b2a-9f88-fc7266a3faf3
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#order'
+                              title: 'The order matters'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-erp-close-prose-article-i1-i5
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 414a5644-cca2-54bd-8fba-5dc131e5765b
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="target">The target that slips</h2><p>Most ERP business cases carry the same line: the month-end close will fall from ten or eleven days to five. It reads well, and it is usually the first target to slip. The system goes live on time, the old one is switched off, and the next close takes as long as the last.</p><p>The reason is simple. The software automated the posting. Nobody redesigned the order in which people post, check and approve. The close is a sequence of handovers, and a faster system only means each person waits more efficiently for the one before.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-erp-close-prose-article-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4e86e5db-27f5-54cb-b2e3-3ba9a756c0fe
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_corporate:corporate-late-journals-42f75c'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-erp-close-prose-article-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 93cb17d5-5a91-50ee-8226-e6c7c85d7fab
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="daily">Control one: reconcile every day</h2><p>In most finance teams the bank, the stock ledger and the intercompany accounts are checked once a month, after it ends. Every error made since the first of the month then arrives on the same morning.</p><p>Move that work into the month. Pick the five accounts that cause the most late entries and reconcile them each working day, before noon. The first week is slow, because it uncovers old differences. By the third week most accounts take minutes, and a mistake is found by the person who made it, while they still remember why.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-erp-close-prose-article-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d3de528c-5c9c-586e-8794-3ec2d8ba296a
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="calendar">Control two: lock the calendar</h2><p>Ask four people when the accruals are due and you often get four answers. Each department keeps its own list, so a late step is noticed only when somebody needs it.</p><p>Put every step on one calendar with a day, an hour and a name. Then lock it: after the cut-off, a late entry goes into the next month unless the controller agrees in writing. People test the lock once. When it holds, the last-minute rush stops, because there is no longer a reward for being last.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-erp-close-prose-article-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9d53e989-0846-5541-a5c6-fb8a8c97e3f1
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="owners">Control three: give every journal an owner</h2><p>Manual journals are where the days go. Many exist because someone needed one years ago and no one was asked to stop it. Others repeat an entry the new system already makes.</p><p>List every manual journal for one month and write a name next to each. If nobody will sign for it, remove it. At Halden Group this exercise took the count from 340 to 61, and the ones that stayed have an owner who can explain them.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-erp-close-prose-article-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 25b20178-aac5-5075-ae39-b8a68b32ce41
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="order">The order matters</h2><p>Teams like to begin with the calendar, because it looks like progress. Locked too early, it only records how late everything is. Reconcile daily first, so the numbers arrive clean. Remove the journals nobody owns second. Lock the calendar last, when there is less to put on it.</p><p>Halden Group put all three in place and now closes in four days instead of eleven. The result has held for six quarters, and the controllers run it without us. None of it needed a change to the ERP.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-erp-close-prose-article-i7
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 17d4792c-5f52-5dc5-a0e8-6d4f4587840a
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e4bfbc3d-8168-5f7b-a6f3-81ba5e413fef
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>working days to close the month at Halden Group</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: '11 to 4'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-erp-close-stats-article-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bcf9dfea-7587-5d1a-b1c0-7b6f70b47bde
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>manual journals a month, each with a named owner</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: '340 to 61'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-erp-close-stats-article-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4337d60a-5235-5ab5-a35d-6a526a62b906
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>in a row at four days, run by the client’s own team</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: '6 quarters'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-erp-close-stats-article-i3
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--figures hx-sc-features-grid-figures'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5384a31f-f8b5-5fe5-90b7-7ebb9bd82604
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Two articles and a report for finance and operations teams.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All insights'
+              options: {  }
+              target_uuid: 2db1ed17-6060-557d-8cf4-6bdeebc08531
+              uri: 'internal:/insights-resource-library'
+          pb_content_title:
+            -
+              value: 'Keep reading'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fd27eb3e-31d7-5ec2-8171-fca2786e211e
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_cards_related
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--latest hx-sc-rows-views-latest'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: cd9cc035-7c22-55ac-8a43-d5f0dd490b35
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f07d79ee-db59-57bb-9851-b984a0624d34
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Newsletter</p><h2>The Operating Brief</h2><p>One email a month: one benchmark, one client story and one change in regulation, written for finance and operations leaders.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-erp-close-form-newsletter-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5ae04156-8b0e-5e51-bf66-d3d49663d71b
+                  bundle: webform_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_webform:
+                    -
+                      target_id: fw_newsletter
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-erp-close-form-newsletter-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--signup hx-sc-features-two-columns-signup'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+  apex_summary:
+    -
+      value: 'Reconcile daily, give every journal an owner and lock the calendar. The article explains the order and why it matters.'
+  apex_tags:
+    -
+      entity: 44ad1511-a357-5b96-b74c-edd3a380f9e3
+    -
+      entity: 9fff47de-3d7e-5bb9-8680-e34950652c5b
+    -
+      entity: 6f7de389-6830-58c3-94a6-babca59c5ad1
+    -
+      entity: 230326c7-b277-5f6d-a6b9-ef6bb6aa2a2f
+    -
+      entity: 4856653e-f287-5e77-a616-a9bb9481577d
+    -
+      entity: ec3d6bbb-efd6-50d6-83f6-8a75814095f1
+    -
+      entity: f5aca311-a823-5d16-88f6-b9544c7dc76e
+  field_meta_tags:
+    -
+      value: '{"description":"Why a new ERP system rarely shortens the month-end close, and the three controls that do: daily reconciliation, one calendar, named owners.","title":"Why ERP programs miss their close-cycle target"}'

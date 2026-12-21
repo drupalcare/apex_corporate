@@ -1,0 +1,54 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 20003c59-b2fd-5559-a4da-201862808d35
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    4c39e325-73f7-5e64-a6c7-93069bfd0e69: node
+    dce3cbd0-460a-54be-b022-452466a23c0d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Merrowdale Utilities'
+  created:
+    -
+      value: 1795989600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-merrowdale-utilities-3
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: −31%
+  fw_row_link:
+    -
+      title: 'Read the case'
+      options: {  }
+      target_uuid: 4c39e325-73f7-5e64-a6c7-93069bfd0e69
+      uri: 'internal:/case-studies/merrowdale-utilities'
+  fw_row_list:
+    -
+      entity: dce3cbd0-460a-54be-b022-452466a23c0d
+  fw_row_text:
+    -
+      value: '<p>Unplanned outage hours down 31 percent, with 18 million dollars avoided.</p>'
+      format: fw_basic

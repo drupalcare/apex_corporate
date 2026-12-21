@@ -1,0 +1,67 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 27d1b8a2-7fc4-5fff-b716-52c472a02f6e
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    0724a7fa-cbd6-5ce2-915b-d447b42f3bc8: node
+    64831e40-940f-5a37-b848-42d1166500de: file
+    85e824a4-eefe-5664-8c10-d724ace0d116: taxonomy_term
+    f91107a1-d11b-51b7-bd6c-08ce5b689cda: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Scope 1 and 2 emissions down 62 percent against the 2019 baseline'
+  created:
+    -
+      value: 1795741200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-scope-1-and-2-emissions-down-62-percent-against-the-2019-bas
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"Scope 1 and 2 emissions down 62 percent against the 2019 baseline"}'
+  fw_row_address:
+    -
+      title: 'Scope 1 and 2 emissions down 62 percent against the 2019 baseline'
+      options: {  }
+      target_uuid: 0724a7fa-cbd6-5ce2-915b-d447b42f3bc8
+      uri: 'internal:/announcements/emissions-down-62-percent'
+  fw_row_image:
+    -
+      alt: 'Two wind turbines on a hill beside a chart of bars that get shorter.'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 64831e40-940f-5a37-b848-42d1166500de
+  fw_row_kicker:
+    -
+      value: 'April 21, 2026'
+  fw_row_label:
+    -
+      value: 'How the 14 offices got there, and what is left to do.'
+  fw_row_list:
+    -
+      entity: 85e824a4-eefe-5664-8c10-d724ace0d116
+    -
+      entity: f91107a1-d11b-51b7-bd6c-08ce5b689cda

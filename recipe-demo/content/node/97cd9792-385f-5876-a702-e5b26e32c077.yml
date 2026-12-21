@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 97cd9792-385f-5876-a702-e5b26e32c077
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    05c606a5-76fd-5d94-bd2e-ba6150c9ccc4: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Number to move'
+  created:
+    -
+      value: 1795860000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-number-to-move
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 05c606a5-76fd-5d94-bd2e-ba6150c9ccc4
+  fw_row_text:
+    -
+      value: '<p>1</p><p>Every program starts with one number that must move, and the person who owns it.</p>'
+      format: fw_basic

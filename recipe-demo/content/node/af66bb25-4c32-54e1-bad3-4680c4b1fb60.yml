@@ -1,0 +1,65 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: af66bb25-4c32-54e1-bad3-4680c4b1fb60
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    fcc0488b-8499-506b-bcf3-cd197bb31c00: node
+    85bb4b9b-293f-566c-8208-1cf865adff2d: file
+    5c22996b-2b3e-58e4-8afc-6ca670959fe2: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'APEX Corporate publishes the 2026 Utility Outage Economics Report'
+  created:
+    -
+      value: 1795752000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-apex-corporate-publishes-the-2026-utility-outage-economics-r
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"APEX Corporate publishes the 2026 Utility Outage Economics Report"}'
+  fw_row_address:
+    -
+      title: 'APEX Corporate publishes the 2026 Utility Outage Economics Report'
+      options: {  }
+      target_uuid: fcc0488b-8499-506b-bcf3-cd197bb31c00
+      uri: 'internal:/announcements/utility-outage-economics-report-2026'
+  fw_row_image:
+    -
+      alt: 'Two operators in a control room watch a map of the power network; one point is flagged.'
+      title: ''
+      width: 1600
+      height: 1400
+      entity: 85bb4b9b-293f-566c-8208-1cf865adff2d
+  fw_row_kicker:
+    -
+      value: Announcement
+  fw_row_list:
+    -
+      entity: 5c22996b-2b3e-58e4-8afc-6ca670959fe2
+  fw_row_text:
+    -
+      value: '<p>What one outage hour costs at 38 European distribution networks.</p>'
+      format: fw_basic

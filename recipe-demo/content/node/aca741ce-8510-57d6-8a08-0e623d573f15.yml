@@ -1,0 +1,61 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: aca741ce-8510-57d6-8a08-0e623d573f15
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    5c6a67cf-75a1-5dc0-adb2-2638da27c7fc: node
+    e2c5564d-16db-5620-8a33-8c6ff6564290: file
+    4f04749b-af74-55a5-9687-1b23c8f97c71: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'A benchmark study for your sector'
+  created:
+    -
+      value: 1795762800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-a-benchmark-study-for-your-sector
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'A benchmark study for your sector'
+      options: {  }
+      target_uuid: 5c6a67cf-75a1-5dc0-adb2-2638da27c7fc
+      uri: 'internal:/solutions/benchmark-study'
+  fw_row_image:
+    -
+      alt: "Three people and a consultant around a table with last quarter's numbers."
+      title: ''
+      width: 1600
+      height: 1000
+      entity: e2c5564d-16db-5620-8a33-8c6ff6564290
+  fw_row_kicker:
+    -
+      value: Service
+  fw_row_label:
+    -
+      value: 'The method behind this benchmark, run for your sector, with the questionnaire published.'
+  fw_row_list:
+    -
+      entity: 4f04749b-af74-55a5-9687-1b23c8f97c71

@@ -1,0 +1,46 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: eca33a0b-9138-5aff-adbc-67ad5a3bfcf4
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    ff02b606-b71d-5cb2-9149-abf2087597a3: menu_link_content
+    6d1d3653-b64f-52d6-86d0-25d1db813c7e: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'What clients say'
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options:
+        apex_icon:
+          svg: '<svg fill="currentColor" aria-hidden="true" class="apex-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m248-240 94-162q-5 1-11 1.5t-11 .5q-66 0-113-47t-47-113q0-66 47-113t113-47q66 0 113 47t47 113q0 21-5.5 41T458-480L320-240h-72Zm360 0 94-162q-5 1-11 1.5t-11 .5q-66 0-113-47t-47-113q0-66 47-113t113-47q66 0 113 47t47 113q0 21-5.5 41T818-480L680-240h-72ZM376.5-503.5Q400-527 400-560t-23.5-56.5Q353-640 320-640t-56.5 23.5Q240-593 240-560t23.5 56.5Q287-480 320-480t56.5-23.5Zm360 0Q760-527 760-560t-23.5-56.5Q713-640 680-640t-56.5 23.5Q600-593 600-560t23.5 56.5Q647-480 680-480t56.5-23.5ZM680-560Zm-360 0Z"/></svg>'
+          position: before
+      target_uuid: 6d1d3653-b64f-52d6-86d0-25d1db813c7e
+      uri: 'internal:/apex-testimonials'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 11
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:ff02b606-b71d-5cb2-9149-abf2087597a3'
+  revision_translation_affected:
+    -
+      value: true

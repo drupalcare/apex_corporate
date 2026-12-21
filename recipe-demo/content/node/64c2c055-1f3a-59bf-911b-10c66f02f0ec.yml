@@ -1,0 +1,64 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 64c2c055-1f3a-59bf-911b-10c66f02f0ec
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    4c39e325-73f7-5e64-a6c7-93069bfd0e69: node
+    5765693f-ffb1-5c31-9774-c9fa2b8d3f5b: file
+    43bd22aa-fa6a-5b86-904e-c1fcbc6ca3e0: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Merrowdale Utilities: 31 percent fewer outage hours'
+  created:
+    -
+      value: 1795813200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-merrowdale-utilities-31-percent-fewer-outage-hours-2
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"Merrowdale Utilities: 31 percent fewer outage hours"}'
+  fw_row_address:
+    -
+      title: 'Merrowdale Utilities: 31 percent fewer outage hours'
+      options: {  }
+      target_uuid: 4c39e325-73f7-5e64-a6c7-93069bfd0e69
+      uri: 'internal:/case-studies/merrowdale-utilities'
+  fw_row_image:
+    -
+      alt: 'Power lines, a substation and a wind turbine on low hills.'
+      title: ''
+      width: 1600
+      height: 900
+      entity: 5765693f-ffb1-5c31-9774-c9fa2b8d3f5b
+  fw_row_kicker:
+    -
+      value: Energy
+  fw_row_label:
+    -
+      value: 'Outage, asset and finance records were joined into one data layer.'
+  fw_row_list:
+    -
+      entity: 43bd22aa-fa6a-5b86-904e-c1fcbc6ca3e0

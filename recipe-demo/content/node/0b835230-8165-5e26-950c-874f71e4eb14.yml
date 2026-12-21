@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0b835230-8165-5e26-950c-874f71e4eb14
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    c0daaa82-2847-57e5-8f2e-299da8dd472f: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What the CSRD reporting deadline requires from your finance systems'
+  created:
+    -
+      value: 1795996800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-what-the-csrd-reporting-deadline-requires-from-your-finance-2
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"What the CSRD reporting deadline requires from your finance"}'
+  fw_row_list:
+    -
+      entity: c0daaa82-2847-57e5-8f2e-299da8dd472f
+  fw_row_text:
+    -
+      value: '<p><strong>Article.</strong> Which data points need a source system, which can stay in a spreadsheet, and who signs each one.</p><p><a href="/insights/csrd-finance-systems">Read the article</a></p>'
+      format: fw_basic

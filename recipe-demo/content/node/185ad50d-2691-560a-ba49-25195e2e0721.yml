@@ -1,0 +1,1647 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 185ad50d-2691-560a-ba49-25195e2e0721
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    270c473f-d86b-57a7-8da0-3d5229cdc1e6: node
+    7e6ba6ae-5130-5ef6-869a-69b5f6bcb624: node
+    0b4a0daf-3161-59cc-bfa3-93ae20db2d91: node
+    4fc04e75-2139-5771-a66e-952902f7852e: node
+    8dc180bf-7c13-5fb3-ac8d-5d58d749bd51: node
+    bbf222cc-bd21-50eb-8fa5-416397e877b7: node
+    73b8c0c9-e1aa-5d61-889e-c6e2d6c99bb8: node
+    2db1ed17-6060-557d-8cf4-6bdeebc08531: node
+    708a7900-b752-5fca-86e4-e15d44e80256: node
+    5b096a9e-abbb-566c-9dcf-2dc5aa60183e: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'APEX Corporate'
+  created:
+    -
+      value: 1797816027
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-home
+  path:
+    -
+      alias: /home
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"APEX Corporate is a consulting firm that fixes the operating model under your ERP: finance, supply chain and data programs."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 729d10f3-a81f-5a1d-acff-7e7cd530b5c2
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>01</p><h2>What we do</h2><p>Three of our six practices, each with the client result behind it.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All six practices'
+              options: {  }
+              target_uuid: 270c473f-d86b-57a7-8da0-3d5229cdc1e6
+              uri: 'internal:/solutions-index'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f8a3854c-2102-5699-9548-eb2ae696f58e
+          bundle: slideshow_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_slideshow_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5411b301-e21a-51cd-81f1-bcd6db3a9ade
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 95f10916-e802-53db-8110-769d3c6879fc
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_corporate:corporate-four-day-close-d82155'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-rows-practices-2-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 3be36035-13a8-5017-bdb3-4fe84d3e445e
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Halden Group: 11 days to 4</p><h3>Finance Transformation</h3><p>Close the books in days, not weeks. At Halden Group we rebuilt the close calendar and cut 340 manual journals to 61.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'See Finance Transformation'
+                              options: {  }
+                              target_uuid: 7e6ba6ae-5130-5ef6-869a-69b5f6bcb624
+                              uri: 'internal:/solutions/finance-transformation'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-rows-practices-2-i1-i2
+                  pb_content_slideshow_title:
+                    -
+                      value: Finance
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d6862c82-af37-5ab7-a333-02d3aea3e481
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 596aed4d-0f2c-516f-9437-f6f6c33aab7c
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_corporate:corporate-plant-network-917ff6'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-rows-practices-2-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 0c3ebd24-f444-5c45-8bc8-7463563d67c6
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Calderwick Manufacturing: +22%</p><h3>Supply Chain and Operations</h3><p>See and act on demand across every plant. Calderwick Manufacturing now gets 22 percent more from the same equipment in 14 plants.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'See Supply Chain and Operations'
+                              options: {  }
+                              target_uuid: 0b4a0daf-3161-59cc-bfa3-93ae20db2d91
+                              uri: 'internal:/solutions/supply-chain-and-operations'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-rows-practices-2-i2-i2
+                  pb_content_slideshow_title:
+                    -
+                      value: 'Supply chain'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9dbc352c-a506-5d90-af74-317616be5ae7
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: e3b2273d-dec2-567b-b10e-ae97b862f279
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_corporate:corporate-data-layer-a2b9c3'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-rows-practices-2-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8b161753-de4c-56ad-9448-dd2c44e64f1d
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Wrenlow Financial: 15 days to 5</p><h3>Data and AI Engineering</h3><p>One governed data layer that your regulators and your forecasters can both trust. Wrenlow Financial has not filed late since.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'See Data and AI Engineering'
+                              options: {  }
+                              target_uuid: 4fc04e75-2139-5771-a66e-952902f7852e
+                              uri: 'internal:/solutions/data-and-ai-engineering'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-rows-practices-2-i3-i2
+                  pb_content_slideshow_title:
+                    -
+                      value: 'Data and AI'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_bottom_navigation:
+            -
+              value: nav
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--slideshow-pillar hx-sc-band-slideshow-pillar'
+          pb_display_slide_animated_slides:
+            -
+              value: pb__animate_opacity
+          pb_display_slide_play_label:
+            -
+              value: false
+          pb_display_slide_play_stop:
+            -
+              value: 8000
+          pb_display_slide_prev_next:
+            -
+              value: false
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 89542e42-2349-5ae5-9b77-1670e63e9928
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>02</p><h2>Sectors we serve</h2><p>Six sectors, a deliberate limit. Turn a card to read what we fix there.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All industries'
+              options: {  }
+              target_uuid: 8dc180bf-7c13-5fb3-ac8d-5d58d749bd51
+              uri: 'internal:/industries-index'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5eb89478-4622-53cc-bb77-f109769a5a87
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a0a19e3d-8c83-5151-a7ae-a05615713c1a
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1fd4d176-76df-518c-86eb-6c13884a0b54
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Plant data is plentiful, yet decisions are still made in spreadsheets. We work on plant networks, inventory and cost to serve.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Manufacturing industry page'
+                              options: {  }
+                              target_uuid: 8dc180bf-7c13-5fb3-ac8d-5d58d749bd51
+                              uri: 'internal:/industries-index'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-links-sectors-2-i1-i2
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 994c050f-8dce-5686-a90b-4bb24669c3d3
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_corporate:corporate-sector-manufacturing-a23b47'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-links-sectors-2-i1-i1
+                  pb_content_title:
+                    -
+                      value: 'Manufacturing and Industrials'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_3d_height:
+                    -
+                      value: 239
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-home-links-sectors-2-i1 pb-pattern pb-pattern--3d-flip-box-hinge'
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 72c0404d-f087-569b-84f7-91f045c8cbf1
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 85f10a1d-47d3-54c4-89a6-2e48e888deb6
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The asset base was built for a load that no longer exists. We work on outage planning, assets and field crews.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Energy industry page'
+                              options: {  }
+                              target_uuid: bbf222cc-bd21-50eb-8fa5-416397e877b7
+                              uri: 'internal:/industries/energy-and-utilities'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-links-sectors-2-i2-i2
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: cf4521d5-8754-5412-8566-4d93b031b085
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_corporate:corporate-sector-energy-00b237'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-links-sectors-2-i2-i1
+                  pb_content_title:
+                    -
+                      value: 'Energy and Utilities'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_3d_height:
+                    -
+                      value: 239
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-home-links-sectors-2-i2 pb-pattern pb-pattern--3d-flip-box-hinge'
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: add934bb-eb55-573d-8572-1c15a6e1bd5c
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: eb3e49c2-ca6b-584a-bf65-8eef4c9496d0
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Clinical and claims data can no longer live apart. We work on supply, finance and reporting for care groups.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Healthcare industry page'
+                              options: {  }
+                              target_uuid: 8dc180bf-7c13-5fb3-ac8d-5d58d749bd51
+                              uri: 'internal:/industries-index'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-links-sectors-2-i3-i2
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: ac6dd31d-3954-58fa-8802-e99a36df2093
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_corporate:corporate-sector-healthcare-a946f7'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-links-sectors-2-i3-i1
+                  pb_content_title:
+                    -
+                      value: 'Healthcare and Life Sciences'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_3d_height:
+                    -
+                      value: 239
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-home-links-sectors-2-i3 pb-pattern pb-pattern--3d-flip-box-hinge'
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6822abd4-a9b4-5d6d-8ca8-a0dba3d364d0
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 65130364-6f88-5aee-9bf8-9828a59f0f77
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Regulatory reporting is now a data engineering problem. We build the data behind a report you can defend.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Financial services page'
+                              options: {  }
+                              target_uuid: 8dc180bf-7c13-5fb3-ac8d-5d58d749bd51
+                              uri: 'internal:/industries-index'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-links-sectors-2-i4-i2
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 82b5a2c0-80d2-5a96-bb05-acc522ee14a0
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_corporate:corporate-sector-finance-1c3960'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-links-sectors-2-i4-i1
+                  pb_content_title:
+                    -
+                      value: 'Financial Services'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_3d_height:
+                    -
+                      value: 239
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-home-links-sectors-2-i4 pb-pattern pb-pattern--3d-flip-box-hinge'
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3e3e2b19-1726-591f-a898-d51072948afc
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: bc75df53-8789-546b-ab12-3b0a7771027b
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The margin lives in the few shipments that go wrong. We work on fleet, warehouse and demand planning.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Logistics industry page'
+                              options: {  }
+                              target_uuid: 8dc180bf-7c13-5fb3-ac8d-5d58d749bd51
+                              uri: 'internal:/industries-index'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-links-sectors-2-i5-i2
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 7bf832c4-cacd-50d2-8aca-0cad3f83bc9b
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_corporate:corporate-sector-logistics-96b299'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-links-sectors-2-i5-i1
+                  pb_content_title:
+                    -
+                      value: 'Logistics and Transport'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_3d_height:
+                    -
+                      value: 239
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-home-links-sectors-2-i5 pb-pattern pb-pattern--3d-flip-box-hinge'
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b6c23afb-3474-54a9-8de2-b5cc5c21d556
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 5bb77eb0-f066-5df7-ae43-113951e6f319
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Working capital sits in stock rules written for another time. We rewrite the inventory policy.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Chemicals industry page'
+                              options: {  }
+                              target_uuid: 8dc180bf-7c13-5fb3-ac8d-5d58d749bd51
+                              uri: 'internal:/industries-index'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-links-sectors-2-i6-i2
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 3cbaff2f-f784-5d1b-bfad-33687f8b84d5
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_corporate:corporate-sector-chemicals-a5d564'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-home-links-sectors-2-i6-i1
+                  pb_content_title:
+                    -
+                      value: 'Chemicals and Process'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_3d_height:
+                    -
+                      value: 239
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-home-links-sectors-2-i6 pb-pattern pb-pattern--3d-flip-box-hinge'
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-grid
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 32
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e67713aa-f495-521e-b0ec-8300fdbe8c5d
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>03</p><h2>Client results</h2><p>Every result is named, carries its number and has somebody who will take your reference call.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'See client results'
+              options: {  }
+              target_uuid: 73b8c0c9-e1aa-5d61-889e-c6e2d6c99bb8
+              uri: 'internal:/case-studies-index'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e83fbc45-deee-57cb-80f5-f6d17fe67a95
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_rows_results
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvjb-ledger
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bf2e1d8e-2298-530e-b30d-0cafe6f179fa
+          bundle: card_three_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_card_left:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a335af47-9557-55d6-b6e5-b6720fa004e0
+                  bundle: card_text_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>We had three consultancies tell us what good looked like. APEX Corporate was the only one that stayed until my controllers could run the close without them.</p><p><strong>Ingrid Halden</strong> Group Chief Financial Officer, Halden Group</p>'
+                      format: fw_basic
+                  pb_content_link_new_tab:
+                    -
+                      value: false
+                  pb_content_title:
+                    -
+                      value: 'Sample client voice'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_card_link_mode:
+                    -
+                      value: title
+          pb_content_card_middle:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 65d7c1fc-f1fa-5d44-811f-0f230528fc85
+                  bundle: card_image_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_image_link_new_tab:
+                    -
+                      value: false
+                  pb_content_svg_card:
+                    -
+                      value: 'apex_corporate:corporate-close-team-141907'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+          pb_content_card_right:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4df500b9-d20e-5727-82f7-772213b1b73b
+                  bundle: card_text_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Halden Group had finished its ERP program and still could not report before the board met.</p><p>Manual journals went from 340 to 61. The close takes four days and has held for six quarters.</p><p><a href="/apex-testimonials">What other clients say</a></p>'
+                      format: fw_basic
+                  pb_content_link_new_tab:
+                    -
+                      value: false
+                  pb_content_title:
+                    -
+                      value: 'Eleven days to four'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_card_link_mode:
+                    -
+                      value: title
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_card_breakpoints:
+            -
+              value: pb__992
+          pb_display_card_layout_three:
+            -
+              value: l3_l6_l3
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-cards pb-sl-cards--spotlight hx-sc-cards-card-spotlight'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2ebb8cbb-5bb9-54d3-938c-44160026e45b
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>04</p><h2>Latest insights</h2><p>What we learn on client work, written so you can use it on Monday.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All insights'
+              options: {  }
+              target_uuid: 2db1ed17-6060-557d-8cf4-6bdeebc08531
+              uri: 'internal:/insights-resource-library'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1cbba020-0c4b-5b9c-b5bc-71990689394a
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_rows_insights
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvja-faq
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ea2f24d0-eb87-50cc-8521-d5a907265f59
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: def3e405-ae12-5b14-9925-309a4cf4fab1
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Newsletter</p><h2>The Operating Brief</h2><p>One email a month: one benchmark, one client story and one change in regulation, written for finance and operations leaders.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-form-newsletter-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2247b308-d4f6-5700-b12a-d73f74e2e631
+                  bundle: webform_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_webform:
+                    -
+                      target_id: fw_newsletter
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-form-newsletter-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--signup hx-sc-features-two-columns-signup'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 0d965393-e8e3-59b5-9514-16225eebef45
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8b59acbe-4092-5c0a-8a19-fdf54d07dfb0
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>05</p><h2>The firm</h2><dl><dt>People</dt><dd>1,840 people in 14 offices across 11 countries. The head office is in London. <a href="/about-us">About us</a></dd><dt>Strategic alliances</dt><dd>Cloud, ERP and data platform alliances, with technology and channel partners behind them. <a href="/partners-and-alliances">Partners and alliances</a></dd><dt>Sustainability</dt><dd>Scope 1 and 2 emissions down 62 percent against our 2019 baseline. Renewable electricity in every office since 2023. <a href="/sustainability-esg">Sustainability and ESG</a></dd></dl>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-rows-firm-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c1561147-f7e4-5e7a-b489-df0fe13c38c8
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_corporate:corporate-head-office-4196a0'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-home-rows-firm-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--layout hx-sc-features-two-columns-layout'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l8_l4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 269ddca0-a5c8-5940-a5e3-1192631cc81c
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Most engagements start with a two-hour diagnostic and a written point of view within ten working days.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Book a diagnostic'
+              options: {  }
+              target_uuid: 708a7900-b752-5fca-86e4-e15d44e80256
+              uri: 'internal:/solutions/two-hour-diagnostic'
+          pb_content_link_secondary:
+            -
+              title: 'Contact us'
+              options: {  }
+              target_uuid: 5b096a9e-abbb-566c-9dcf-2dc5aa60183e
+              uri: 'internal:/contact-talk-to-sales'
+          pb_content_title:
+            -
+              value: 'Bring us the number you need to move.'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

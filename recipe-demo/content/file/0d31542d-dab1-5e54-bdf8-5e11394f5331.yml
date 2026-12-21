@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 0d31542d-dab1-5e54-bdf8-5e11394f5331
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: corporate-sector-finance-art.png
+  uri:
+    -
+      value: 'public://hatchout/corporate-sector-finance-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 23977
+  status:
+    -
+      value: true

@@ -1,0 +1,941 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 83aa4ae5-bfbc-548f-8876-3a09c3c0e06b
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    270c473f-d86b-57a7-8da0-3d5229cdc1e6: node
+    7e6ba6ae-5130-5ef6-869a-69b5f6bcb624: node
+    0b4a0daf-3161-59cc-bfa3-93ae20db2d91: node
+    4fc04e75-2139-5771-a66e-952902f7852e: node
+    f29f688d-e6b8-5695-86a7-b1b9c174fe15: node
+    1f7930cb-77ed-5fee-a380-6bf6e76331bb: node
+    708a7900-b752-5fca-86e4-e15d44e80256: node
+    5b096a9e-abbb-566c-9dcf-2dc5aa60183e: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Change and Workforce Transformation'
+  created:
+    -
+      value: 1797816027
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-landing-transformation
+  path:
+    -
+      alias: /solutions/change-and-workforce-transformation
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Make the new way of working stick after go-live. We plan adoption first, train the people who do the work and measure it last."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c5013049-e155-5cee-9850-b51d54eb9b40
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 450aeee1-9cc5-53d0-ac26-7877ddc94e8f
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>What it fixes and what it covers</h2>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-transformation-what-it-fixes-and-covers-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1b7f105d-7d53-506e-a9ea-20a0faf77f1a
+                  bundle: wg_spec_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-landing-transformation-what-it-fixes-and-covers-i2 pb-sl-widget pb-sl-widget--spec'
+                  wg_content_spec_items:
+                    -
+                      term: 'What we see'
+                      description: 'The system works and people go back to the spreadsheet. Training was one week before go-live, the new roles were never written down, and managers cannot see who uses the new way of working and who does not.'
+                    -
+                      term: 'What we change'
+                      description: 'We write the new roles with the people who will hold them and train in the work itself, on real jobs. One adoption number is agreed before the program starts and read every month.'
+                    -
+                      term: 'What it covers'
+                      description: 'Operating model design, skills and training, and adoption measurement. Each change has an owner in your team who stays after we leave.'
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f71711db-0e5f-5bd2-8062-34e14334c820
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_corporate:corporate-roles-board-d601fc'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-transformation-what-it-fixes-and-covers-i3
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--layout hx-sc-features-two-columns-layout'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l8_l4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9d1d6f30-5479-50ba-a709-ccb9f731e47a
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Four steps. Open each one to see who does what.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'How the work runs'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8a24c550-afff-5c1c-b8a4-be1395e04e65
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1a67db2b-6145-5842-a71f-46e6504bfda4
+                  bundle: accordion_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_section:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: a2a30c6e-2564-5171-bfa6-741d3149149e
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: ff057fe0-3368-51c0-8323-6b7966b14c8a
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Two hours with three of your people and the numbers from last quarter. A partner leads it. You receive a written point of view within ten working days, whether or not you go further.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-transformation-how-the-work-runs-2-i1-i1-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'Step 1: The diagnostic'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: b77947cb-6da9-5859-ac9a-7c01826848f4
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 317270e9-5c42-580c-8cec-96dbd7f27d5a
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>We agree one adoption number, where it comes from and who reads it. The number is written down before the first training session, not after.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-transformation-how-the-work-runs-2-i1-i2-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'Step 2: Agree the number'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: c462fb88-f7a6-5779-a998-aa284ab1d8f4
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: fda6e28f-1887-5de0-9228-12e5d5eb3a7c
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>People learn on their own jobs, with a coach beside them for the first weeks. The coach comes from your team, and we train the coaches.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-transformation-how-the-work-runs-2-i1-i3-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'Step 3: Train on real work'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d1422730-56e8-59a1-a5f6-eac7a49626df
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 60aabf56-35b8-5c92-8d64-740d5eacaa23
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Your managers read the number every month while we watch. Ninety days after we leave we come back, read it again with your team and tell you what we find.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-transformation-how-the-work-runs-2-i1-i4-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'Step 4: Your team runs it'
+                  pb_display_accor_animated:
+                    -
+                      value: pb__animate_opacity
+                  pb_display_accor_indicator:
+                    -
+                      value: true
+                  pb_display_accor_open_first:
+                    -
+                      value: true
+                  pb_display_accor_show_expand:
+                    -
+                      value: true
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-landing-transformation-how-the-work-runs-2-i1 pb-sl-accordion pb-sl-accordion--timeline'
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 824c46b7-2665-5622-be0b-afeabfdac7a1
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_corporate:corporate-diagnostic-087534'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-transformation-how-the-work-runs-2-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-two-columns
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l8_l4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9de4fc67-fa83-5ff1-851c-005d98121f29
+          bundle: 3d_flip_box_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_3d_box_back:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: cebd1949-8765-59c6-8135-cfb7b470177c
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>After: they run the close alone. At Halden Group the last close we attended, we only watched. The four-day close has held for six quarters.</p><p><a href="/case-studies/halden-group">Read the case study</a></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_corporate:corporate-close-after-4d71af'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-transformation-client-result-for-this-practice-i2
+          pb_content_3d_box_front:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f3388784-718b-5c9a-a67d-f3b3d6dfcf3e
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Before: the controllers needed us in the room</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_corporate:corporate-close-team-141907'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-transformation-client-result-for-this-practice-i1
+          pb_display_3d_height:
+            -
+              value: 350
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'hx-sc-band-three-d-flip-box pb-pattern pb-pattern--3d-flip-box-hinge'
+          pb_display_flip_xy:
+            -
+              value: flip_y
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bd7ff59c-19f6-5147-8e36-cf984ff35070
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Most programs use two or three of them together.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All six practices'
+              options: {  }
+              target_uuid: 270c473f-d86b-57a7-8da0-3d5229cdc1e6
+              uri: 'internal:/solutions-index'
+          pb_content_title:
+            -
+              value: 'The other practices'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7b1d951a-6957-52d0-a273-412aa5fd9396
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--quick hx-sc-links-link-quick-links'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a30edf31-a689-5d58-86a2-dc2373c37df9
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Close the books in days, not weeks'
+                  pb_content_link_section_url:
+                    -
+                      title: 'Finance Transformation'
+                      options: {  }
+                      target_uuid: 7e6ba6ae-5130-5ef6-869a-69b5f6bcb624
+                      uri: 'internal:/solutions/finance-transformation'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-transformation-related-practices-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bb828fe4-c468-5839-bd77-5640f2274676
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'One plan for every plant'
+                  pb_content_link_section_url:
+                    -
+                      title: 'Supply Chain and Operations'
+                      options: {  }
+                      target_uuid: 0b4a0daf-3161-59cc-bfa3-93ae20db2d91
+                      uri: 'internal:/solutions/supply-chain-and-operations'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-transformation-related-practices-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 003da3a0-12d9-5f56-9afe-dd33db131c3e
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'One data layer to trust'
+                  pb_content_link_section_url:
+                    -
+                      title: 'Data and AI Engineering'
+                      options: {  }
+                      target_uuid: 4fc04e75-2139-5771-a66e-952902f7852e
+                      uri: 'internal:/solutions/data-and-ai-engineering'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-transformation-related-practices-2-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0ecff2ef-f12c-568f-ab5b-9b1f3f77f017
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'A new platform, no freeze'
+                  pb_content_link_section_url:
+                    -
+                      title: 'Cloud and ERP Modernization'
+                      options: {  }
+                      target_uuid: f29f688d-e6b8-5695-86a7-b1b9c174fe15
+                      uri: 'internal:/solutions/cloud-and-erp-modernization'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-transformation-related-practices-2-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 200df2fa-c3be-573d-a1db-2c170566ea5e
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Pass the audit, keep running'
+                  pb_content_link_section_url:
+                    -
+                      title: 'Cybersecurity and Risk'
+                      options: {  }
+                      target_uuid: 1f7930cb-77ed-5fee-a380-6bf6e76331bb
+                      uri: 'internal:/solutions/cybersecurity-and-risk'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-transformation-related-practices-2-i5
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b37f1bea-1048-5f4e-88dd-89a5d86237c8
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: "<p>Bring three people and last quarter's numbers. You receive a written point of view within ten working days.</p>"
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Book a diagnostic'
+              options: {  }
+              target_uuid: 708a7900-b752-5fca-86e4-e15d44e80256
+              uri: 'internal:/solutions/two-hour-diagnostic'
+          pb_content_link_secondary:
+            -
+              title: 'Contact us'
+              options: {  }
+              target_uuid: 5b096a9e-abbb-566c-9dcf-2dc5aa60183e
+              uri: 'internal:/contact-talk-to-sales'
+          pb_content_title:
+            -
+              value: 'Plan the change before the system goes live.'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

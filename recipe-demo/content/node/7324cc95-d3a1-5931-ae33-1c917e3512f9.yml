@@ -1,0 +1,701 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 7324cc95-d3a1-5931-ae33-1c917e3512f9
+  bundle: apex_event
+  default_langcode: en
+  depends:
+    31cbc2fd-b108-5dd6-93d9-131e9b3596b7: taxonomy_term
+    57c3330d-e245-5e8b-8aab-d178e2c80656: file
+    f93acad1-20ce-5175-8eb0-6bb5499c90df: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'CSRD reporting: what your finance systems must show'
+  created:
+    -
+      value: 1796047200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-csrd-finance-webinar
+  path:
+    -
+      alias: /events/csrd-finance-systems-webinar
+      langcode: en
+  apex_category:
+    -
+      entity: 31cbc2fd-b108-5dd6-93d9-131e9b3596b7
+  apex_event_attendance_mode:
+    -
+      value: online
+  apex_event_end:
+    -
+      value: '2027-03-11T22:00:00'
+  apex_event_start:
+    -
+      value: '2027-03-11T21:00:00'
+  apex_event_status:
+    -
+      value: scheduled
+  apex_event_type:
+    -
+      value: webinar
+  apex_featured_image:
+    -
+      alt: 'Three source systems feed one signed report.'
+      title: ''
+      width: 1600
+      height: 900
+      entity: 57c3330d-e245-5e8b-8aab-d178e2c80656
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 4b795001-ce1f-56d4-a083-1dea7e503eac
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>One hour, four parts. Open each one to see what is in it.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'What we will cover'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2474725b-bbd1-59a6-8802-66aec0a811e0
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d10bb529-4a68-51cb-8342-8a9d3ffba827
+                  bundle: accordion_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_section:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2c78288d-312e-5fa2-b4ed-c2843ffe9348
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: f3fa063a-0453-59d1-a414-91030f63f087
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Why a reporting deadline is a question about sources and owners before it is a question about software.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-page-csrd-finance-webinar-agenda-2-i1-i1-i1
+                          pb_content_accordion_title:
+                            -
+                              value: '3:00 p.m. What the question is'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: a16aa630-b54a-59de-9929-6baca1edd20c
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 3afadd3c-1016-506e-ba2a-a875be3cd94f
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Which figures come from one system, which from several and which by hand, and what each needs.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-page-csrd-finance-webinar-agenda-2-i1-i2-i1
+                          pb_content_accordion_title:
+                            -
+                              value: '3:15 p.m. Sorting the data points'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 98c71552-687e-5168-a629-c57388c5075a
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: acad1787-c276-5ae0-88c0-cc64a1172579
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>How to write the data owner and the rule owner beside every figure, and what to do when they are the same person.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-page-csrd-finance-webinar-agenda-2-i1-i3-i1
+                          pb_content_accordion_title:
+                            -
+                              value: '3:35 p.m. Naming a signer'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 71d99d2c-783b-56d0-a70c-57dabfa6d365
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 074e1f55-7bab-557b-9bfe-1cbe8e96eed8
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Ten minutes of questions, taken live. Send one with your registration if you would rather not ask it in front of the group.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-page-csrd-finance-webinar-agenda-2-i1-i4-i1
+                          pb_content_accordion_title:
+                            -
+                              value: '3:50 p.m. Your questions'
+                  pb_display_accor_animated:
+                    -
+                      value: pb__animate_opacity
+                  pb_display_accor_indicator:
+                    -
+                      value: true
+                  pb_display_accor_open_first:
+                    -
+                      value: true
+                  pb_display_accor_show_expand:
+                    -
+                      value: true
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-page-csrd-finance-webinar-agenda-2-i1 pb-sl-accordion pb-sl-accordion--timeline'
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 36f22864-a1d6-5ee7-961f-ba2a87c166ef
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_corporate:corporate-csrd-signer-4dd800'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-csrd-finance-webinar-agenda-2-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-two-columns
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l8_l4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1c038a09-124c-5941-aae3-c16d2ca4a0cd
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ab323703-d48a-5eb1-bac5-70f9764e0191
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_corporate:corporate-partner-marcus-b4e74a'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-csrd-finance-webinar-speaker-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c759087b-f9d7-5949-a902-f6639dacc960
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>Your speaker</h2><p>Marcus Oyelaran</p><p>Partner, Finance Transformation. Based in London.</p><p>A former group controller, Marcus has sat through slow closes himself. He wrote the article that this session follows, and he leads our work with banks, insurers and treasury teams.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Meet the leadership'
+                      options: {  }
+                      target_uuid: f93acad1-20ce-5175-8eb0-6bb5499c90df
+                      uri: 'internal:/leadership-our-people'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-csrd-finance-webinar-speaker-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--layout hx-sc-features-two-columns-layout'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9b40f8bb-efa4-53f0-b59a-2d4f0e8c1cc2
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 673d30a7-2516-5876-86bc-83f838434b9c
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="registration">Save a seat</h2><p>The session is for finance and reporting leaders and the people who answer to an auditor for the figures. You do not need to prepare. If you can, bring one figure from your last report and the name of the person who would sign it.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-csrd-finance-webinar-registration-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b68946f1-ebcc-5b60-828d-e1ecde9ba460
+                  bundle: webform_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_title:
+                    -
+                      value: 'Register for the webinar'
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_content_webform:
+                    -
+                      target_id: fw_csrd_finance_systems_webinar
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-csrd-finance-webinar-registration-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-two-columns
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+  apex_summary:
+    -
+      value: 'Which data points need a source system, which can stay in a spreadsheet, and who signs each one.'
+  field_meta_tags:
+    -
+      value: '{"description":"A one-hour webinar on March 11, 2027: which data points need a source system, who signs each one, and your questions answered live.","title":"CSRD reporting: what your finance systems must show"}'

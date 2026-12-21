@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2e071150-5e31-57fb-8d7c-078b80372b85
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    eda28ed5-a5c5-503e-b5c7-714d74b2c624: file
+    c4b2e507-2edf-5bb7-b564-2defc58a203c: node
+    f8b534fd-3506-58cf-b05a-a057ba7038e5: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Merrowdale Utilities'
+  created:
+    -
+      value: 1796007600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-merrowdale-utilities-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_image:
+    -
+      alt: 'A power line and a row of lit houses; three dark houses are circled, without power.'
+      title: ''
+      width: 1600
+      height: 900
+      entity: eda28ed5-a5c5-503e-b5c7-714d74b2c624
+  fw_row_kicker:
+    -
+      value: '6 days'
+  fw_row_link:
+    -
+      title: 'Read the case'
+      options: {  }
+      target_uuid: c4b2e507-2edf-5bb7-b564-2defc58a203c
+      uri: 'internal:/apex-case-studies'
+  fw_row_list:
+    -
+      entity: f8b534fd-3506-58cf-b05a-a057ba7038e5
+  fw_row_text:
+    -
+      value: '<p>Regulatory pack ready in 6 days instead of 5 weeks, built from one data layer.</p>'
+      format: fw_basic

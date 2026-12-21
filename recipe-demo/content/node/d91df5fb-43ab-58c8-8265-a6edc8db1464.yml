@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d91df5fb-43ab-58c8-8265-a6edc8db1464
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    2046066e-813e-5fdb-b7fa-bc0c7205b2ac: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Faster close at Halden Group'
+  created:
+    -
+      value: 1795874400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-faster-close-at-halden-group-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 2046066e-813e-5fdb-b7fa-bc0c7205b2ac
+  fw_row_text:
+    -
+      value: '<p>64%</p><p>A month-end close cut from eleven days to four, held for six quarters. The method carries over to a group of entities.</p>'
+      format: fw_basic

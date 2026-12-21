@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d18ccad7-1b65-574a-95c8-5c2ad609cbea
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    963956fa-9128-5502-97f9-08fbee1b668f: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'More from the same equipment at Calderwick Manufacturing'
+  created:
+    -
+      value: 1795939200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-more-from-the-same-equipment-at-calderwick-manufacturing
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"More from the same equipment at Calderwick Manufacturing"}'
+  fw_row_list:
+    -
+      entity: 963956fa-9128-5502-97f9-08fbee1b668f
+  fw_row_text:
+    -
+      value: '<p>22%</p><p>Fourteen plants now plan sales, stock and production together, and the line managers check the plan every week.</p>'
+      format: fw_basic

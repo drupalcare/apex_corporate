@@ -1,0 +1,63 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e494e30f-ca0e-5e81-9e8b-1f79d8feec7e
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    4c39e325-73f7-5e64-a6c7-93069bfd0e69: node
+    23e55188-aed9-5e8c-b695-8ec913d8c4e2: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Callum Reyes, Head of Network Operations, Merrowdale Utilities'
+  created:
+    -
+      value: 1796108400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-callum-reyes-head-of-network-operations-merrowdale-utilities
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"Callum Reyes, Head of Network Operations, Merrowdale Utilities"}'
+  fw_row_address:
+    -
+      title: 'Callum Reyes, Head of Network Operations, Merrowdale Utilities'
+      options: {  }
+      target_uuid: 4c39e325-73f7-5e64-a6c7-93069bfd0e69
+      uri: 'internal:/case-studies/merrowdale-utilities'
+  fw_row_facet:
+    -
+      value: energy-and-utilities
+  fw_row_kicker:
+    -
+      value: 'October 8, 2026'
+  fw_row_label:
+    -
+      value: 'Sample client voice'
+  fw_row_list:
+    -
+      entity: 23e55188-aed9-5e8c-b695-8ec913d8c4e2
+  fw_row_text:
+    -
+      value: '<p>Energy</p><p>Our asset, outage and finance records finally agree. The crews now know which part to repair next, and the regulator sees the same number we do.</p>'
+      format: fw_basic

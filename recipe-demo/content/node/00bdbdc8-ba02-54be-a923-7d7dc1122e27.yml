@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 00bdbdc8-ba02-54be-a923-7d7dc1122e27
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    2046066e-813e-5fdb-b7fa-bc0c7205b2ac: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Late reports at Wrenlow Financial since'
+  created:
+    -
+      value: 1795878000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-late-reports-at-wrenlow-financial-since
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 2046066e-813e-5fdb-b7fa-bc0c7205b2ac
+  fw_row_text:
+    -
+      value: '<p>0</p><p>No regulatory submission has been late since the data layer went in.</p>'
+      format: fw_basic

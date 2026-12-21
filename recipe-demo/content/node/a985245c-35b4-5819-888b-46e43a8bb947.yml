@@ -1,0 +1,68 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a985245c-35b4-5819-888b-46e43a8bb947
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    60013817-a8fa-5e3d-8d8b-65ec907666f7: node
+    49c7e3a0-a0db-5610-8c5d-e3b3c8b37112: file
+    e351f265-593f-5a6c-ad6a-dc5ffbf822c6: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Calderwick Manufacturing: 22 percent more from the same equipment'
+  created:
+    -
+      value: 1796061600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-calderwick-manufacturing-22-percent-more-from-the-same-equip
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"Calderwick Manufacturing: 22 percent more from the same equipment"}'
+  fw_row_address:
+    -
+      title: 'Calderwick Manufacturing: 22 percent more from the same equipment'
+      options: {  }
+      target_uuid: 60013817-a8fa-5e3d-8d8b-65ec907666f7
+      uri: 'internal:/case-studies/calderwick-manufacturing'
+  fw_row_image:
+    -
+      alt: 'Boxes on a conveyor in front of a factory.'
+      title: ''
+      width: 1600
+      height: 900
+      entity: 49c7e3a0-a0db-5610-8c5d-e3b3c8b37112
+  fw_row_kicker:
+    -
+      value: 'Manufacturing, case study'
+  fw_row_label:
+    -
+      value: 'September 3, 2026'
+  fw_row_list:
+    -
+      entity: e351f265-593f-5a6c-ad6a-dc5ffbf822c6
+  fw_row_text:
+    -
+      value: '<p>Fourteen plants work to one plan for sales, stock and production, checked every week by the line managers.</p>'
+      format: fw_basic

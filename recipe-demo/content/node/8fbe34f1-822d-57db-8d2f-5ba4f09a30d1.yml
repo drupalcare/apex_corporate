@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8fbe34f1-822d-57db-8d2f-5ba4f09a30d1
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    05c606a5-76fd-5d94-bd2e-ba6150c9ccc4: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The office that leads this work'
+  created:
+    -
+      value: 1795856400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-office-that-leads-this-work
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 05c606a5-76fd-5d94-bd2e-ba6150c9ccc4
+  fw_row_text:
+    -
+      value: '<p>Chicago</p><p>Chicago covers change programs, logistics and transport.</p>'
+      format: fw_basic

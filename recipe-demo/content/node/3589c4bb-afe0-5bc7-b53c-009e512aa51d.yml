@@ -1,0 +1,65 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 3589c4bb-afe0-5bc7-b53c-009e512aa51d
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    5530a238-0fa6-599d-be94-451ce7f6a565: node
+    57c3330d-e245-5e8b-8aab-d178e2c80656: file
+    9326edea-5ee9-54ae-8ce2-f4ea42bb2a6d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What the CSRD reporting deadline requires from your finance systems'
+  created:
+    -
+      value: 1796036400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-what-the-csrd-reporting-deadline-requires-from-your-finance
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"What the CSRD reporting deadline requires from your finance"}'
+  fw_row_address:
+    -
+      title: 'What the CSRD reporting deadline requires from your finance systems'
+      options: {  }
+      target_uuid: 5530a238-0fa6-599d-be94-451ce7f6a565
+      uri: 'internal:/insights/csrd-finance-systems'
+  fw_row_image:
+    -
+      alt: 'Three source systems feed one signed report.'
+      title: ''
+      width: 1600
+      height: 900
+      entity: 57c3330d-e245-5e8b-8aab-d178e2c80656
+  fw_row_kicker:
+    -
+      value: Article
+  fw_row_list:
+    -
+      entity: 9326edea-5ee9-54ae-8ce2-f4ea42bb2a6d
+  fw_row_text:
+    -
+      value: '<p>Which data points need a source system, which can stay in a spreadsheet, and who signs each one.</p>'
+      format: fw_basic

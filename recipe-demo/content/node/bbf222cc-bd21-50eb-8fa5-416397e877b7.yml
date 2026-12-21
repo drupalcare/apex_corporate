@@ -1,0 +1,1100 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: bbf222cc-bd21-50eb-8fa5-416397e877b7
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    270c473f-d86b-57a7-8da0-3d5229cdc1e6: node
+    4fc04e75-2139-5771-a66e-952902f7852e: node
+    0b4a0daf-3161-59cc-bfa3-93ae20db2d91: node
+    1f7930cb-77ed-5fee-a380-6bf6e76331bb: node
+    7e6ba6ae-5130-5ef6-869a-69b5f6bcb624: node
+    73b8c0c9-e1aa-5d61-889e-c6e2d6c99bb8: node
+    4c10ec7d-ec48-5121-a2d9-402f31bacf42: node
+    5b096a9e-abbb-566c-9dcf-2dc5aa60183e: node
+    2db1ed17-6060-557d-8cf4-6bdeebc08531: node
+    708a7900-b752-5fca-86e4-e15d44e80256: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Energy and Utilities'
+  created:
+    -
+      value: 1797816027
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-landing-energy
+  path:
+    -
+      alias: /industries/energy-and-utilities
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"How APEX Corporate helps energy and utility companies cut outage hours, shorten regulatory reporting and plan field crews, with client results."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2941ed4f-41d7-58d2-97fe-28c3c3ab9e7f
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6a93d24a-8147-51c4-a931-240f6caa4cce
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>What we see in utilities</h2>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-energy-rows-problems-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a65e1078-616e-531d-854b-0427b664afbd
+                  bundle: wg_spec_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-landing-energy-rows-problems-i2 pb-sl-widget pb-sl-widget--spec'
+                  wg_content_spec_items:
+                    -
+                      term: 'Records that disagree'
+                      description: 'Asset records, condition data and the finance register sit in separate systems, and no two agree.'
+                    -
+                      term: 'Shorter deadlines'
+                      description: 'Regulators want reports sooner, while nobody has written down where the data comes from.'
+                    -
+                      term: 'Retiring crews'
+                      description: 'Field crews retire faster than apprentices replace them, and the schedule lives in one head.'
+                    -
+                      term: 'Cases on instinct'
+                      description: 'Investment is argued on engineering judgment, because the cost of an outage hour was never worked out.'
+                    -
+                      term: 'Open networks'
+                      description: 'Plant control networks were never meant to be reached from the office. Now they are.'
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9931f1f0-ed38-5129-a3fc-7f09c33ca8ef
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_corporate:corporate-control-room-94a134'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-energy-rows-problems-i3
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--layout hx-sc-features-two-columns-layout'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l8_l4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 19625b93-54a7-52e8-a83a-7111edfe674e
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Four of our six practices work in this sector.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All six practices'
+              options: {  }
+              target_uuid: 270c473f-d86b-57a7-8da0-3d5229cdc1e6
+              uri: 'internal:/solutions-index'
+          pb_content_title:
+            -
+              value: 'How we help'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b9cb2be1-9033-5a05-9d96-de9ef8c24f29
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d5647a70-6a45-5311-b3c6-6b6e454fa553
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 6f573e11-eb09-5415-83d5-8374a70a4fed
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_corporate:corporate-asset-data-1ac9aa'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-energy-tabs-practices-2-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 862a085f-4144-5852-ac87-cb2041c00ee1
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Data and AI Engineering</p><h3>One record for every asset</h3><p>We join asset, outage and finance data into one layer, so the register, the control room and the regulator see the same number.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'See the practice'
+                              options: {  }
+                              target_uuid: 4fc04e75-2139-5771-a66e-952902f7852e
+                              uri: 'internal:/solutions/data-and-ai-engineering'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-energy-tabs-practices-2-i1-i2
+                  pb_content_tab_name:
+                    -
+                      value: Data
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fd672baf-1450-5298-9484-5b53630c4546
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d747e35e-0b64-50cf-b59e-c771a2f0b361
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_corporate:corporate-crew-planning-09e1ec'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-energy-tabs-practices-2-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 55194022-7c93-5af2-af09-75b9546241a0
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Supply Chain and Operations</p><h3>The right crew, the right part</h3><p>Spare-parts policy, crew scheduling and contractor performance, planned together, so a crew arrives with the part it needs.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'See the practice'
+                              options: {  }
+                              target_uuid: 0b4a0daf-3161-59cc-bfa3-93ae20db2d91
+                              uri: 'internal:/solutions/supply-chain-and-operations'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-energy-tabs-practices-2-i2-i2
+                  pb_content_tab_name:
+                    -
+                      value: Operations
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0be265d7-ee1b-52a9-9c9b-814b74abdeca
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 6de92694-00c8-5731-8d59-c170ad287936
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_corporate:corporate-network-security-d89bb2'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-energy-tabs-practices-2-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 72a8b28c-f7aa-51e5-86ac-55b672324cba
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Cybersecurity and Risk</p><h3>Safe to reach, hard to break into</h3><p>We separate control networks from office networks, settle who can reach what, and prepare the evidence your regulator asks for.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'See the practice'
+                              options: {  }
+                              target_uuid: 1f7930cb-77ed-5fee-a380-6bf6e76331bb
+                              uri: 'internal:/solutions/cybersecurity-and-risk'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-energy-tabs-practices-2-i3-i2
+                  pb_content_tab_name:
+                    -
+                      value: Security
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 76178116-0066-5344-9dbb-b29df6fe8078
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f3dcbde1-3c31-5fe8-be97-42a35f71c148
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_corporate:corporate-cost-allocation-82d8f2'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-energy-tabs-practices-2-i4-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 04855bef-9038-5ff3-9202-a6fbf6b5636d
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Finance Transformation</p><h3>Costs a regulator can follow</h3><p>Regulatory cost allocation and the close calendar behind it, so every charge can be traced to the asset it paid for.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'See the practice'
+                              options: {  }
+                              target_uuid: 7e6ba6ae-5130-5ef6-869a-69b5f6bcb624
+                              uri: 'internal:/solutions/finance-transformation'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-energy-tabs-practices-2-i4-i2
+                  pb_content_tab_name:
+                    -
+                      value: Finance
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--tabs-folder hx-sc-band-tabs-folder'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_opacity
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: false
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bdf6b5a5-3552-55ff-9823-f0265b125691
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Turn a tile to read how each number came about.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All client results'
+              options: {  }
+              target_uuid: 73b8c0c9-e1aa-5d61-889e-c6e2d6c99bb8
+              uri: 'internal:/case-studies-index'
+          pb_content_title:
+            -
+              value: 'Results in the sector'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 928f5ef2-ed9e-5888-b7d4-14766bc0fec0
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_stats_results
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvjf-figures
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 48ac46be-e31f-5cf7-b2b1-0ae2a06cb878
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4fd36998-8f0c-5cb6-9939-2a66c5c612e0
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_corporate:corporate-outage-report-ae01b6'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-energy-callout-report-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 09e4711d-78d2-592f-9cd1-8aefb263bb00
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Report, 44 pages, PDF</p><h2>The 2026 Utility Outage Economics Report</h2><p>What one outage hour costs, worked out for 38 European distribution networks. We publish the model we used, so you can run it on your own data.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Download the report'
+                      options: {  }
+                      target_uuid: 4c10ec7d-ec48-5121-a2d9-402f31bacf42
+                      uri: 'internal:/resources/utility-outage-economics-2026'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-energy-callout-report-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 55d8ea8f-0adf-5d8e-bca2-9b6305c96585
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 44813bbf-b8c3-5037-a5c8-75bc2d124394
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_corporate:corporate-sector-lead-0b9d14'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-energy-team-lead-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 93d598d7-c499-56a9-b003-2d5a5cd98751
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Who leads this sector</p><h2>Helena Vasquez</h2><p>Partner, Supply Chain and Operations, and sector lead for Energy and Utilities. Based in Amsterdam.</p><p>She spent twelve years in network operations at a European distribution operator, four of them running its outage management program.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Book a 30-minute call'
+                      options: {  }
+                      target_uuid: 5b096a9e-abbb-566c-9dcf-2dc5aa60183e
+                      uri: 'internal:/contact-talk-to-sales'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-energy-team-lead-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--layout hx-sc-features-two-columns-layout'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f4b742ce-05c3-5d50-b20b-9ac5c071844a
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>An article, a report and a webinar for network and finance teams.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All insights'
+              options: {  }
+              target_uuid: 2db1ed17-6060-557d-8cf4-6bdeebc08531
+              uri: 'internal:/insights-resource-library'
+          pb_content_title:
+            -
+              value: 'Further reading'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 849ec681-b77f-52ce-ae07-52e136b2a5fb
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_rows_reading
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvja-faq
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1d14d49e-8363-5561-a393-93090ec8fdf6
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>A 30-minute call with Helena Vasquez, who leads the sector from Amsterdam. Bring three months of outage records.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Book a 30-minute call'
+              options: {  }
+              target_uuid: 5b096a9e-abbb-566c-9dcf-2dc5aa60183e
+              uri: 'internal:/contact-talk-to-sales'
+          pb_content_link_secondary:
+            -
+              title: 'Book a diagnostic'
+              options: {  }
+              target_uuid: 708a7900-b752-5fca-86e4-e15d44e80256
+              uri: 'internal:/solutions/two-hour-diagnostic'
+          pb_content_title:
+            -
+              value: 'Find out what your outage data is worth.'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

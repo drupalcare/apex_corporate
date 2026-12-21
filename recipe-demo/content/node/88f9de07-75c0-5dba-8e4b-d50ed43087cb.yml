@@ -1,0 +1,65 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 88f9de07-75c0-5dba-8e4b-d50ed43087cb
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    7037f511-2744-53db-8790-e54f8fe5c474: node
+    7da712b0-9433-54f4-a135-1fe09548052d: file
+    e351f265-593f-5a6c-ad6a-dc5ffbf822c6: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Halden Group: 11 days to 4'
+  created:
+    -
+      value: 1796068800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-halden-group-11-days-to-4
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Halden Group: 11 days to 4'
+      options: {  }
+      target_uuid: 7037f511-2744-53db-8790-e54f8fe5c474
+      uri: 'internal:/case-studies/halden-group'
+  fw_row_image:
+    -
+      alt: 'Three finance colleagues at a desk under a wall calendar with the first four days filled.'
+      title: ''
+      width: 1600
+      height: 1895
+      entity: 7da712b0-9433-54f4-a135-1fe09548052d
+  fw_row_kicker:
+    -
+      value: 'Finance, case study'
+  fw_row_label:
+    -
+      value: 'November 12, 2026'
+  fw_row_list:
+    -
+      entity: e351f265-593f-5a6c-ad6a-dc5ffbf822c6
+  fw_row_text:
+    -
+      value: '<p>An industrial group had finished its ERP program and still could not report before its board met. One calendar changed that.</p>'
+      format: fw_basic

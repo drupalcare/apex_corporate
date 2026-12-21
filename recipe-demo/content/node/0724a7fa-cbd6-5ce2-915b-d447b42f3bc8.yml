@@ -1,0 +1,229 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0724a7fa-cbd6-5ce2-915b-d447b42f3bc8
+  bundle: apex_announcement
+  default_langcode: en
+  depends:
+    11ee9150-d782-5b36-adee-29181e49254a: taxonomy_term
+    64831e40-940f-5a37-b848-42d1166500de: file
+    55678be2-4722-5c5b-9ea2-be420f084e97: node
+    bd567fa5-df01-511b-a883-c71f11863a68: node
+    44ad1511-a357-5b96-b74c-edd3a380f9e3: taxonomy_term
+    9fff47de-3d7e-5bb9-8680-e34950652c5b: taxonomy_term
+    6f7de389-6830-58c3-94a6-babca59c5ad1: taxonomy_term
+    230326c7-b277-5f6d-a6b9-ef6bb6aa2a2f: taxonomy_term
+    4856653e-f287-5e77-a616-a9bb9481577d: taxonomy_term
+    ec3d6bbb-efd6-50d6-83f6-8a75814095f1: taxonomy_term
+    f5aca311-a823-5d16-88f6-b9544c7dc76e: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Scope 1 and 2 emissions down 62 percent against the 2019 baseline'
+  created:
+    -
+      value: 1796072400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-emissions-percent
+  path:
+    -
+      alias: /announcements/emissions-down-62-percent
+      langcode: en
+  apex_announcement_priority:
+    -
+      value: medium
+  apex_announcement_type:
+    -
+      value: company_update
+  apex_body:
+    -
+      value: '<p>The firm''s Scope 1 and 2 emissions are down 62 percent against its own 2019 baseline. This is how the 14 offices got there, and what is left to do.</p><p>The figure covers the energy we burn and the electricity we buy for our own offices. It compares this year with 2019, the first year we measured every office the same way. It does not cover the travel and purchases that sit outside our own offices, which are the harder part.</p><p>How the offices got there</p><p>Every office has bought renewable electricity since 2023. The London head office, our largest, also has solar panels on its roof. Most of the remaining change came from the way each office is run, one office at a time, with the people who work in it.</p><p>What is left to do</p><p>The work that is left is the work outside the offices: how our people travel to clients, and what we buy. These are harder to measure, and we do not yet report them in the same way.</p><p>How we measured</p><p>We use the same method for every office, and we publish it with the figure. The figure is our own measurement.</p><p>Sample quote: "We would rather publish a figure with its limits than a bigger one without them," says Helena Vasquez, a partner who takes press questions.</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: 11ee9150-d782-5b36-adee-29181e49254a
+  apex_featured_image:
+    -
+      alt: 'Two wind turbines on a hill beside a chart of bars that get shorter.'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 64831e40-940f-5a37-b848-42d1166500de
+  apex_published_date:
+    -
+      value: '2026-04-21T17:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2b5d7730-1003-5443-a1e4-134076a91525
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>April 21, 2026.</p><h2>Place</h2><p>London, our head office.</p><h2>Contact</h2><p>Helena Vasquez, partner, for press questions.</p><p><a href="/leadership/helena-vasquez">Contact Helena</a></p><h2>Topic</h2><p>Sustainability and ESG at APEX Corporate.</p><p><a href="/sustainability-esg">Sustainability and ESG</a></p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All articles and reports'
+              options: {  }
+              target_uuid: 55678be2-4722-5c5b-9ea2-be420f084e97
+              uri: 'internal:/apex-articles'
+          pb_content_link_secondary:
+            -
+              title: 'All offices'
+              options: {  }
+              target_uuid: bd567fa5-df01-511b-a883-c71f11863a68
+              uri: 'internal:/offices-locations'
+          pb_content_title:
+            -
+              value: Date
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: de3085f0-e5e3-5300-9fb6-872de1caf6f0
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Two more from this year, and the next webinar.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'More announcements'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b45d0fc3-6fe4-5680-a8f4-c633276f6bc5
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_rows_more_announcements_2
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--latest hx-sc-rows-views-latest'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 727d1e88-0799-51e0-a144-ed473023129a
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><a href="/apex-announcements">All announcements</a></p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+  apex_summary:
+    -
+      value: 'How the 14 offices got there, and what is left to do.'
+  apex_tags:
+    -
+      entity: 44ad1511-a357-5b96-b74c-edd3a380f9e3
+    -
+      entity: 9fff47de-3d7e-5bb9-8680-e34950652c5b
+    -
+      entity: 6f7de389-6830-58c3-94a6-babca59c5ad1
+    -
+      entity: 230326c7-b277-5f6d-a6b9-ef6bb6aa2a2f
+    -
+      entity: 4856653e-f287-5e77-a616-a9bb9481577d
+    -
+      entity: ec3d6bbb-efd6-50d6-83f6-8a75814095f1
+    -
+      entity: f5aca311-a823-5d16-88f6-b9544c7dc76e
+  field_meta_tags:
+    -
+      value: '{"description":"APEX Corporate reports Scope 1 and 2 emissions down 62 percent against its 2019 baseline across 14 offices, and says what is left to do.","title":"Scope 1 and 2 emissions down 62 percent against the 2019 baseline"}'

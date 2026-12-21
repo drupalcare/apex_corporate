@@ -1,0 +1,738 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5530a238-0fa6-599d-be94-451ce7f6a565
+  bundle: apex_article
+  default_langcode: en
+  depends:
+    eb743ecf-320f-5ffb-8e90-af47287f5dab: taxonomy_term
+    57c3330d-e245-5e8b-8aab-d178e2c80656: file
+    44ad1511-a357-5b96-b74c-edd3a380f9e3: taxonomy_term
+    9fff47de-3d7e-5bb9-8680-e34950652c5b: taxonomy_term
+    6f7de389-6830-58c3-94a6-babca59c5ad1: taxonomy_term
+    230326c7-b277-5f6d-a6b9-ef6bb6aa2a2f: taxonomy_term
+    4856653e-f287-5e77-a616-a9bb9481577d: taxonomy_term
+    ec3d6bbb-efd6-50d6-83f6-8a75814095f1: taxonomy_term
+    f5aca311-a823-5d16-88f6-b9544c7dc76e: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What the CSRD reporting deadline requires from your finance systems'
+  created:
+    -
+      value: 1796144400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-csrd-systems
+  path:
+    -
+      alias: /insights/csrd-finance-systems
+      langcode: en
+  apex_article_reading_time:
+    -
+      value: 2
+  apex_body:
+    -
+      value: '<p>Which data points need a source system, which can stay in a spreadsheet, and who signs each one. A practical view for finance and reporting leaders.</p><h2>Start with the question</h2><p>Most teams hear about a reporting deadline and start a project. A better start is one question: for each figure we must report, where does it come from today, and who could defend it? The rest of the work follows from the answers. Check the scope and the dates with your auditor and your counsel. This article is about the systems, not the law.</p><h2>Sort the data points</h2><p>Write every data point on one list and sort it three ways. Some come straight from a system that already holds the record, such as the general ledger or the payroll system. Some are calculated from several systems. Some are estimated by a person with a spreadsheet. The first group needs nothing new. The second needs a rule that anyone can read. The third is where late nights come from.</p><p>Put a source system next to every point in the first two groups. If you cannot name one, you have found a gap, and the gap is worth more than the list.</p><h2>Name a signer</h2><p>Every figure needs a person who will sign it, and that person must be able to follow it back to where it began. In practice this means two names: the person who owns the data and the person who owns the rule that turns it into the reported figure. Write both next to the figure. When the same person owns both, say so, and ask whether someone else should check.</p><h2>What a spreadsheet can hold</h2><p>A spreadsheet is fine for a figure that is estimated once a year, has one owner and a written method, and is kept with its inputs. It is a problem when it is the only copy of a calculation, when its formulas change without a record, or when three people each hold a version. Move those to a system, and keep the spreadsheet for what it does well.</p><p>Do the sorting before you choose software. Teams that buy first often find that the real gap was a missing owner, which no software fixes.</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: eb743ecf-320f-5ffb-8e90-af47287f5dab
+  apex_featured_image:
+    -
+      alt: 'Three source systems feed one signed report.'
+      title: ''
+      width: 1600
+      height: 900
+      entity: 57c3330d-e245-5e8b-8aab-d178e2c80656
+  apex_published_date:
+    -
+      value: '2026-10-20T17:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 613d1470-23cd-5bac-95df-32e458649c0f
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 90f48d60-7e92-573a-b30c-313a0561c1b4
+                  bundle: link_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_title:
+                    -
+                      value: 'On this page'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-csrd-systems-body-with-a-side-index-i1
+                  pb_link_section_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8ecd6d15-162e-5429-95fe-9a222af7ca06
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#start-with-the-question'
+                              title: 'Start with the question'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-csrd-systems-body-with-a-side-index-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 9863ce49-fbfc-5c95-a7aa-a9527f63478e
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#sort-the-data-points'
+                              title: 'Sort the data points'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-csrd-systems-body-with-a-side-index-i1-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 0eb4dbbf-2097-5135-879a-30cf3c1d28ae
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#name-a-signer'
+                              title: 'Name a signer'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-csrd-systems-body-with-a-side-index-i1-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: ebc7ad14-f3da-5c8b-be88-90e019d06178
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#what-a-spreadsheet-can-hold'
+                              title: 'What a spreadsheet can hold'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-csrd-systems-body-with-a-side-index-i1-i4
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 76b04ca3-8209-584d-a8f8-7758dd4e3db8
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="start-with-the-question">Start with the question</h2><p>Most teams hear about a reporting deadline and start a project. A better start is one question: for each figure we must report, where does it come from today, and who could defend it? The rest of the work follows from the answers. Check the scope and the dates with your auditor and your counsel. This article is about the systems, not the law.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-csrd-systems-body-with-a-side-index-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5727e1e9-e27b-5850-a9ed-b34bc0454119
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_corporate:corporate-csrd-signer-5489be'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-csrd-systems-body-with-a-side-index-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 94ce8a1f-d704-58fb-8a82-2143f61221d5
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="sort-the-data-points">Sort the data points</h2><p>Write every data point on one list and sort it three ways. Some come straight from a system that already holds the record, such as the general ledger or the payroll system. Some are calculated from several systems. Some are estimated by a person with a spreadsheet. The first group needs nothing new. The second needs a rule that anyone can read. The third is where late nights come from.</p><p>Put a source system next to every point in the first two groups. If you cannot name one, you have found a gap, and the gap is worth more than the list.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-csrd-systems-body-with-a-side-index-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 38e11dfa-c32b-5c23-952c-3e73a0d19432
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="name-a-signer">Name a signer</h2><p>Every figure needs a person who will sign it, and that person must be able to follow it back to where it began. In practice this means two names: the person who owns the data and the person who owns the rule that turns it into the reported figure. Write both next to the figure. When the same person owns both, say so, and ask whether someone else should check.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-csrd-systems-body-with-a-side-index-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: aed38f34-3190-5528-80da-78cbe58a7fa6
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="what-a-spreadsheet-can-hold">What a spreadsheet can hold</h2><p>A spreadsheet is fine for a figure that is estimated once a year, has one owner and a written method, and is kept with its inputs. It is a problem when it is the only copy of a calculation, when its formulas change without a record, or when three people each hold a version. Move those to a system, and keep the spreadsheet for what it does well.</p><p>Do the sorting before you choose software. Teams that buy first often find that the real gap was a missing owner, which no software fixes.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-csrd-systems-body-with-a-side-index-i6
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6e8ca892-7adf-59db-9bb4-8b829baf4591
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 19af1ac4-d770-5fcc-977a-0e2869576c31
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>ways to sort every data point: from one system, from several, or by hand</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: '3'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-csrd-systems-key-figures-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 207bee9b-9d5b-5847-9055-ec60c6158aeb
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>names next to each figure: the data owner and the rule owner</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: '2'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-csrd-systems-key-figures-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 981bd34a-01be-5475-9eb5-ce9daac124df
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>question to start with: who could defend this figure?</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: '1'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-csrd-systems-key-figures-i3
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--figures hx-sc-features-grid-figures'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 20
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 34de7dc8-2274-5c52-9af4-cfc6a6546c0b
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Keep reading'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_content_views:
+            -
+              target_id: fw_rows_related_reading
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--latest hx-sc-rows-views-latest'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 60fff3a7-a3df-5195-8fb4-b50ee966f19e
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a84d8ce2-775e-50fb-a0ac-3d79a07f0b54
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>The Operating Brief</h2><p>One email a month: one benchmark, one client story and one change in regulation, written for finance and operations leaders.</p><p>Subscribe</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-csrd-systems-newsletter-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e795aa80-0d99-578d-ba28-f22606bfa10c
+                  bundle: webform_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_webform:
+                    -
+                      target_id: fw_newsletter
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-csrd-systems-newsletter-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--signup hx-sc-features-two-columns-signup'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+  apex_summary:
+    -
+      value: 'Which data points need a source system, which can stay in a spreadsheet, and who signs each one.'
+  apex_tags:
+    -
+      entity: 44ad1511-a357-5b96-b74c-edd3a380f9e3
+    -
+      entity: 9fff47de-3d7e-5bb9-8680-e34950652c5b
+    -
+      entity: 6f7de389-6830-58c3-94a6-babca59c5ad1
+    -
+      entity: 230326c7-b277-5f6d-a6b9-ef6bb6aa2a2f
+    -
+      entity: 4856653e-f287-5e77-a616-a9bb9481577d
+    -
+      entity: ec3d6bbb-efd6-50d6-83f6-8a75814095f1
+    -
+      entity: f5aca311-a823-5d16-88f6-b9544c7dc76e
+  field_meta_tags:
+    -
+      value: '{"description":"Which data points need a source system, which can stay in a spreadsheet, and who signs each one. A practical view for finance and reporting leaders.","title":"What the CSRD reporting deadline requires from your finance"}'

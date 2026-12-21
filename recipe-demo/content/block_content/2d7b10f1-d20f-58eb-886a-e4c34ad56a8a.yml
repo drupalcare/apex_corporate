@@ -1,0 +1,69 @@
+_meta:
+  version: '1.0'
+  entity_type: block_content
+  uuid: 2d7b10f1-d20f-58eb-886a-e4c34ad56a8a
+  bundle: pb_block
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  info:
+    -
+      value: 'Hero: /contact-talk-to-sales'
+  reusable:
+    -
+      value: true
+  revision_translation_affected:
+    -
+      value: true
+  pb_content_paragraph_in_block:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fb9e38db-1e24-5911-92e5-c07bf5a18f2d
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Tell us which number you need to move. The first conversation is with a partner from your sector, not a sales team.</p>'
+              format: fw_basic
+          pb_content_svg_hero:
+            -
+              value: 'apex_corporate:corporate-contact-conversation-3a94aa'
+          pb_content_title:
+            -
+              value: 'Contact us'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '300'

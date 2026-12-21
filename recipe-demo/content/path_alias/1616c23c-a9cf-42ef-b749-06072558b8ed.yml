@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: 1616c23c-a9cf-42ef-b749-06072558b8ed
+  default_langcode: en
+default:
+  path:
+    -
+      value: /webform/fw_csrd_finance_systems_webinar/submissions
+  alias:
+    -
+      value: /form/fw-csrd-finance-systems-webinar/submissions
+  status:
+    -
+      value: true

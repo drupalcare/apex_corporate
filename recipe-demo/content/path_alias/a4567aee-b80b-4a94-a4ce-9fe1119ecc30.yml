@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: a4567aee-b80b-4a94-a4ce-9fe1119ecc30
+  default_langcode: und
+default:
+  path:
+    -
+      value: /webform/fw_csrd_finance_systems_webinar/confirmation
+  alias:
+    -
+      value: /form/fw-csrd-finance-systems-webinar/confirmation
+  status:
+    -
+      value: true

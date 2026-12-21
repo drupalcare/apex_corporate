@@ -1,0 +1,941 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1f7930cb-77ed-5fee-a380-6bf6e76331bb
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    270c473f-d86b-57a7-8da0-3d5229cdc1e6: node
+    7e6ba6ae-5130-5ef6-869a-69b5f6bcb624: node
+    0b4a0daf-3161-59cc-bfa3-93ae20db2d91: node
+    4fc04e75-2139-5771-a66e-952902f7852e: node
+    f29f688d-e6b8-5695-86a7-b1b9c174fe15: node
+    83aa4ae5-bfbc-548f-8876-3a09c3c0e06b: node
+    708a7900-b752-5fca-86e4-e15d44e80256: node
+    5b096a9e-abbb-566c-9dcf-2dc5aa60183e: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Cybersecurity and Risk'
+  created:
+    -
+      value: 1797816027
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-landing-cybersecurity-risk
+  path:
+    -
+      alias: /solutions/cybersecurity-and-risk
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Pass the audit and keep the plant running. We design controls with the shift managers who live with them, on plant networks and in the office."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 4817c122-702a-5929-8590-292bf3ee9fab
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 500b6e35-407c-5245-be26-4d25bf21e92a
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>What it fixes and what it covers</h2>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-cybersecurity-risk-what-it-fixes-and-covers-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 73d9166a-f802-5e79-b545-b8bd1790a01a
+                  bundle: wg_spec_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-landing-cybersecurity-risk-what-it-fixes-and-covers-i2 pb-sl-widget pb-sl-widget--spec'
+                  wg_content_spec_items:
+                    -
+                      term: 'What we see'
+                      description: 'Plant control networks were never meant to be reached from the office, and now they are. Access rights have grown over the years, and the people who run the line find the new controls slow, so they work around them.'
+                    -
+                      term: 'What we change'
+                      description: 'We separate the control network from the office network and settle who can reach what. We write each rule with the shift managers, so it fits how the line is run and stays in use.'
+                    -
+                      term: 'What it covers'
+                      description: 'Plant and office networks, identity and access, and regulatory readiness. We keep the evidence your regulator asks for as the work goes, not in the last week before the audit.'
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e17ab1d9-40c1-5616-82b6-c06a227f1f9c
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_corporate:corporate-network-security-d89bb2'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-cybersecurity-risk-what-it-fixes-and-covers-i3
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--layout hx-sc-features-two-columns-layout'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l8_l4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 81e98284-efc6-599e-84cc-621a8781e844
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Four steps. Open each one to see who does what.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'How the work runs'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b7c91f9d-bb5c-52c1-8cbd-ddc25cee21fa
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 449a90eb-8a8a-5fd9-b264-71b9d77adb1b
+                  bundle: accordion_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_section:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 4bc238fd-4973-5df2-8a03-c0a413991b58
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: e91970a3-52d5-50f6-9e40-206dc786b4bb
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Two hours with three of your people and the numbers from last quarter. A partner leads it. You receive a written point of view within ten working days, whether or not you go further.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-cybersecurity-risk-how-the-work-runs-2-i1-i1-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'Step 1: The diagnostic'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: bbac3534-168b-59d5-80c1-eb2d2449224b
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 060b8f87-3270-5e51-9e1c-b78b89268330
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>We draw every route between the office and the plant, with the people who run each one. Open routes are listed in the order of how much damage they could do.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-cybersecurity-risk-how-the-work-runs-2-i1-i2-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'Step 2: Map every route'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: fd3ed116-4988-56df-aac0-036c11b6d23a
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 49bb09ff-b73e-5a27-b4e1-45b551965586
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Routes close one at a time, on days the shift managers choose. The line keeps running, and each change is written down with its reason.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-cybersecurity-risk-how-the-work-runs-2-i1-i3-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'Step 3: Close routes, keep the line running'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 473d8be4-decd-5332-ac73-0301801f50aa
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 354c39c7-e589-5a01-b9eb-6681f11dad7c
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Your team runs the rules while we watch. Ninety days after we leave we come back, check the routes again with your team and tell you what we find.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-cybersecurity-risk-how-the-work-runs-2-i1-i4-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'Step 4: Your team runs it'
+                  pb_display_accor_animated:
+                    -
+                      value: pb__animate_opacity
+                  pb_display_accor_indicator:
+                    -
+                      value: true
+                  pb_display_accor_open_first:
+                    -
+                      value: true
+                  pb_display_accor_show_expand:
+                    -
+                      value: true
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-landing-cybersecurity-risk-how-the-work-runs-2-i1 pb-sl-accordion pb-sl-accordion--timeline'
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b1a7a465-a9c6-5367-a1fc-556314235192
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_corporate:corporate-diagnostic-087534'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-cybersecurity-risk-how-the-work-runs-2-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-two-columns
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l8_l4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1cfca7ff-6af3-5bde-99d6-0e92fdd1afd4
+          bundle: 3d_flip_box_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_3d_box_back:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2f171ef0-7611-54b2-bf76-6cbca765ecf0
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>After: our webinar sets out what our first year of control network reviews found, and the three fixes to make first.</p><p><a href="/events/securing-plant-control-networks">See the webinar</a></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_corporate:corporate-network-security-d89bb2'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-cybersecurity-risk-client-result-for-this-practice-i2
+          pb_content_3d_box_front:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4c33e746-0091-52f0-ae65-0462697c151f
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Before: open routes from the office to the plant</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_corporate:corporate-network-gate-466927'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-cybersecurity-risk-client-result-for-this-practice-i1
+          pb_display_3d_height:
+            -
+              value: 350
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'hx-sc-band-three-d-flip-box pb-pattern pb-pattern--3d-flip-box-hinge'
+          pb_display_flip_xy:
+            -
+              value: flip_y
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 82c49808-54ee-5d12-a779-c17ed5943062
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Most programs use two or three of them together.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All six practices'
+              options: {  }
+              target_uuid: 270c473f-d86b-57a7-8da0-3d5229cdc1e6
+              uri: 'internal:/solutions-index'
+          pb_content_title:
+            -
+              value: 'The other practices'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a61ba6a7-9e3b-5d91-b342-52a97666f6ac
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--quick hx-sc-links-link-quick-links'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a155a8d5-4549-5b6b-8148-9a111208b3d5
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Close the books in days, not weeks'
+                  pb_content_link_section_url:
+                    -
+                      title: 'Finance Transformation'
+                      options: {  }
+                      target_uuid: 7e6ba6ae-5130-5ef6-869a-69b5f6bcb624
+                      uri: 'internal:/solutions/finance-transformation'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-cybersecurity-risk-related-practices-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 123d9499-09bb-553c-9cc9-d870dfa0ad2a
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'One plan for every plant'
+                  pb_content_link_section_url:
+                    -
+                      title: 'Supply Chain and Operations'
+                      options: {  }
+                      target_uuid: 0b4a0daf-3161-59cc-bfa3-93ae20db2d91
+                      uri: 'internal:/solutions/supply-chain-and-operations'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-cybersecurity-risk-related-practices-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8808180b-37a3-5806-a7d3-cecfc39e56f5
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'One data layer to trust'
+                  pb_content_link_section_url:
+                    -
+                      title: 'Data and AI Engineering'
+                      options: {  }
+                      target_uuid: 4fc04e75-2139-5771-a66e-952902f7852e
+                      uri: 'internal:/solutions/data-and-ai-engineering'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-cybersecurity-risk-related-practices-2-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9653ce1c-137b-55d5-9118-f588375fd223
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'A new platform, no freeze'
+                  pb_content_link_section_url:
+                    -
+                      title: 'Cloud and ERP Modernization'
+                      options: {  }
+                      target_uuid: f29f688d-e6b8-5695-86a7-b1b9c174fe15
+                      uri: 'internal:/solutions/cloud-and-erp-modernization'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-cybersecurity-risk-related-practices-2-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 539a7b0d-e538-5cd0-9790-f587a9b6a7a8
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Make it last after go-live'
+                  pb_content_link_section_url:
+                    -
+                      title: 'Change and Workforce Transformation'
+                      options: {  }
+                      target_uuid: 83aa4ae5-bfbc-548f-8876-3a09c3c0e06b
+                      uri: 'internal:/solutions/change-and-workforce-transformation'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-cybersecurity-risk-related-practices-2-i5
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 73bb3e16-bbf5-52b5-8a2e-fc4a041518b4
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: "<p>Bring three people and last quarter's numbers. You receive a written point of view within ten working days.</p>"
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Book a diagnostic'
+              options: {  }
+              target_uuid: 708a7900-b752-5fca-86e4-e15d44e80256
+              uri: 'internal:/solutions/two-hour-diagnostic'
+          pb_content_link_secondary:
+            -
+              title: 'Contact us'
+              options: {  }
+              target_uuid: 5b096a9e-abbb-566c-9dcf-2dc5aa60183e
+              uri: 'internal:/contact-talk-to-sales'
+          pb_content_title:
+            -
+              value: 'Pass the audit and keep the line running.'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

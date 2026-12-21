@@ -1,0 +1,64 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a49ca31d-5c82-5f26-bdac-90bafd6fd403
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    64d79487-1bcf-5d78-acdf-c6b626f33b71: node
+    b42a6b74-f441-5259-a68a-9c20f34c1726: file
+    4f04749b-af74-55a5-9687-1b23c8f97c71: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The 2026 Working Capital Benchmark: a walk-through'
+  created:
+    -
+      value: 1795766400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-2026-working-capital-benchmark-a-walk-through-2
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"The 2026 Working Capital Benchmark: a walk-through"}'
+  fw_row_address:
+    -
+      title: 'The 2026 Working Capital Benchmark: a walk-through'
+      options: {  }
+      target_uuid: 64d79487-1bcf-5d78-acdf-c6b626f33b71
+      uri: 'internal:/events/working-capital-benchmark-walk-through'
+  fw_row_image:
+    -
+      alt: 'A consultant reads an open report at a desk beside shelves of bound reports.'
+      title: ''
+      width: 1600
+      height: 1244
+      entity: b42a6b74-f441-5259-a68a-9c20f34c1726
+  fw_row_kicker:
+    -
+      value: Webinar
+  fw_row_label:
+    -
+      value: 'How the benchmark was made, and how to read your own figures against it.'
+  fw_row_list:
+    -
+      entity: 4f04749b-af74-55a5-9687-1b23c8f97c71

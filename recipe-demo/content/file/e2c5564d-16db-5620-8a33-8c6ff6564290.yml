@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: e2c5564d-16db-5620-8a33-8c6ff6564290
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: corporate-diagnostic-art.png
+  uri:
+    -
+      value: 'public://hatchout/corporate-diagnostic-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 20810
+  status:
+    -
+      value: true

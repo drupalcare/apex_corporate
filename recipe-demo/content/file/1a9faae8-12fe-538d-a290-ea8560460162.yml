@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 1a9faae8-12fe-538d-a290-ea8560460162
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: corporate-outage-report-art.png
+  uri:
+    -
+      value: 'public://hatchout/corporate-outage-report-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 16732
+  status:
+    -
+      value: true

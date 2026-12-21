@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: b42a6b74-f441-5259-a68a-9c20f34c1726
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: corporate-reading-room-art.png
+  uri:
+    -
+      value: 'public://hatchout/corporate-reading-room-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 30203
+  status:
+    -
+      value: true

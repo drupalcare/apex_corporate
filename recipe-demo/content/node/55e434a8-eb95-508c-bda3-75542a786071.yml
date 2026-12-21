@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 55e434a8-eb95-508c-bda3-75542a786071
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    8cc588ad-2302-5352-b9d8-646ba74353c2: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'To build the regulatory pack'
+  created:
+    -
+      value: 1795971600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-to-build-the-regulatory-pack
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '6 days'
+  fw_row_list:
+    -
+      entity: 8cc588ad-2302-5352-b9d8-646ba74353c2
+  fw_row_text:
+    -
+      value: '<p>It used to take five weeks. Every figure now traces back to one source.</p>'
+      format: fw_basic

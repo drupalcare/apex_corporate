@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c2e29e57-19b8-54b5-b3f4-776f76404f17
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    4f4c4ae0-3250-5377-8baf-46709a6c77e7: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What an outage hour costs, and why agreeing on it is hard'
+  created:
+    -
+      value: 1795960800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-what-an-outage-hour-costs-and-why-agreeing-on-it-is-hard-2
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"What an outage hour costs, and why agreeing on it is hard"}'
+  fw_row_list:
+    -
+      entity: 4f4c4ae0-3250-5377-8baf-46709a6c77e7
+  fw_row_text:
+    -
+      value: '<p><strong>Article.</strong> Why agreeing on the cost of an outage hour took longer than building the model that uses it.</p><p><a href="/insights/cost-per-outage-hour">Read the article</a></p>'
+      format: fw_basic

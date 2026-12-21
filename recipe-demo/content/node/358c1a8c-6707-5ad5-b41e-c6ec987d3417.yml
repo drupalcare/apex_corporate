@@ -1,0 +1,57 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 358c1a8c-6707-5ad5-b41e-c6ec987d3417
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    2eb852b0-3402-5652-ba40-ad51c06526f1: node
+    b1e50197-525e-5bcb-bb2a-53df7433014c: taxonomy_term
+    325a2b51-fbf8-50c3-a2b5-0f9d072708bd: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The 2026 Industrial Working Capital Benchmark'
+  created:
+    -
+      value: 1795896000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-2026-industrial-working-capital-benchmark-4
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'The 2026 Industrial Working Capital Benchmark'
+      options: {  }
+      target_uuid: 2eb852b0-3402-5652-ba40-ad51c06526f1
+      uri: 'internal:/resources/working-capital-benchmark-2026'
+  fw_row_kicker:
+    -
+      value: Report
+  fw_row_list:
+    -
+      entity: b1e50197-525e-5bcb-bb2a-53df7433014c
+    -
+      entity: 325a2b51-fbf8-50c3-a2b5-0f9d072708bd
+  fw_row_text:
+    -
+      value: '<p>Inventory, receivables and payables for 240 manufacturers in 9 countries, with the method behind them.</p>'
+      format: fw_basic

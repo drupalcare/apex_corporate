@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 37f822b3-7feb-5820-ae4a-b06c75156d71
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    485563dd-3c83-5043-9f1e-3b2826e3015b: taxonomy_term
+    05c606a5-76fd-5d94-bd2e-ba6150c9ccc4: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Working days to a written view'
+  created:
+    -
+      value: 1795917600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-working-days-to-a-written-view
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 485563dd-3c83-5043-9f1e-3b2826e3015b
+    -
+      entity: 05c606a5-76fd-5d94-bd2e-ba6150c9ccc4
+  fw_row_text:
+    -
+      value: '<p>10</p><p>A written point of view, whether or not you go further.</p>'
+      format: fw_basic

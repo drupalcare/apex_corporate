@@ -1,0 +1,33 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:2fbccb1f-475b-5a37-9992-ed6be58d72aa'
+  module:
+    - apex_block
+    - block_content
+    - system
+  theme:
+    - apex_corporate
+third_party_settings:
+  apex_block:
+    block__title_visibility: none
+    block__title_tag: h2
+    block__classes: hx-sc-hero-block-hero-industries-logistics-and-transport
+id: apex_corporate_hero_industries_logistics_and_transport
+theme: apex_corporate
+region: hero
+weight: 0
+provider: null
+plugin: 'block_content:2fbccb1f-475b-5a37-9992-ed6be58d72aa'
+settings:
+  id: 'block_content:2fbccb1f-475b-5a37-9992-ed6be58d72aa'
+  label: 'Hero: /industries/logistics-and-transport'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /industries/logistics-and-transport

@@ -1,0 +1,288 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 30a173e8-62f6-5735-996f-b5d2d69224ee
+  bundle: apex_person
+  default_langcode: en
+  depends:
+    3674f0a6-1733-559b-aede-494e19c2e8b0: file
+    5b096a9e-abbb-566c-9dcf-2dc5aa60183e: node
+    55678be2-4722-5c5b-9ea2-be420f084e97: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Helena Vasquez'
+  created:
+    -
+      value: 1797816027
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-about-helena-vasquez
+  path:
+    -
+      alias: /leadership/helena-vasquez
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'Drawn portrait of Helena Vasquez at a desk, with canal houses behind her window.'
+      title: ''
+      width: 1600
+      height: 1400
+      entity: 3674f0a6-1733-559b-aede-494e19c2e8b0
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5c7464aa-5ca1-5c17-b28b-8ae9ae8af51e
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8fc5ee1f-ac97-555d-b609-aa4a9b066140
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_corporate:corporate-helena-vasquez-f5e39d'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-helena-vasquez-team-profile-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 47ff91f1-8418-57c6-a406-a8dc4f5223a9
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Partner, Amsterdam</p><h1>Helena Vasquez</h1><p>Helena leads our Supply Chain and Operations practice and our work with energy and utility companies.</p><p>She spent twelve years in network operations at a European distribution operator, four of them running its outage management program. She learned there that a control room rarely lacks data. It lacks one agreed picture of what the data means.</p><p>Today she helps utilities put a price on an outage hour, plan crews around it, and defend the answer to a regulator. She led the work behind our 2026 outage report, which publishes its model so that any network can test it.</p><p>She still asks to spend the first night of a program in the control room.</p>'
+                      format: fw_full
+                  pb_content_link:
+                    -
+                      title: 'Book a 30-minute call'
+                      options: {  }
+                      target_uuid: 5b096a9e-abbb-566c-9dcf-2dc5aa60183e
+                      uri: 'internal:/contact-talk-to-sales'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-helena-vasquez-team-profile-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--layout hx-sc-features-two-columns-layout'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1b914153-4b6e-5298-ad04-f5ce47600eb3
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<dl><dt>Practice</dt><dd>Supply Chain and Operations: one plan for sales, stock and production. <a href="/solutions/supply-chain-and-operations">See the practice</a></dd><dt>Sector</dt><dd>Energy and Utilities: networks, outages and the cost of both. <a href="/industries/energy-and-utilities">See the sector</a></dd><dt>Office</dt><dd>Amsterdam, and on site with clients three days a week. <a href="/offices-locations">All offices</a></dd><dt>Languages</dt><dd>English, Spanish and Dutch. <a href="/contact-talk-to-sales">Contact Helena</a></dd></dl>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Practice and sector'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 80e6fd03-1f90-5d74-958c-184a5bf5f951
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>An article, a report and a webinar from her sector.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All articles'
+              options: {  }
+              target_uuid: 55678be2-4722-5c5b-9ea2-be420f084e97
+              uri: 'internal:/apex-articles'
+          pb_content_title:
+            -
+              value: 'Writing and events'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: de1eae7d-dae0-5340-95d9-25a8d271bec7
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_cards_writing
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--latest hx-sc-rows-views-latest'
+  apex_summary:
+    -
+      value: 'Helena leads our Supply Chain and Operations practice and our work with energy and utility companies.'
+  field_meta_tags:
+    -
+      value: '{"description":"Helena Vasquez is the APEX Corporate partner for Supply Chain and Operations and sector lead for Energy and Utilities, based in Amsterdam."}'

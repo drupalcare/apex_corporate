@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a76d6281-6bad-5bb0-830d-c95f898c9f5e
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    a90c48ef-3f91-507c-b157-2fc469084ead: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Working capital released at Verrier Chemical'
+  created:
+    -
+      value: 1795849200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-working-capital-released-at-verrier-chemical
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: a90c48ef-3f91-507c-b157-2fc469084ead
+  fw_row_text:
+    -
+      value: '<p>$12.4M</p><p>The stock rules were written for another time. A new inventory policy released the money on its own.</p>'
+      format: fw_basic

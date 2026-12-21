@@ -1,0 +1,32 @@
+name: 'APEX Corporate demo content'
+description: 'Sub-theme of APEX Theme for corporate sites. <a href="https://docs.flashwebcenter.com/apex-corporate">Documentation</a>, <a href="https://corporate.flashwebcenter.com">Live demo</a>'
+type: Content
+recipes:
+  - recipe
+install:
+  - system
+  - user
+  - block
+  - filter
+  - views
+  - field
+  - text
+  - block_content
+  - file
+  - image
+  - node
+  - link
+  - menu_link_content
+  - path_alias
+  - options
+  - taxonomy
+  - apex
+  - apex_theme_settings
+  - apex_block
+  - apex_copyright
+  - vvj_core
+  - vvja
+  - vvjb
+  - vvjf
+config:
+  strict: true

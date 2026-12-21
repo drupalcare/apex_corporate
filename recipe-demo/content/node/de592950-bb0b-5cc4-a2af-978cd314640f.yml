@@ -1,0 +1,54 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: de592950-bb0b-5cc4-a2af-978cd314640f
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    60013817-a8fa-5e3d-8d8b-65ec907666f7: node
+    dce3cbd0-460a-54be-b022-452466a23c0d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Calderwick Manufacturing'
+  created:
+    -
+      value: 1795986000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-calderwick-manufacturing-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: +22%
+  fw_row_link:
+    -
+      title: 'Read the case'
+      options: {  }
+      target_uuid: 60013817-a8fa-5e3d-8d8b-65ec907666f7
+      uri: 'internal:/case-studies/calderwick-manufacturing'
+  fw_row_list:
+    -
+      entity: dce3cbd0-460a-54be-b022-452466a23c0d
+  fw_row_text:
+    -
+      value: '<p>Overall equipment effectiveness up 22 percent across 14 plants.</p>'
+      format: fw_basic

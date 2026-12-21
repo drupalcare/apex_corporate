@@ -1,0 +1,28 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:3b5db676-1ad6-52df-9bf4-1aaa3ed0ba89'
+  module:
+    - apex_block
+    - block_content
+  theme:
+    - apex_corporate
+third_party_settings:
+  apex_block:
+    block__title_visibility: none
+    block__title_tag: h2
+    block__classes: hx-sc-footer-block-block-footer-second-one
+id: apex_corporate_footer_second_1
+theme: apex_corporate
+region: footer_second
+weight: 0
+provider: null
+plugin: 'block_content:3b5db676-1ad6-52df-9bf4-1aaa3ed0ba89'
+settings:
+  id: 'block_content:3b5db676-1ad6-52df-9bf4-1aaa3ed0ba89'
+  label: '14 offices in 11 countries'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility: {  }

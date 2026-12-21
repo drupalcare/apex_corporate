@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 87b74257-ce49-5af7-a77a-7ce76cf95ab7
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    8cc588ad-2302-5352-b9d8-646ba74353c2: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Working inside the client’s systems'
+  created:
+    -
+      value: 1795968000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-working-inside-the-client-s-systems
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: 14mo
+  fw_row_list:
+    -
+      entity: 8cc588ad-2302-5352-b9d8-646ba74353c2
+  fw_row_text:
+    -
+      value: '<p>Fourteen months on client-issued devices. No data left their network.</p>'
+      format: fw_basic

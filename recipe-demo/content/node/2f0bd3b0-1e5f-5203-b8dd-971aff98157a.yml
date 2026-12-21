@@ -1,0 +1,60 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2f0bd3b0-1e5f-5203-b8dd-971aff98157a
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    2eb852b0-3402-5652-ba40-ad51c06526f1: node
+    9ea3c6f5-2440-511e-a74e-48e19049a2b5: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The benchmark questionnaire'
+  created:
+    -
+      value: 1796083200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-benchmark-questionnaire
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'The benchmark questionnaire'
+      options: {  }
+      target_uuid: 2eb852b0-3402-5652-ba40-ad51c06526f1
+      uri: 'internal:/resources/working-capital-benchmark-2026'
+  fw_row_facet:
+    -
+      value: manufacturing-and-industrials
+  fw_row_kicker:
+    -
+      value: 'June 16, 2026'
+  fw_row_label:
+    -
+      value: Questionnaire
+  fw_row_list:
+    -
+      entity: 9ea3c6f5-2440-511e-a74e-48e19049a2b5
+  fw_row_text:
+    -
+      value: '<p>Manufacturing</p><p>The questions we asked the 240 manufacturers, published so you can see exactly what each figure measures.</p>'
+      format: fw_basic

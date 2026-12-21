@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 3f5106b6-0b13-54ae-91c2-1a62cb1f1d00
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: corporate-outage-map-art.png
+  uri:
+    -
+      value: 'public://hatchout/corporate-outage-map-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 7757
+  status:
+    -
+      value: true

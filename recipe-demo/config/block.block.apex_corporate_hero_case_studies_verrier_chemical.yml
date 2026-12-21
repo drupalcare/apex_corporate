@@ -1,0 +1,33 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:77dcdf2e-b9d5-51d9-9682-9995762a93c1'
+  module:
+    - apex_block
+    - block_content
+    - system
+  theme:
+    - apex_corporate
+third_party_settings:
+  apex_block:
+    block__title_visibility: none
+    block__title_tag: h2
+    block__classes: hx-sc-hero-block-hero-case-studies-verrier-chemical
+id: apex_corporate_hero_case_studies_verrier_chemical
+theme: apex_corporate
+region: hero
+weight: 0
+provider: null
+plugin: 'block_content:77dcdf2e-b9d5-51d9-9682-9995762a93c1'
+settings:
+  id: 'block_content:77dcdf2e-b9d5-51d9-9682-9995762a93c1'
+  label: 'Hero: /case-studies/verrier-chemical'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /case-studies/verrier-chemical

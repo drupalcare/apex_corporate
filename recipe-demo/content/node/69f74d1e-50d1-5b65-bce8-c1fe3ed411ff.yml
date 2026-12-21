@@ -1,0 +1,214 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 69f74d1e-50d1-5b65-bce8-c1fe3ed411ff
+  bundle: apex_announcement
+  default_langcode: en
+  depends:
+    11ee9150-d782-5b36-adee-29181e49254a: taxonomy_term
+    49023161-8df2-551a-9586-b87536ed1f35: file
+    55678be2-4722-5c5b-9ea2-be420f084e97: node
+    bd567fa5-df01-511b-a883-c71f11863a68: node
+    d0684b2a-1a10-5478-96d8-9954adada9e5: taxonomy_term
+    9fff47de-3d7e-5bb9-8680-e34950652c5b: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'APEX Corporate publishes the 2026 Industrial Working Capital Benchmark'
+  created:
+    -
+      value: 1796076000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-working-2026
+  path:
+    -
+      alias: /announcements/working-capital-benchmark-2026
+      langcode: en
+  apex_announcement_priority:
+    -
+      value: medium
+  apex_announcement_type:
+    -
+      value: company_update
+  apex_body:
+    -
+      value: '<p>The benchmark covers inventory, receivables and payables for 240 manufacturers in 9 countries. We publish the method too, so you can test your own figures.</p><p>Most manufacturers know their working capital as one figure on a balance sheet. Few can say how that figure compares with companies like them, or which of its three parts holds them back. The comparison is hard to make, because each company counts inventory, receivables and payables in a slightly different way.</p><p>Our finance team spent the spring putting one method behind all of them. Each of the 240 manufacturers answered the same questionnaire, and we checked every answer with the person who gave it. No company is named in the report.</p><p>What the benchmark covers</p><p>The benchmark looks at the three parts of working capital for each manufacturer and sets them beside the field. It shows where a company sits, and which part is worth a closer look. Each section ends with the question to ask your own team.</p><p>How to use it</p><p>Start with your own three figures. Find the manufacturers most like you and read where yours sit. The questionnaire is published with the report, so your team can answer it before you read the results.</p><p>Sample quote: "A working capital figure only means something next to another figure made the same way," says Marcus Oyelaran, the partner who led the work. "We wanted a manufacturer to be able to check our method, not only to read our answer."</p><p>A webinar on April 8, 2027 walks through how it was made and how to read it.</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: 11ee9150-d782-5b36-adee-29181e49254a
+  apex_featured_image:
+    -
+      alt: 'A chart of twelve companies with a magnifying glass over one bar.'
+      title: ''
+      width: 1600
+      height: 1000
+      entity: 49023161-8df2-551a-9586-b87536ed1f35
+  apex_published_date:
+    -
+      value: '2026-06-16T17:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a7d2868c-6598-5d02-bd5a-0bf74ac485d0
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>June 16, 2026.</p><h2>Place</h2><p>London, home of our finance practice.</p><h2>Contact</h2><p>Marcus Oyelaran, partner, for press and benchmark questions.</p><p><a href="/contact-talk-to-sales">Contact the London desk</a></p><h2>Report</h2><p>The 2026 Industrial Working Capital Benchmark.</p><p><a href="/resources/working-capital-benchmark-2026">Read the report</a></p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All articles and reports'
+              options: {  }
+              target_uuid: 55678be2-4722-5c5b-9ea2-be420f084e97
+              uri: 'internal:/apex-articles'
+          pb_content_link_secondary:
+            -
+              title: 'All offices'
+              options: {  }
+              target_uuid: bd567fa5-df01-511b-a883-c71f11863a68
+              uri: 'internal:/offices-locations'
+          pb_content_title:
+            -
+              value: Date
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9e5e6806-1762-5f30-ba60-0d41eb9f941e
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Two more from this year, and the next webinar.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'More announcements'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 34fd6b65-050c-520a-88e1-6a0f0a775870
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_rows_more_announcements
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--latest hx-sc-rows-views-latest'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5b1cf52e-704e-5f8a-a25f-b760bdc652ab
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><a href="/apex-announcements">All announcements</a></p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+  apex_summary:
+    -
+      value: 'Inventory, receivables and payables for 240 manufacturers in 9 countries.'
+  apex_tags:
+    -
+      entity: d0684b2a-1a10-5478-96d8-9954adada9e5
+    -
+      entity: 9fff47de-3d7e-5bb9-8680-e34950652c5b
+  field_meta_tags:
+    -
+      value: '{"description":"APEX Corporate publishes a benchmark of inventory, receivables and payables for 240 manufacturers in 9 countries, with the method published.","title":"APEX Corporate publishes the 2026 Industrial Working Capital"}'

@@ -1,0 +1,33 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:2d7b10f1-d20f-58eb-886a-e4c34ad56a8a'
+  module:
+    - apex_block
+    - block_content
+    - system
+  theme:
+    - apex_corporate
+third_party_settings:
+  apex_block:
+    block__title_visibility: none
+    block__title_tag: h2
+    block__classes: hx-sc-hero-block-hero-contact-talk-to-sales
+id: apex_corporate_hero_contact_talk_to_sales
+theme: apex_corporate
+region: hero
+weight: 0
+provider: null
+plugin: 'block_content:2d7b10f1-d20f-58eb-886a-e4c34ad56a8a'
+settings:
+  id: 'block_content:2d7b10f1-d20f-58eb-886a-e4c34ad56a8a'
+  label: 'Hero: /contact-talk-to-sales'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /contact-talk-to-sales

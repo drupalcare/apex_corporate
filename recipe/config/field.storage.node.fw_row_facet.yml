@@ -1,0 +1,38 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.fw_row_facet
+field_name: fw_row_facet
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: manufacturing-and-industrials
+      label: 'Manufacturing and Industrials'
+    -
+      value: energy-and-utilities
+      label: 'Energy and Utilities'
+    -
+      value: healthcare-and-life-sciences
+      label: 'Healthcare and Life Sciences'
+    -
+      value: financial-services
+      label: 'Financial Services'
+    -
+      value: logistics-and-transport
+      label: 'Logistics and Transport'
+    -
+      value: chemicals-and-process
+      label: 'Chemicals and Process'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

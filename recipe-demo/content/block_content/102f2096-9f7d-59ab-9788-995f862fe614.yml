@@ -1,0 +1,69 @@
+_meta:
+  version: '1.0'
+  entity_type: block_content
+  uuid: 102f2096-9f7d-59ab-9788-995f862fe614
+  bundle: pb_block
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  info:
+    -
+      value: 'Hero: /case-studies/wrenlow-financial'
+  reusable:
+    -
+      value: true
+  revision_translation_affected:
+    -
+      value: true
+  pb_content_paragraph_in_block:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 98253388-4bd3-58c6-9d13-eb235ebf9eee
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Wrenlow Financial now builds its regulatory reports from one governed data layer. They take five days instead of fifteen, and none has been late since.</p><dl><dt>15 to 5</dt><dd>days to produce regulatory reports</dd><dt>0</dt><dd>late reports since</dd></dl>'
+              format: fw_basic
+          pb_content_svg_hero:
+            -
+              value: 'apex_corporate:corporate-sector-finance-1c3960'
+          pb_content_title:
+            -
+              value: 'Wrenlow Financial: 15 days to 5'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '300'

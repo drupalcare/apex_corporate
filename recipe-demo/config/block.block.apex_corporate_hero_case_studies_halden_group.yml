@@ -1,0 +1,33 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:84b389a1-53d9-54da-a10f-8172a2d3cd54'
+  module:
+    - apex_block
+    - block_content
+    - system
+  theme:
+    - apex_corporate
+third_party_settings:
+  apex_block:
+    block__title_visibility: none
+    block__title_tag: h2
+    block__classes: hx-sc-hero-block-hero-case-studies-halden-group
+id: apex_corporate_hero_case_studies_halden_group
+theme: apex_corporate
+region: hero
+weight: 0
+provider: null
+plugin: 'block_content:84b389a1-53d9-54da-a10f-8172a2d3cd54'
+settings:
+  id: 'block_content:84b389a1-53d9-54da-a10f-8172a2d3cd54'
+  label: 'Hero: /case-studies/halden-group'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /case-studies/halden-group

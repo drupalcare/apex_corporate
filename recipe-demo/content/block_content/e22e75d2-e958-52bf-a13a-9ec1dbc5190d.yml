@@ -1,0 +1,155 @@
+_meta:
+  version: '1.0'
+  entity_type: block_content
+  uuid: e22e75d2-e958-52bf-a13a-9ec1dbc5190d
+  bundle: pb_block
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  info:
+    -
+      value: 'Hero: /announcements/utility-outage-economics-report-2026'
+  reusable:
+    -
+      value: true
+  revision_translation_affected:
+    -
+      value: true
+  pb_content_paragraph_in_block:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 069e4a2d-4033-50ce-b2da-d0bcf250dede
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b4782781-ccbd-5cdf-ac00-4f2bd63f4a6f
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The report works out what one outage hour costs at 38 European distribution networks. We publish the model behind it too, so you can run it on your own data.</p><p><strong>Announcement.</strong> August 18, 2026, Amsterdam.</p><p>Most networks can say how many hours their customers spent without power last year. Few can say what one of those hours cost. Engineering counts the crews, finance counts the lost revenue and the regulator counts the penalty. The three answers rarely meet in one document.</p><p>Our energy team spent the winter putting them together. Each network supplied its outage log, its crew records and its repair invoices for one full year. Every outage was then priced in the same five steps, from the first alarm to the last customer restored.</p><h2>What the report covers</h2><p>Its 44 pages cover three subjects: the full cost of an outage hour, the share of that cost a network can change, and the order in which to change it. Each chapter ends with a worksheet. No network is named.</p><p>“An outage hour without a price loses every budget meeting,” says Helena Vasquez, the partner who led the work. “We wanted network managers to walk in with a figure that finance had already agreed.”</p><h2>How to use it</h2><p>The model is a spreadsheet with its formulas open. Put in three months of your own records and it shows a cost for each outage hour, by cause and by area. If your figure is far from ours, we would like to hear why.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'APEX Corporate publishes the 2026 Utility Outage Economics Report'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-block-apex-corporate-hero-announcements-utility-outage-econom-5a94e74f-pagehead-announcement-i1 pb-sl-text pb-sl-text--essay'
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 046d902f-d4f1-5473-ad8e-cdf95baef0c1
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_corporate:corporate-outage-report-cover-8e3acc'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-block-apex-corporate-hero-announcements-utility-outage-econom-5a94e74f-pagehead-announcement-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-two-columns
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l8_l4

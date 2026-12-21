@@ -1,0 +1,77 @@
+_meta:
+  version: '1.0'
+  entity_type: block_content
+  uuid: 1f4ba487-ba21-5035-b3b1-bb6d40334aca
+  bundle: pb_block
+  default_langcode: en
+  depends:
+    79d9a018-7702-5cba-9c06-855c1d43289e: node
+default:
+  status:
+    -
+      value: true
+  info:
+    -
+      value: 'Hero: /newsroom-press-releases'
+  reusable:
+    -
+      value: true
+  revision_translation_affected:
+    -
+      value: true
+  pb_content_paragraph_in_block:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2f34663d-5fac-5df7-87e1-8c4dbb8c131b
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Announcements from APEX Corporate: new reports, how we run our own offices and the next webinar. Press questions go to a named partner.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All announcements'
+              options: {  }
+              target_uuid: 79d9a018-7702-5cba-9c06-855c1d43289e
+              uri: 'internal:/apex-announcements'
+          pb_content_svg_hero:
+            -
+              value: 'apex_corporate:corporate-head-office-c6c69d'
+          pb_content_title:
+            -
+              value: Newsroom
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '300'

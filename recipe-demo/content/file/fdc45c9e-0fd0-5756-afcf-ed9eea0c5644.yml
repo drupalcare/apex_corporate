@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: fdc45c9e-0fd0-5756-afcf-ed9eea0c5644
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: corporate-power-network-art.png
+  uri:
+    -
+      value: 'public://hatchout/corporate-power-network-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 14158
+  status:
+    -
+      value: true

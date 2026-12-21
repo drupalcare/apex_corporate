@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 495029c0-de5f-5b51-a1d2-16f20e16e171
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    2046066e-813e-5fdb-b7fa-bc0c7205b2ac: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Days for regulatory reporting at Wrenlow Financial'
+  created:
+    -
+      value: 1795881600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-days-for-regulatory-reporting-at-wrenlow-financial
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"Days for regulatory reporting at Wrenlow Financial"}'
+  fw_row_list:
+    -
+      entity: 2046066e-813e-5fdb-b7fa-bc0c7205b2ac
+  fw_row_text:
+    -
+      value: '<p>15 to 5</p><p>Reports are built from one governed data layer, so each figure traces to its source.</p>'
+      format: fw_basic

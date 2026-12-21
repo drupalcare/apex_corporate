@@ -1,0 +1,33 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:e333f2f5-a9e2-5a51-ad0e-2ea30b68b005'
+  module:
+    - apex_block
+    - block_content
+    - system
+  theme:
+    - apex_corporate
+third_party_settings:
+  apex_block:
+    block__title_visibility: none
+    block__title_tag: h2
+    block__classes: hx-sc-hero-block-hero-events-working-capital-benchmark-wa-four-bc-three-six-b-six-six
+id: apex_corporate_hero_events_working_capital_benchmark_wa_4bc36b66
+theme: apex_corporate
+region: hero
+weight: 0
+provider: null
+plugin: 'block_content:e333f2f5-a9e2-5a51-ad0e-2ea30b68b005'
+settings:
+  id: 'block_content:e333f2f5-a9e2-5a51-ad0e-2ea30b68b005'
+  label: 'Hero: /events/working-capital-benchmark-walk-through'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /events/working-capital-benchmark-walk-through

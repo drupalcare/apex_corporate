@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 153b1309-b07b-51a7-8c68-e78f604437ad
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    7da712b0-9433-54f4-a135-1fe09548052d: file
+    c4b2e507-2edf-5bb7-b564-2defc58a203c: node
+    f8b534fd-3506-58cf-b05a-a057ba7038e5: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Halden Group'
+  created:
+    -
+      value: 1796025600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-halden-group
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_image:
+    -
+      alt: 'Three finance colleagues at a desk under a wall calendar with the first four days filled.'
+      title: ''
+      width: 1600
+      height: 1895
+      entity: 7da712b0-9433-54f4-a135-1fe09548052d
+  fw_row_kicker:
+    -
+      value: −64%
+  fw_row_link:
+    -
+      title: 'Read the case'
+      options: {  }
+      target_uuid: c4b2e507-2edf-5bb7-b564-2defc58a203c
+      uri: 'internal:/apex-case-studies'
+  fw_row_list:
+    -
+      entity: f8b534fd-3506-58cf-b05a-a057ba7038e5
+  fw_row_text:
+    -
+      value: '<p>Month-end close cut from 11 days to 4, and held there for six quarters.</p>'
+      format: fw_basic

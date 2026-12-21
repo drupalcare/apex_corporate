@@ -1,0 +1,46 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 7e549e54-8e0f-5366-9f08-3c424715eff2
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    a21bff74-fb62-5b0f-b033-b745cc5d44af: menu_link_content
+    708a7900-b752-5fca-86e4-e15d44e80256: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Book a diagnostic'
+  menu_name:
+    -
+      value: footer
+  link:
+    -
+      title: ''
+      options:
+        apex_icon:
+          svg: '<svg fill="currentColor" aria-hidden="true" class="apex-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M433-228 295-365l42-42 96 94 184-184 42 43-226 226ZM180-80q-24 0-42-18t-18-42v-620q0-24 18-42t42-18h65v-60h65v60h340v-60h65v60h65q24 0 42 18t18 42v620q0 24-18 42t-42 18H180Zm0-60h600v-430H180v430Zm0-490h600v-130H180v130Zm0 0v-130 130Z"/></svg>'
+          position: before
+      target_uuid: 708a7900-b752-5fca-86e4-e15d44e80256
+      uri: 'internal:/solutions/two-hour-diagnostic'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 16
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:a21bff74-fb62-5b0f-b033-b745cc5d44af'
+  revision_translation_affected:
+    -
+      value: true

@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 7da712b0-9433-54f4-a135-1fe09548052d
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: corporate-halden-close-art.png
+  uri:
+    -
+      value: 'public://hatchout/corporate-halden-close-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 21238
+  status:
+    -
+      value: true

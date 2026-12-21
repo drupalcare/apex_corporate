@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 3674f0a6-1733-559b-aede-494e19c2e8b0
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: corporate-helena-vasquez-art.png
+  uri:
+    -
+      value: 'public://hatchout/corporate-helena-vasquez-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 24575
+  status:
+    -
+      value: true

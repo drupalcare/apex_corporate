@@ -1,0 +1,33 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:05acfe64-f98f-5ea8-97a2-226cc2a42208'
+  module:
+    - apex_block
+    - block_content
+    - system
+  theme:
+    - apex_corporate
+third_party_settings:
+  apex_block:
+    block__title_visibility: none
+    block__title_tag: h2
+    block__classes: hx-sc-hero-block-hero-apex-announcements
+id: apex_corporate_hero_apex_announcements
+theme: apex_corporate
+region: hero
+weight: 0
+provider: null
+plugin: 'block_content:05acfe64-f98f-5ea8-97a2-226cc2a42208'
+settings:
+  id: 'block_content:05acfe64-f98f-5ea8-97a2-226cc2a42208'
+  label: 'Hero: /apex-announcements'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /apex-announcements

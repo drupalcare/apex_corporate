@@ -1,0 +1,60 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a484a8eb-a692-5164-813b-c48fbe41e90d
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    c2f7754b-9dd1-5c90-a320-521c1d9130bb: node
+    23e55188-aed9-5e8c-b695-8ec913d8c4e2: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Joseph Adeyemi, Treasurer, Verrier Chemical'
+  created:
+    -
+      value: 1796101200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-joseph-adeyemi-treasurer-verrier-chemical
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Joseph Adeyemi, Treasurer, Verrier Chemical'
+      options: {  }
+      target_uuid: c2f7754b-9dd1-5c90-a320-521c1d9130bb
+      uri: 'internal:/case-studies/verrier-chemical'
+  fw_row_facet:
+    -
+      value: chemicals-and-process
+  fw_row_kicker:
+    -
+      value: 'July 16, 2026'
+  fw_row_label:
+    -
+      value: 'Sample client voice'
+  fw_row_list:
+    -
+      entity: 23e55188-aed9-5e8c-b695-8ec913d8c4e2
+  fw_row_text:
+    -
+      value: '<p>Chemicals</p><p>The stock rules were old and nobody had questioned them. The new policy released cash, and the plants did not change.</p>'
+      format: fw_basic

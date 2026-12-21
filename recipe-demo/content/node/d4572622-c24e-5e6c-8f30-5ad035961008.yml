@@ -1,0 +1,61 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d4572622-c24e-5e6c-8f30-5ad035961008
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    7037f511-2744-53db-8790-e54f8fe5c474: node
+    7da712b0-9433-54f4-a135-1fe09548052d: file
+    c51601a1-4db6-578f-b0a3-a4f7a21fbbc6: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Halden Group: 11 days to 4'
+  created:
+    -
+      value: 1795802400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-halden-group-11-days-to-4-3
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Halden Group: 11 days to 4'
+      options: {  }
+      target_uuid: 7037f511-2744-53db-8790-e54f8fe5c474
+      uri: 'internal:/case-studies/halden-group'
+  fw_row_image:
+    -
+      alt: 'Three finance colleagues at a desk under a wall calendar with the first four days filled.'
+      title: ''
+      width: 1600
+      height: 1895
+      entity: 7da712b0-9433-54f4-a135-1fe09548052d
+  fw_row_kicker:
+    -
+      value: Finance
+  fw_row_label:
+    -
+      value: 'An industrial group cut its month-end close from eleven days to four.'
+  fw_row_list:
+    -
+      entity: c51601a1-4db6-578f-b0a3-a4f7a21fbbc6

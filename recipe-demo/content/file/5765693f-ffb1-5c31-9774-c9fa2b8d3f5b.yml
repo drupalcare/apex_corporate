@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 5765693f-ffb1-5c31-9774-c9fa2b8d3f5b
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: corporate-sector-energy-art.png
+  uri:
+    -
+      value: 'public://hatchout/corporate-sector-energy-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 28324
+  status:
+    -
+      value: true

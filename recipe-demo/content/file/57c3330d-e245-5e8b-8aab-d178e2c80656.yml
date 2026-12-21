@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 57c3330d-e245-5e8b-8aab-d178e2c80656
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: corporate-csrd-sources-art.png
+  uri:
+    -
+      value: 'public://hatchout/corporate-csrd-sources-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 20111
+  status:
+    -
+      value: true

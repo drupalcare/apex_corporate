@@ -1,0 +1,57 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5cad527b-6245-5854-be49-0af1d1f3d27e
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    64d79487-1bcf-5d78-acdf-c6b626f33b71: node
+    b1e50197-525e-5bcb-bb2a-53df7433014c: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The 2026 Working Capital Benchmark: a walk-through'
+  created:
+    -
+      value: 1795888800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-2026-working-capital-benchmark-a-walk-through
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"The 2026 Working Capital Benchmark: a walk-through"}'
+  fw_row_address:
+    -
+      title: 'The 2026 Working Capital Benchmark: a walk-through'
+      options: {  }
+      target_uuid: 64d79487-1bcf-5d78-acdf-c6b626f33b71
+      uri: 'internal:/events/working-capital-benchmark-walk-through'
+  fw_row_kicker:
+    -
+      value: Webinar
+  fw_row_list:
+    -
+      entity: b1e50197-525e-5bcb-bb2a-53df7433014c
+  fw_row_text:
+    -
+      value: '<p>How the benchmark was made, and how to read your own figures against it.</p>'
+      format: fw_basic

@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 878c5372-adc8-51f9-bf10-0522239158fc
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    8cc588ad-2302-5352-b9d8-646ba74353c2: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Networks in our outage study'
+  created:
+    -
+      value: 1795964400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-networks-in-our-outage-study
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '38'
+  fw_row_list:
+    -
+      entity: 8cc588ad-2302-5352-b9d8-646ba74353c2
+  fw_row_text:
+    -
+      value: '<p>European distribution networks, compared on the cost of one outage hour.</p>'
+      format: fw_basic

@@ -1,0 +1,46 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 7fbbe9e1-b7d3-54f7-b3dd-94dfdc3eef75
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    39871d0c-496f-512c-8ac1-8431d6f150fe: menu_link_content
+    8dc180bf-7c13-5fb3-ac8d-5d58d749bd51: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: Industries
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options:
+        apex_icon:
+          svg: '<svg fill="currentColor" aria-hidden="true" class="apex-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M80-120v-720h390v165h410v555H80Zm60-60h270v-105H140v105Zm0-165h270v-105H140v105Zm0-165h270v-105H140v105Zm0-165h270v-105H140v105Zm330 495h350v-435H470v435Zm80-270v-60h165v60H550Zm0 165v-60h165v60H550Z"/></svg>'
+          position: before
+      target_uuid: 8dc180bf-7c13-5fb3-ac8d-5d58d749bd51
+      uri: 'internal:/industries-index'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 8
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:39871d0c-496f-512c-8ac1-8431d6f150fe'
+  revision_translation_affected:
+    -
+      value: true

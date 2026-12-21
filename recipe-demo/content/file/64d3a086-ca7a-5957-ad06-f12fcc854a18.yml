@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 64d3a086-ca7a-5957-ad06-f12fcc854a18
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: corporate-late-journals-art.png
+  uri:
+    -
+      value: 'public://hatchout/corporate-late-journals-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 15857
+  status:
+    -
+      value: true

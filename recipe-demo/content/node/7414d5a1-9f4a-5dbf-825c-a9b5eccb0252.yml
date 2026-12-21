@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 7414d5a1-9f4a-5dbf-825c-a9b5eccb0252
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    49c7e3a0-a0db-5610-8c5d-e3b3c8b37112: file
+    c4b2e507-2edf-5bb7-b564-2defc58a203c: node
+    f8b534fd-3506-58cf-b05a-a057ba7038e5: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Calderwick Manufacturing'
+  created:
+    -
+      value: 1796018400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-calderwick-manufacturing
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_image:
+    -
+      alt: 'Boxes on a conveyor in front of a factory.'
+      title: ''
+      width: 1600
+      height: 900
+      entity: 49c7e3a0-a0db-5610-8c5d-e3b3c8b37112
+  fw_row_kicker:
+    -
+      value: +22%
+  fw_row_link:
+    -
+      title: 'Read the case'
+      options: {  }
+      target_uuid: c4b2e507-2edf-5bb7-b564-2defc58a203c
+      uri: 'internal:/apex-case-studies'
+  fw_row_list:
+    -
+      entity: f8b534fd-3506-58cf-b05a-a057ba7038e5
+  fw_row_text:
+    -
+      value: '<p>Overall equipment effectiveness up 22 percent across 14 plants.</p>'
+      format: fw_basic

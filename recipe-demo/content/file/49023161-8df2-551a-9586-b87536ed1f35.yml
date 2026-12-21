@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 49023161-8df2-551a-9586-b87536ed1f35
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: corporate-benchmark-art.png
+  uri:
+    -
+      value: 'public://hatchout/corporate-benchmark-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 23469
+  status:
+    -
+      value: true

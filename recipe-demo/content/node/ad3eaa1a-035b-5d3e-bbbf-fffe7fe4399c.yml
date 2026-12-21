@@ -1,0 +1,70 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ad3eaa1a-035b-5d3e-bbbf-fffe7fe4399c
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    5cd4c5b2-210e-5714-93cf-84ac5109751d: node
+    e0f4b90b-d038-52f9-b1ad-e97542d1b947: file
+    85e824a4-eefe-5664-8c10-d724ace0d116: taxonomy_term
+    f91107a1-d11b-51b7-bd6c-08ce5b689cda: taxonomy_term
+    24a94260-8f7f-5f19-a561-e3a747dc93ed: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Securing plant control networks: what year one taught us'
+  created:
+    -
+      value: 1795737600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-securing-plant-control-networks-what-year-one-taught-us
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"Securing plant control networks: what year one taught us"}'
+  fw_row_address:
+    -
+      title: 'Securing plant control networks: what year one taught us'
+      options: {  }
+      target_uuid: 5cd4c5b2-210e-5714-93cf-84ac5109751d
+      uri: 'internal:/events/securing-plant-control-networks'
+  fw_row_image:
+    -
+      alt: 'A webinar on a screen with a plant network diagram and a speaker.'
+      title: ''
+      width: 1600
+      height: 1244
+      entity: e0f4b90b-d038-52f9-b1ad-e97542d1b947
+  fw_row_kicker:
+    -
+      value: 'Webinar, February 11, 2027'
+  fw_row_label:
+    -
+      value: 'What our first year of reviews found, and three fixes to make first.'
+  fw_row_list:
+    -
+      entity: 85e824a4-eefe-5664-8c10-d724ace0d116
+    -
+      entity: f91107a1-d11b-51b7-bd6c-08ce5b689cda
+    -
+      entity: 24a94260-8f7f-5f19-a561-e3a747dc93ed

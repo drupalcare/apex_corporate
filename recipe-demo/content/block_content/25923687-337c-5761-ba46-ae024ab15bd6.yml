@@ -1,0 +1,87 @@
+_meta:
+  version: '1.0'
+  entity_type: block_content
+  uuid: 25923687-337c-5761-ba46-ae024ab15bd6
+  bundle: pb_block
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  info:
+    -
+      value: 'Hero: /insights/erp-close-cycle-target'
+  reusable:
+    -
+      value: true
+  revision_translation_affected:
+    -
+      value: true
+  pb_content_paragraph_in_block:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5c01eeac-9cfe-56cc-a251-d1ebb096630d
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>A new ERP system makes posting faster. It does not make anyone post sooner. The close gets short when three habits change, and they cost far less than the software did.</p><p><strong>Article by the Finance Transformation practice.</strong> November 24, 2026. Three minutes to read.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Why ERP programs miss their close-cycle target, and the three controls that fix it'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c50e9891-6e34-588d-b50f-05d7d73477a7
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_corporate:corporate-three-controls-ab9cdb'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image

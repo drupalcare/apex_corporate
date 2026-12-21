@@ -1,0 +1,1893 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 559e4288-362d-5c1b-bed0-52841c5c8bd4
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    270c473f-d86b-57a7-8da0-3d5229cdc1e6: node
+    7e6ba6ae-5130-5ef6-869a-69b5f6bcb624: node
+    0b4a0daf-3161-59cc-bfa3-93ae20db2d91: node
+    4fc04e75-2139-5771-a66e-952902f7852e: node
+    f29f688d-e6b8-5695-86a7-b1b9c174fe15: node
+    1f7930cb-77ed-5fee-a380-6bf6e76331bb: node
+    83aa4ae5-bfbc-548f-8876-3a09c3c0e06b: node
+    708a7900-b752-5fca-86e4-e15d44e80256: node
+    5c6a67cf-75a1-5dc0-adb2-2638da27c7fc: node
+    b2cef92f-cd9c-5ac0-ba11-9fdedb06692d: node
+    8dc180bf-7c13-5fb3-ac8d-5d58d749bd51: node
+    57b855dd-c21a-5b92-a8f8-0b6c3ac7b37f: node
+    bbf222cc-bd21-50eb-8fa5-416397e877b7: node
+    665004b7-ad32-549c-8b4b-44c6eaaf9957: node
+    15e20bd4-7109-5eb0-9813-1271f72192d8: node
+    7566eaf5-d06e-5714-8059-617b495c0926: node
+    f19b6c8a-f6aa-5d87-b027-7aca94f355db: node
+    73b8c0c9-e1aa-5d61-889e-c6e2d6c99bb8: node
+    c4b2e507-2edf-5bb7-b564-2defc58a203c: node
+    7037f511-2744-53db-8790-e54f8fe5c474: node
+    4c39e325-73f7-5e64-a6c7-93069bfd0e69: node
+    60013817-a8fa-5e3d-8d8b-65ec907666f7: node
+    c2f7754b-9dd1-5c90-a320-521c1d9130bb: node
+    72213f3a-cabc-5d6a-b22b-c43ecb39a5fb: node
+    6d1d3653-b64f-52d6-86d0-25d1db813c7e: node
+    2db1ed17-6060-557d-8cf4-6bdeebc08531: node
+    55678be2-4722-5c5b-9ea2-be420f084e97: node
+    a03c7e10-25ee-5fbe-9fac-f2d25d7a8bb7: node
+    e14f53a2-34bd-5511-8e2a-c26fe78485c5: node
+    5530a238-0fa6-599d-be94-451ce7f6a565: node
+    53ad13f2-2707-5d89-867a-ea5df11dbed4: node
+    2eb852b0-3402-5652-ba40-ad51c06526f1: node
+    4c10ec7d-ec48-5121-a2d9-402f31bacf42: node
+    36998825-d3db-553e-98c2-a5f0255dc8f8: node
+    5cd4c5b2-210e-5714-93cf-84ac5109751d: node
+    7324cc95-d3a1-5931-ae33-1c917e3512f9: node
+    64d79487-1bcf-5d78-acdf-c6b626f33b71: node
+    a0417cc8-4822-597f-82fa-1357fdec8693: node
+    79d9a018-7702-5cba-9c06-855c1d43289e: node
+    fcc0488b-8499-506b-bcf3-cd197bb31c00: node
+    69f74d1e-50d1-5b65-bce8-c1fe3ed411ff: node
+    0724a7fa-cbd6-5ce2-915b-d447b42f3bc8: node
+    141afb9b-700e-5f12-9dba-31ee280d360d: node
+    f93acad1-20ce-5175-8eb0-6bb5499c90df: node
+    30a173e8-62f6-5735-996f-b5d2d69224ee: node
+    8aa6f2c3-c17a-5bb5-bc0f-d2cbbcbc5cd4: node
+    bd567fa5-df01-511b-a883-c71f11863a68: node
+    f91c308f-ccba-5a73-878f-0071e8565f93: node
+    07f61a0b-6aa5-54aa-8dac-50a90b758831: node
+    4173a11e-88bf-58a6-918b-3218c46c067e: node
+    5b096a9e-abbb-566c-9dcf-2dc5aa60183e: node
+    247bd668-637b-54dd-beb7-3eb06972544f: node
+    8bd6f08c-669f-5c8e-8938-fa5a3fb011bc: node
+    f94591f2-0af5-588b-b386-ba5d20dfd6a4: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Site map'
+  created:
+    -
+      value: 1797816027
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-sitemap
+  path:
+    -
+      alias: /sitemap
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Every page of APEX Corporate in one list, grouped by section, with a link to each page of the site."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 584aa49d-8147-56f0-9189-45e7f8bc8c13
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Every page of APEX Corporate, by section.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Site map'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--intro hx-sc-intro-simple-intro'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 047a284b-f93b-52de-a52a-5b6a61b3ee77
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: Solutions
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 04cb5152-416b-54ad-be7f-49a60a13c8ad
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Our practices'
+                      options: {  }
+                      target_uuid: 270c473f-d86b-57a7-8da0-3d5229cdc1e6
+                      uri: 'internal:/solutions-index'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-solutions-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c8c2942d-5aa8-5c7e-bfee-c76befa00510
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Finance Transformation'
+                      options: {  }
+                      target_uuid: 7e6ba6ae-5130-5ef6-869a-69b5f6bcb624
+                      uri: 'internal:/solutions/finance-transformation'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-solutions-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2b9d680c-349b-5f2d-8434-0118449da705
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Supply Chain and Operations'
+                      options: {  }
+                      target_uuid: 0b4a0daf-3161-59cc-bfa3-93ae20db2d91
+                      uri: 'internal:/solutions/supply-chain-and-operations'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-solutions-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 16048266-6ba7-55c4-9dc4-2b6f128679be
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Data and AI Engineering'
+                      options: {  }
+                      target_uuid: 4fc04e75-2139-5771-a66e-952902f7852e
+                      uri: 'internal:/solutions/data-and-ai-engineering'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-solutions-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e5625efc-a3d9-50de-b455-a826dc05808e
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Cloud and ERP Modernization'
+                      options: {  }
+                      target_uuid: f29f688d-e6b8-5695-86a7-b1b9c174fe15
+                      uri: 'internal:/solutions/cloud-and-erp-modernization'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-solutions-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 235f2b2a-0744-5e9d-a74f-9da254e16306
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Cybersecurity and Risk'
+                      options: {  }
+                      target_uuid: 1f7930cb-77ed-5fee-a380-6bf6e76331bb
+                      uri: 'internal:/solutions/cybersecurity-and-risk'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-solutions-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0e26f589-d3b8-5b5c-ab03-016ab395ed7f
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Change and Workforce Transformation'
+                      options: {  }
+                      target_uuid: 83aa4ae5-bfbc-548f-8876-3a09c3c0e06b
+                      uri: 'internal:/solutions/change-and-workforce-transformation'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-solutions-i7
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c4c10112-dd52-50f1-8456-e1d1702efc40
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'The two-hour diagnostic'
+                      options: {  }
+                      target_uuid: 708a7900-b752-5fca-86e4-e15d44e80256
+                      uri: 'internal:/solutions/two-hour-diagnostic'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-solutions-i8
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b50b69d5-08b8-5940-a251-a347557ac3b4
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'A benchmark study for your sector'
+                      options: {  }
+                      target_uuid: 5c6a67cf-75a1-5dc0-adb2-2638da27c7fc
+                      uri: 'internal:/solutions/benchmark-study'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-solutions-i9
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c464f757-0686-5004-8edc-1633ef2d3829
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'The 90-day check-in'
+                      options: {  }
+                      target_uuid: b2cef92f-cd9c-5ac0-ba11-9fdedb06692d
+                      uri: 'internal:/solutions/90-day-check-in'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-solutions-i10
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: efe05e5d-49fb-5595-a7c1-e6ab327e53fa
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: Industries
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0449b2a8-4d83-57df-a932-497e3e191d67
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Industries
+                      options: {  }
+                      target_uuid: 8dc180bf-7c13-5fb3-ac8d-5d58d749bd51
+                      uri: 'internal:/industries-index'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-industries-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e955370b-4486-5927-ac69-9fef0aa6fde2
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Manufacturing and Industrials'
+                      options: {  }
+                      target_uuid: 57b855dd-c21a-5b92-a8f8-0b6c3ac7b37f
+                      uri: 'internal:/industries/manufacturing-and-industrials'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-industries-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 38a4fb30-af09-54bc-ae84-13c0b29c0d43
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Energy and Utilities'
+                      options: {  }
+                      target_uuid: bbf222cc-bd21-50eb-8fa5-416397e877b7
+                      uri: 'internal:/industries/energy-and-utilities'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-industries-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2c2971be-9b0d-5e1c-b6ae-dfa552bc689c
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Healthcare and Life Sciences'
+                      options: {  }
+                      target_uuid: 665004b7-ad32-549c-8b4b-44c6eaaf9957
+                      uri: 'internal:/industries/healthcare-and-life-sciences'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-industries-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f6b2aa89-a912-5952-8449-8fa8eb309a43
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Financial Services'
+                      options: {  }
+                      target_uuid: 15e20bd4-7109-5eb0-9813-1271f72192d8
+                      uri: 'internal:/industries/financial-services'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-industries-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 631893cd-02e6-552e-859f-13ba33bf23c3
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Logistics and Transport'
+                      options: {  }
+                      target_uuid: 7566eaf5-d06e-5714-8059-617b495c0926
+                      uri: 'internal:/industries/logistics-and-transport'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-industries-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b88af02a-706f-5261-8298-2b7cef127c25
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Chemicals and Process'
+                      options: {  }
+                      target_uuid: f19b6c8a-f6aa-5d87-b027-7aca94f355db
+                      uri: 'internal:/industries/chemicals-and-process'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-industries-i7
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 745ade96-d2e0-549a-a2d6-3c64f0c4225b
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Case studies'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: db313c7a-102a-516d-b6d4-19fdd665d392
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Case studies'
+                      options: {  }
+                      target_uuid: 73b8c0c9-e1aa-5d61-889e-c6e2d6c99bb8
+                      uri: 'internal:/case-studies-index'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-case-studies-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3a073ec3-c84a-5994-bf27-a0d63f9171e1
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'All case studies'
+                      options: {  }
+                      target_uuid: c4b2e507-2edf-5bb7-b564-2defc58a203c
+                      uri: 'internal:/apex-case-studies'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-case-studies-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fe224436-6280-532f-8111-845227c6f24c
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Halden Group: 11 days to 4'
+                      options: {  }
+                      target_uuid: 7037f511-2744-53db-8790-e54f8fe5c474
+                      uri: 'internal:/case-studies/halden-group'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-case-studies-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: dfd3d4c2-fac9-57fb-837c-b5ce3e1ff742
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Merrowdale Utilities: 31 percent fewer outage hours'
+                      options: {  }
+                      target_uuid: 4c39e325-73f7-5e64-a6c7-93069bfd0e69
+                      uri: 'internal:/case-studies/merrowdale-utilities'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-case-studies-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 216749bf-df2f-5b0c-b409-27d5be95bac2
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Calderwick Manufacturing: 22 percent more from the same equipment'
+                      options: {  }
+                      target_uuid: 60013817-a8fa-5e3d-8d8b-65ec907666f7
+                      uri: 'internal:/case-studies/calderwick-manufacturing'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-case-studies-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 60e99da2-c258-5dde-b75c-c30806017cc6
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Verrier Chemical: 12.4 million dollars of working capital released'
+                      options: {  }
+                      target_uuid: c2f7754b-9dd1-5c90-a320-521c1d9130bb
+                      uri: 'internal:/case-studies/verrier-chemical'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-case-studies-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9064437b-fe1e-5344-9c8d-8afbd1979d70
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Wrenlow Financial: 15 days to 5'
+                      options: {  }
+                      target_uuid: 72213f3a-cabc-5d6a-b22b-c43ecb39a5fb
+                      uri: 'internal:/case-studies/wrenlow-financial'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-case-studies-i7
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ac957220-e378-5589-9ef5-c20cd23944a4
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'What clients say'
+                      options: {  }
+                      target_uuid: 6d1d3653-b64f-52d6-86d0-25d1db813c7e
+                      uri: 'internal:/apex-testimonials'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-case-studies-i8
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e263582b-c7f3-5307-b162-0edcf621fc86
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: Insights
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d2621539-d35e-5f6e-8f08-821609ea50ba
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Insights
+                      options: {  }
+                      target_uuid: 2db1ed17-6060-557d-8cf4-6bdeebc08531
+                      uri: 'internal:/insights-resource-library'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-insights-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2b970e6a-f6f6-5acd-9c85-d61ff193ea43
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Articles and reports'
+                      options: {  }
+                      target_uuid: 55678be2-4722-5c5b-9ea2-be420f084e97
+                      uri: 'internal:/apex-articles'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-insights-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b1a4f71a-e022-5a07-a15a-4bc8dbfd1683
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'All resources'
+                      options: {  }
+                      target_uuid: a03c7e10-25ee-5fbe-9fac-f2d25d7a8bb7
+                      uri: 'internal:/apex-resources'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-insights-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2a3621ad-8006-5050-a13b-653ff35ba1fc
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Why ERP programs miss their close-cycle target, and the three controls that fix it'
+                      options: {  }
+                      target_uuid: e14f53a2-34bd-5511-8e2a-c26fe78485c5
+                      uri: 'internal:/insights/erp-close-cycle-target'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-insights-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2d48828e-92a5-5e34-9ee5-5819eaec18e7
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'What the CSRD reporting deadline requires from your finance systems'
+                      options: {  }
+                      target_uuid: 5530a238-0fa6-599d-be94-451ce7f6a565
+                      uri: 'internal:/insights/csrd-finance-systems'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-insights-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 42d43f24-cdfa-5857-bfd4-db6fff71b57f
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'What an outage hour costs, and why agreeing on it is hard'
+                      options: {  }
+                      target_uuid: 53ad13f2-2707-5d89-867a-ea5df11dbed4
+                      uri: 'internal:/insights/cost-per-outage-hour'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-insights-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1e52ceec-ed78-5f62-9852-3541488009b0
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'The 2026 Industrial Working Capital Benchmark'
+                      options: {  }
+                      target_uuid: 2eb852b0-3402-5652-ba40-ad51c06526f1
+                      uri: 'internal:/resources/working-capital-benchmark-2026'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-insights-i7
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 69363de2-c733-5157-9b73-60046adf777f
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'The 2026 Utility Outage Economics Report'
+                      options: {  }
+                      target_uuid: 4c10ec7d-ec48-5121-a2d9-402f31bacf42
+                      uri: 'internal:/resources/utility-outage-economics-2026'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-insights-i8
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 4db95652-d714-55d8-b7d5-ce10163163c5
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Events and newsroom'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: abbbccfa-4131-502b-a13b-62192dd07cab
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Events and webinars'
+                      options: {  }
+                      target_uuid: 36998825-d3db-553e-98c2-a5f0255dc8f8
+                      uri: 'internal:/events-and-webinars-index'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-events-and-newsroom-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e1a8dcee-ec94-5ec1-805f-85774b218474
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Securing plant control networks: what year one taught us'
+                      options: {  }
+                      target_uuid: 5cd4c5b2-210e-5714-93cf-84ac5109751d
+                      uri: 'internal:/events/securing-plant-control-networks'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-events-and-newsroom-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5a0413b3-9542-533c-ac94-2ae4dd8d6be7
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'CSRD reporting: what your finance systems must show'
+                      options: {  }
+                      target_uuid: 7324cc95-d3a1-5931-ae33-1c917e3512f9
+                      uri: 'internal:/events/csrd-finance-systems-webinar'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-events-and-newsroom-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 126c3b02-9f8f-5bb5-bdda-4d2c1441bad2
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'The 2026 Working Capital Benchmark: a walk-through'
+                      options: {  }
+                      target_uuid: 64d79487-1bcf-5d78-acdf-c6b626f33b71
+                      uri: 'internal:/events/working-capital-benchmark-walk-through'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-events-and-newsroom-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8b1d3221-24e7-5b4d-9b7b-1bda08ee91cd
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Newsroom
+                      options: {  }
+                      target_uuid: a0417cc8-4822-597f-82fa-1357fdec8693
+                      uri: 'internal:/newsroom-press-releases'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-events-and-newsroom-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 85fc3c06-4b3d-5dd1-bcac-19e20be97d75
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'All announcements'
+                      options: {  }
+                      target_uuid: 79d9a018-7702-5cba-9c06-855c1d43289e
+                      uri: 'internal:/apex-announcements'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-events-and-newsroom-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7cd0b129-8f24-58d9-b879-eed23b754c90
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'APEX Corporate publishes the 2026 Utility Outage Economics Report'
+                      options: {  }
+                      target_uuid: fcc0488b-8499-506b-bcf3-cd197bb31c00
+                      uri: 'internal:/announcements/utility-outage-economics-report-2026'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-events-and-newsroom-i7
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: df024370-a5a1-5f1a-a890-a3a08ddfba5d
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'APEX Corporate publishes the 2026 Industrial Working Capital Benchmark'
+                      options: {  }
+                      target_uuid: 69f74d1e-50d1-5b65-bce8-c1fe3ed411ff
+                      uri: 'internal:/announcements/working-capital-benchmark-2026'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-events-and-newsroom-i8
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4f8d2a1d-de53-5d1c-9a7f-7af8107b1db1
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Scope 1 and 2 emissions down 62 percent against the 2019 baseline'
+                      options: {  }
+                      target_uuid: 0724a7fa-cbd6-5ce2-915b-d447b42f3bc8
+                      uri: 'internal:/announcements/emissions-down-62-percent'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-events-and-newsroom-i9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 92899e96-39bc-5f7a-befe-394331154c65
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'The firm'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1de5370d-bdcf-59b9-a497-6333b4e7dd98
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'About us'
+                      options: {  }
+                      target_uuid: 141afb9b-700e-5f12-9dba-31ee280d360d
+                      uri: 'internal:/about-us'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-the-firm-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9669ce5a-10ae-5970-8ca2-f6bdb51477ba
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Leadership
+                      options: {  }
+                      target_uuid: f93acad1-20ce-5175-8eb0-6bb5499c90df
+                      uri: 'internal:/leadership-our-people'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-the-firm-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ce01ea90-4863-55a4-abe4-f2d2c11c1657
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Helena Vasquez'
+                      options: {  }
+                      target_uuid: 30a173e8-62f6-5735-996f-b5d2d69224ee
+                      uri: 'internal:/leadership/helena-vasquez'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-the-firm-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a2294d78-1656-5304-9332-9c807601b88f
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Partners and alliances'
+                      options: {  }
+                      target_uuid: 8aa6f2c3-c17a-5bb5-bc0f-d2cbbcbc5cd4
+                      uri: 'internal:/partners-and-alliances'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-the-firm-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 92511cf6-2bda-56b6-831e-e0a98e24d0dd
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Offices
+                      options: {  }
+                      target_uuid: bd567fa5-df01-511b-a883-c71f11863a68
+                      uri: 'internal:/offices-locations'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-the-firm-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c9cca554-bfb9-5b3b-8f08-b0ac95db1681
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Sustainability and ESG'
+                      options: {  }
+                      target_uuid: f91c308f-ccba-5a73-878f-0071e8565f93
+                      uri: 'internal:/sustainability-esg'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-the-firm-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1d614309-8e58-5b2f-8f5f-e4f4deda44d0
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Investor relations'
+                      options: {  }
+                      target_uuid: 07f61a0b-6aa5-54aa-8dac-50a90b758831
+                      uri: 'internal:/investor-relations'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-the-firm-i7
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 19b1909b-eb38-5997-8952-5d508b80afdc
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Careers
+                      options: {  }
+                      target_uuid: 4173a11e-88bf-58a6-918b-3218c46c067e
+                      uri: 'internal:/careers'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-the-firm-i8
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: cbab3bc1-b859-5591-bc10-7183d70f294b
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Work with us'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7c43163f-a03d-510a-99fb-54ccd9af0e73
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Contact us'
+                      options: {  }
+                      target_uuid: 5b096a9e-abbb-566c-9dcf-2dc5aa60183e
+                      uri: 'internal:/contact-talk-to-sales'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-work-with-us-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7947c097-ec4a-5c2c-a081-9b766188b3c9
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Submit an RFP'
+                      options: {  }
+                      target_uuid: 247bd668-637b-54dd-beb7-3eb06972544f
+                      uri: 'internal:/request-a-proposal-submit-an'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-work-with-us-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8932806b-43d7-5799-8716-c2167666ce8a
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: FAQ
+                      options: {  }
+                      target_uuid: 8bd6f08c-669f-5c8e-8938-fa5a3fb011bc
+                      uri: 'internal:/faq'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-work-with-us-i3
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8ca453ac-3e0b-5e64-a9a0-a738a2b98756
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'This site'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 94e24ff6-b98a-50a8-8e9b-f5b925a54fce
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      uri: 'internal:/'
+                      title: Home
+                      options: {  }
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-this-site-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1dd0d9d8-fc14-587c-8d24-43b3784c8353
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'About this design'
+                      options: {  }
+                      target_uuid: f94591f2-0af5-588b-b386-ba5d20dfd6a4
+                      uri: 'internal:/about-this-design'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-this-site-i2
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

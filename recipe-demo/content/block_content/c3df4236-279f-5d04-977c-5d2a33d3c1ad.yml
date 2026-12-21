@@ -1,0 +1,378 @@
+_meta:
+  version: '1.0'
+  entity_type: block_content
+  uuid: c3df4236-279f-5d04-977c-5d2a33d3c1ad
+  bundle: pb_block
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  info:
+    -
+      value: 'This site'
+  reusable:
+    -
+      value: true
+  revision_translation_affected:
+    -
+      value: true
+  pb_content_paragraph_in_block:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f5b2f921-39dd-5c42-ad9a-51035581bf70
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>This site</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e1d72941-b6f0-5ab3-bb2a-7f832c178935
+          bundle: icon_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><a href="/about-this-design">About this design</a></p>'
+              format: fw_basic
+          pb_content_gms_fill:
+            -
+              value: false
+          pb_content_gms_grade:
+            -
+              value: 0
+          pb_content_gms_icon_color:
+            -
+              value: '#212121'
+          pb_content_gms_icon_font_size:
+            -
+              value: 5
+          pb_content_gms_icon_name:
+            -
+              value: star
+          pb_content_gms_optical_size:
+            -
+              value: 48
+          pb_content_gms_style:
+            -
+              value: outlined
+          pb_content_gms_weight:
+            -
+              value: 400
+          pb_content_svg_icon:
+            -
+              value: 'apex_corporate:material/palette-805f993d'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-icon
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8cfcddfb-69af-5498-a970-32a753b7d6a6
+          bundle: icon_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><a href="https://www.drupal.org/project/apex_corporate">APEX Corporate theme</a></p>'
+              format: fw_basic
+          pb_content_gms_fill:
+            -
+              value: false
+          pb_content_gms_grade:
+            -
+              value: 0
+          pb_content_gms_icon_color:
+            -
+              value: '#212121'
+          pb_content_gms_icon_font_size:
+            -
+              value: 5
+          pb_content_gms_icon_name:
+            -
+              value: star
+          pb_content_gms_optical_size:
+            -
+              value: 48
+          pb_content_gms_style:
+            -
+              value: outlined
+          pb_content_gms_weight:
+            -
+              value: 400
+          pb_content_svg_icon:
+            -
+              value: 'apex_corporate:material/download-ff544be2'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-icon
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f13da7cc-0906-5e9c-a64b-b7ec23a1b8ba
+          bundle: icon_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><a href="/rss.xml">RSS feed</a></p>'
+              format: fw_basic
+          pb_content_gms_fill:
+            -
+              value: false
+          pb_content_gms_grade:
+            -
+              value: 0
+          pb_content_gms_icon_color:
+            -
+              value: '#212121'
+          pb_content_gms_icon_font_size:
+            -
+              value: 5
+          pb_content_gms_icon_name:
+            -
+              value: star
+          pb_content_gms_optical_size:
+            -
+              value: 48
+          pb_content_gms_style:
+            -
+              value: outlined
+          pb_content_gms_weight:
+            -
+              value: 400
+          pb_content_svg_icon:
+            -
+              value: 'apex_corporate:corporate-icon-fddc8ff486'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-icon
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f367edb8-5e21-57de-a7e5-99691fa8c906
+          bundle: icon_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><a href="https://flashwebcenter.com/privacy-policy">Privacy policy</a></p>'
+              format: fw_basic
+          pb_content_gms_fill:
+            -
+              value: false
+          pb_content_gms_grade:
+            -
+              value: 0
+          pb_content_gms_icon_color:
+            -
+              value: '#212121'
+          pb_content_gms_icon_font_size:
+            -
+              value: 5
+          pb_content_gms_icon_name:
+            -
+              value: star
+          pb_content_gms_optical_size:
+            -
+              value: 48
+          pb_content_gms_style:
+            -
+              value: outlined
+          pb_content_gms_weight:
+            -
+              value: 400
+          pb_content_svg_icon:
+            -
+              value: 'apex_corporate:material/privacy_tip-8055788c'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-icon
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 10b5143a-0f90-5181-8247-2db419d60ae9
+          bundle: icon_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><a href="https://flashwebcenter.com/terms-conditions">Terms and conditions</a></p>'
+              format: fw_basic
+          pb_content_gms_fill:
+            -
+              value: false
+          pb_content_gms_grade:
+            -
+              value: 0
+          pb_content_gms_icon_color:
+            -
+              value: '#212121'
+          pb_content_gms_icon_font_size:
+            -
+              value: 5
+          pb_content_gms_icon_name:
+            -
+              value: star
+          pb_content_gms_optical_size:
+            -
+              value: 48
+          pb_content_gms_style:
+            -
+              value: outlined
+          pb_content_gms_weight:
+            -
+              value: 400
+          pb_content_svg_icon:
+            -
+              value: 'apex_corporate:material/gavel-61ec2c57'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-icon
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 89f37a56-1601-59a7-a5ab-e20a9e5fc457
+          bundle: icon_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><a href="https://flashwebcenter.com/accessibility">Accessibility</a></p>'
+              format: fw_basic
+          pb_content_gms_fill:
+            -
+              value: false
+          pb_content_gms_grade:
+            -
+              value: 0
+          pb_content_gms_icon_color:
+            -
+              value: '#212121'
+          pb_content_gms_icon_font_size:
+            -
+              value: 5
+          pb_content_gms_icon_name:
+            -
+              value: star
+          pb_content_gms_optical_size:
+            -
+              value: 48
+          pb_content_gms_style:
+            -
+              value: outlined
+          pb_content_gms_weight:
+            -
+              value: 400
+          pb_content_svg_icon:
+            -
+              value: 'apex_corporate:material/accessibility_new-63db75ad'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-icon

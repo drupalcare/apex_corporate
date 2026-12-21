@@ -1,0 +1,64 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 419e55be-da74-5307-a7fe-dc0f9de0512d
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    53ad13f2-2707-5d89-867a-ea5df11dbed4: node
+    eda28ed5-a5c5-503e-b5c7-714d74b2c624: file
+    e84ca2c0-b80c-57ea-95bb-a23a213bb6a8: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What an outage hour costs, and why agreeing on it is hard'
+  created:
+    -
+      value: 1795950000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-what-an-outage-hour-costs-and-why-agreeing-on-it-is-hard-3
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"What an outage hour costs, and why agreeing on it is hard"}'
+  fw_row_address:
+    -
+      title: 'What an outage hour costs, and why agreeing on it is hard'
+      options: {  }
+      target_uuid: 53ad13f2-2707-5d89-867a-ea5df11dbed4
+      uri: 'internal:/insights/cost-per-outage-hour'
+  fw_row_image:
+    -
+      alt: 'A power line and a row of lit houses; three dark houses are circled, without power.'
+      title: ''
+      width: 1600
+      height: 900
+      entity: eda28ed5-a5c5-503e-b5c7-714d74b2c624
+  fw_row_kicker:
+    -
+      value: Article
+  fw_row_label:
+    -
+      value: 'Three teams, three answers, and a way to settle on one.'
+  fw_row_list:
+    -
+      entity: e84ca2c0-b80c-57ea-95bb-a23a213bb6a8

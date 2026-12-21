@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 894ebfdc-1e1a-5d7e-9b88-c137a6835859
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    963956fa-9128-5502-97f9-08fbee1b668f: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Manual journals at Halden Group'
+  created:
+    -
+      value: 1795928400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-manual-journals-at-halden-group
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 963956fa-9128-5502-97f9-08fbee1b668f
+  fw_row_text:
+    -
+      value: '<p>340 to 61</p><p>Each journal that stayed has an owner who can explain it.</p>'
+      format: fw_basic

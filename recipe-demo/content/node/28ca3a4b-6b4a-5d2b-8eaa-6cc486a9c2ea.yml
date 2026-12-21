@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 28ca3a4b-6b4a-5d2b-8eaa-6cc486a9c2ea
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    a90c48ef-3f91-507c-b157-2fc469084ead: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Year of control network reviews'
+  created:
+    -
+      value: 1795838400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-year-of-control-network-reviews
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: a90c48ef-3f91-507c-b157-2fc469084ead
+  fw_row_text:
+    -
+      value: '<p>1</p><p>Our webinar sets out what the first year of reviews found and the three fixes to make first.</p>'
+      format: fw_basic

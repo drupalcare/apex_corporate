@@ -1,0 +1,64 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 57ab2430-4657-558a-bf58-0e805e400706
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    5cd4c5b2-210e-5714-93cf-84ac5109751d: node
+    6a02d5fa-e54c-560c-a467-ba30b5526733: file
+    089f913d-5650-5408-a93d-1e735326c779: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Securing plant control networks: what year one taught us'
+  created:
+    -
+      value: 1795777200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-securing-plant-control-networks-what-year-one-taught-us-5
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"Securing plant control networks: what year one taught us"}'
+  fw_row_address:
+    -
+      title: 'Securing plant control networks: what year one taught us'
+      options: {  }
+      target_uuid: 5cd4c5b2-210e-5714-93cf-84ac5109751d
+      uri: 'internal:/events/securing-plant-control-networks'
+  fw_row_image:
+    -
+      alt: 'Office systems on one side of a locked gate and plant controllers on the other.'
+      title: ''
+      width: 1600
+      height: 1400
+      entity: 6a02d5fa-e54c-560c-a467-ba30b5526733
+  fw_row_kicker:
+    -
+      value: Webinar
+  fw_row_label:
+    -
+      value: 'What our first year of control network reviews found, and the three fixes to make first.'
+  fw_row_list:
+    -
+      entity: 089f913d-5650-5408-a93d-1e735326c779

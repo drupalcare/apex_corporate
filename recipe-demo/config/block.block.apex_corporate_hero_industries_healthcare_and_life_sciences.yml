@@ -1,0 +1,33 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:8bace121-8a39-5fbd-ade1-b16afc0fa56e'
+  module:
+    - apex_block
+    - block_content
+    - system
+  theme:
+    - apex_corporate
+third_party_settings:
+  apex_block:
+    block__title_visibility: none
+    block__title_tag: h2
+    block__classes: hx-sc-hero-block-hero-industries-healthcare-and-life-sciences
+id: apex_corporate_hero_industries_healthcare_and_life_sciences
+theme: apex_corporate
+region: hero
+weight: 0
+provider: null
+plugin: 'block_content:8bace121-8a39-5fbd-ade1-b16afc0fa56e'
+settings:
+  id: 'block_content:8bace121-8a39-5fbd-ade1-b16afc0fa56e'
+  label: 'Hero: /industries/healthcare-and-life-sciences'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /industries/healthcare-and-life-sciences

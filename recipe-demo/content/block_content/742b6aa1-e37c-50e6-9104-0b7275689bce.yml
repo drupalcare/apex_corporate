@@ -1,0 +1,77 @@
+_meta:
+  version: '1.0'
+  entity_type: block_content
+  uuid: 742b6aa1-e37c-50e6-9104-0b7275689bce
+  bundle: pb_block
+  default_langcode: en
+  depends:
+    708a7900-b752-5fca-86e4-e15d44e80256: node
+default:
+  status:
+    -
+      value: true
+  info:
+    -
+      value: 'Hero: /solutions/cybersecurity-and-risk'
+  reusable:
+    -
+      value: true
+  revision_translation_affected:
+    -
+      value: true
+  pb_content_paragraph_in_block:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ef78554a-ffbe-5289-9937-1e0510eff261
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Pass the audit and keep the plant running. Plenty of controls do the first and stop the second. We design ours with the shift managers who live with them.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Book a diagnostic'
+              options: {  }
+              target_uuid: 708a7900-b752-5fca-86e4-e15d44e80256
+              uri: 'internal:/solutions/two-hour-diagnostic'
+          pb_content_svg_hero:
+            -
+              value: 'apex_corporate:corporate-plant-security-51bf47'
+          pb_content_title:
+            -
+              value: 'Cybersecurity and Risk'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '300'

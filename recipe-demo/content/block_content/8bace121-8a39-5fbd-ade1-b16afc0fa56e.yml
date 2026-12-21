@@ -1,0 +1,77 @@
+_meta:
+  version: '1.0'
+  entity_type: block_content
+  uuid: 8bace121-8a39-5fbd-ade1-b16afc0fa56e
+  bundle: pb_block
+  default_langcode: en
+  depends:
+    5b096a9e-abbb-566c-9dcf-2dc5aa60183e: node
+default:
+  status:
+    -
+      value: true
+  info:
+    -
+      value: 'Hero: /industries/healthcare-and-life-sciences'
+  reusable:
+    -
+      value: true
+  revision_translation_affected:
+    -
+      value: true
+  pb_content_paragraph_in_block:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2c64c48a-afb5-5845-a960-796b83dc7cc9
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Clinical and claims data can no longer live apart. We work on supply, finance and reporting for care groups, and for the life sciences companies that serve them.</p><dl><dt>2 hours</dt><dd>to a first view, with three of your people</dd><dt>10</dt><dd>working days to a written point of view</dd></dl><p><a href="/solutions/benchmark-study">Read the study</a></p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Book a 30-minute call'
+              options: {  }
+              target_uuid: 5b096a9e-abbb-566c-9dcf-2dc5aa60183e
+              uri: 'internal:/contact-talk-to-sales'
+          pb_content_svg_hero:
+            -
+              value: 'apex_corporate:corporate-sector-healthcare-a946f7'
+          pb_content_title:
+            -
+              value: 'Healthcare and Life Sciences'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '300'

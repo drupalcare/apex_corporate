@@ -1,0 +1,57 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 73f27e66-eb9a-549c-89da-d03649c1ad0b
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    7324cc95-d3a1-5931-ae33-1c917e3512f9: node
+    454cb5f2-c070-5f59-a1e3-00f378db17e1: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'CSRD reporting: what your finance systems must show'
+  created:
+    -
+      value: 1795863600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-csrd-reporting-what-your-finance-systems-must-show-2
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"CSRD reporting: what your finance systems must show"}'
+  fw_row_address:
+    -
+      title: 'CSRD reporting: what your finance systems must show'
+      options: {  }
+      target_uuid: 7324cc95-d3a1-5931-ae33-1c917e3512f9
+      uri: 'internal:/events/csrd-finance-systems-webinar'
+  fw_row_kicker:
+    -
+      value: Webinar
+  fw_row_list:
+    -
+      entity: 454cb5f2-c070-5f59-a1e3-00f378db17e1
+  fw_row_text:
+    -
+      value: '<p>A walk through the data points, the sources and the signatures.</p>'
+      format: fw_basic

@@ -1,0 +1,54 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 757a1c01-522a-5455-9cf0-b3c7302f666a
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    7037f511-2744-53db-8790-e54f8fe5c474: node
+    dce3cbd0-460a-54be-b022-452466a23c0d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Halden Group'
+  created:
+    -
+      value: 1795993200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-halden-group-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: −64%
+  fw_row_link:
+    -
+      title: 'Read the case'
+      options: {  }
+      target_uuid: 7037f511-2744-53db-8790-e54f8fe5c474
+      uri: 'internal:/case-studies/halden-group'
+  fw_row_list:
+    -
+      entity: dce3cbd0-460a-54be-b022-452466a23c0d
+  fw_row_text:
+    -
+      value: '<p>Month-end close cut from 11 days to 4, and held there for six quarters.</p>'
+      format: fw_basic

@@ -1,0 +1,57 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a29ecc21-c4e6-52cb-a324-1b2d7c1669bd
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    e14f53a2-34bd-5511-8e2a-c26fe78485c5: node
+    b441f5eb-270b-5b31-b607-f6bb538cf002: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Why ERP programs miss their close-cycle target, and the three controls that fix it'
+  created:
+    -
+      value: 1795824000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-why-erp-programs-miss-their-close-cycle-target-and-the-three-4
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"Why ERP programs miss their close-cycle target"}'
+  fw_row_address:
+    -
+      title: 'Why ERP programs miss their close-cycle target, and the three controls that fix it'
+      options: {  }
+      target_uuid: e14f53a2-34bd-5511-8e2a-c26fe78485c5
+      uri: 'internal:/insights/erp-close-cycle-target'
+  fw_row_kicker:
+    -
+      value: Article
+  fw_row_list:
+    -
+      entity: b441f5eb-270b-5b31-b607-f6bb538cf002
+  fw_row_text:
+    -
+      value: '<p>Reconcile daily, lock the calendar and give every journal an owner.</p>'
+      format: fw_basic

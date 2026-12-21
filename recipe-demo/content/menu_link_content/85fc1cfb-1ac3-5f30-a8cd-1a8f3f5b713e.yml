@@ -1,0 +1,46 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 85fc1cfb-1ac3-5f30-a8cd-1a8f3f5b713e
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    2047d65e-c724-52a2-b1b9-c5651ae1aaec: menu_link_content
+    247bd668-637b-54dd-beb7-3eb06972544f: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Submit an RFP'
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options:
+        apex_icon:
+          svg: '<svg fill="currentColor" aria-hidden="true" class="apex-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M450-201h60v-40h60q12.75 0 21.38-8.63Q600-258.25 600-271v-130q0-12.75-8.62-21.38Q582.75-431 570-431H420v-70h180v-60h-90v-40h-60v40h-60q-12.75 0-21.37 8.62Q360-543.75 360-531v130q0 12.75 8.63 21.37Q377.25-371 390-371h150v70H360v60h90v40ZM220-80q-24 0-42-18t-18-42v-680q0-24 18-42t42-18h361l219 219v521q0 24-18 42t-42 18H220Zm311-581v-159H220v680h520v-521H531ZM220-820v159-159 680-680Z"/></svg>'
+          position: before
+      target_uuid: 247bd668-637b-54dd-beb7-3eb06972544f
+      uri: 'internal:/request-a-proposal-submit-an'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 26
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:2047d65e-c724-52a2-b1b9-c5651ae1aaec'
+  revision_translation_affected:
+    -
+      value: true

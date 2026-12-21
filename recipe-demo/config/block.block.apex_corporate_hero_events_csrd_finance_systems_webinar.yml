@@ -1,0 +1,33 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:482cfe49-0cae-5087-8ffd-1f752c1ea19b'
+  module:
+    - apex_block
+    - block_content
+    - system
+  theme:
+    - apex_corporate
+third_party_settings:
+  apex_block:
+    block__title_visibility: none
+    block__title_tag: h2
+    block__classes: hx-sc-hero-block-hero-events-csrd-finance-systems-webinar
+id: apex_corporate_hero_events_csrd_finance_systems_webinar
+theme: apex_corporate
+region: hero
+weight: 0
+provider: null
+plugin: 'block_content:482cfe49-0cae-5087-8ffd-1f752c1ea19b'
+settings:
+  id: 'block_content:482cfe49-0cae-5087-8ffd-1f752c1ea19b'
+  label: 'Hero: /events/csrd-finance-systems-webinar'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /events/csrd-finance-systems-webinar

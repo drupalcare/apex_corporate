@@ -1,0 +1,86 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - apex_block
+    - system
+  theme:
+    - apex_corporate
+third_party_settings:
+  apex_block:
+    block__classes: hx-sc-page-title
+id: apex_corporate_page_title
+theme: apex_corporate
+region: title
+weight: -7
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: |-
+      <front>
+      /about-this-design
+      /about-us
+      /announcements/emissions-down-62-percent
+      /announcements/utility-outage-economics-report-2026
+      /announcements/working-capital-benchmark-2026
+      /apex-announcements
+      /apex-articles
+      /apex-case-studies
+      /apex-resources
+      /apex-testimonials
+      /careers
+      /case-studies-index
+      /case-studies/calderwick-manufacturing
+      /case-studies/halden-group
+      /case-studies/merrowdale-utilities
+      /case-studies/verrier-chemical
+      /case-studies/wrenlow-financial
+      /contact-talk-to-sales
+      /events-and-webinars-index
+      /events/csrd-finance-systems-webinar
+      /events/securing-plant-control-networks
+      /events/working-capital-benchmark-walk-through
+      /faq
+      /industries-index
+      /industries/chemicals-and-process
+      /industries/energy-and-utilities
+      /industries/financial-services
+      /industries/healthcare-and-life-sciences
+      /industries/logistics-and-transport
+      /industries/manufacturing-and-industrials
+      /insights-resource-library
+      /insights/cost-per-outage-hour
+      /insights/csrd-finance-systems
+      /insights/erp-close-cycle-target
+      /investor-relations
+      /leadership-our-people
+      /leadership/helena-vasquez
+      /newsroom-press-releases
+      /offices-locations
+      /page-not-found
+      /partners-and-alliances
+      /request-a-proposal-submit-an
+      /resources/utility-outage-economics-2026
+      /resources/working-capital-benchmark-2026
+      /search
+      /sitemap
+      /solutions-index
+      /solutions/90-day-check-in
+      /solutions/benchmark-study
+      /solutions/change-and-workforce-transformation
+      /solutions/cloud-and-erp-modernization
+      /solutions/cybersecurity-and-risk
+      /solutions/data-and-ai-engineering
+      /solutions/finance-transformation
+      /solutions/supply-chain-and-operations
+      /solutions/two-hour-diagnostic
+      /sustainability-esg
+      /user/login

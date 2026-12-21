@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 3cc17b54-7b49-5bbb-9192-928b45d24196
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    a90c48ef-3f91-507c-b157-2fc469084ead: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Changes to the plants'
+  created:
+    -
+      value: 1795845600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-changes-to-the-plants
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: a90c48ef-3f91-507c-b157-2fc469084ead
+  fw_row_text:
+    -
+      value: '<p>0</p><p>Verrier changed its policy, and the plants kept running as before.</p>'
+      format: fw_basic

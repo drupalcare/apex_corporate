@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e80e3dea-b2e5-5ed3-8421-0ed10ad83b1e
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    a90c48ef-3f91-507c-b157-2fc469084ead: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Manufacturers in our benchmark'
+  created:
+    -
+      value: 1795842000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-manufacturers-in-our-benchmark-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: a90c48ef-3f91-507c-b157-2fc469084ead
+  fw_row_text:
+    -
+      value: '<p>240</p><p>Inventory, receivables and payables across 9 countries, so you can see where your policy stands.</p>'
+      format: fw_basic

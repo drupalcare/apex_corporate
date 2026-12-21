@@ -1,0 +1,60 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ca3f3125-9d83-5ad3-8b7c-2d010dbf8456
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    4c10ec7d-ec48-5121-a2d9-402f31bacf42: node
+    9ea3c6f5-2440-511e-a74e-48e19049a2b5: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The outage cost model'
+  created:
+    -
+      value: 1796090400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-outage-cost-model
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'The outage cost model'
+      options: {  }
+      target_uuid: 4c10ec7d-ec48-5121-a2d9-402f31bacf42
+      uri: 'internal:/resources/utility-outage-economics-2026'
+  fw_row_facet:
+    -
+      value: energy-and-utilities
+  fw_row_kicker:
+    -
+      value: 'August 18, 2026'
+  fw_row_label:
+    -
+      value: Model
+  fw_row_list:
+    -
+      entity: 9ea3c6f5-2440-511e-a74e-48e19049a2b5
+  fw_row_text:
+    -
+      value: '<p>Energy</p><p>A spreadsheet with its formulas open. Put in three months of your own records and it shows a cost for each outage hour.</p>'
+      format: fw_basic

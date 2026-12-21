@@ -1,0 +1,65 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2402cb05-7b5a-526b-8c10-eb2c60d91a1f
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    4c39e325-73f7-5e64-a6c7-93069bfd0e69: node
+    fdc45c9e-0fd0-5756-afcf-ed9eea0c5644: file
+    5c22996b-2b3e-58e4-8afc-6ca670959fe2: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Merrowdale Utilities: 31 percent fewer outage hours'
+  created:
+    -
+      value: 1795755600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-merrowdale-utilities-31-percent-fewer-outage-hours-5
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"Merrowdale Utilities: 31 percent fewer outage hours"}'
+  fw_row_address:
+    -
+      title: 'Merrowdale Utilities: 31 percent fewer outage hours'
+      options: {  }
+      target_uuid: 4c39e325-73f7-5e64-a6c7-93069bfd0e69
+      uri: 'internal:/case-studies/merrowdale-utilities'
+  fw_row_image:
+    -
+      alt: 'A field engineer with a tablet watches power lines run over hills to a town.'
+      title: ''
+      width: 1600
+      height: 1244
+      entity: fdc45c9e-0fd0-5756-afcf-ed9eea0c5644
+  fw_row_kicker:
+    -
+      value: 'Case study'
+  fw_row_list:
+    -
+      entity: 5c22996b-2b3e-58e4-8afc-6ca670959fe2
+  fw_row_text:
+    -
+      value: '<p>Outage, asset and finance records were joined into one data layer.</p>'
+      format: fw_basic

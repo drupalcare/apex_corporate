@@ -1,0 +1,54 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f951f9b6-7536-5acc-ae59-adca5b07cd3b
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    c2f7754b-9dd1-5c90-a320-521c1d9130bb: node
+    dce3cbd0-460a-54be-b022-452466a23c0d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Verrier Chemical'
+  created:
+    -
+      value: 1795982400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-verrier-chemical-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: $12.4M
+  fw_row_link:
+    -
+      title: 'Read the case'
+      options: {  }
+      target_uuid: c2f7754b-9dd1-5c90-a320-521c1d9130bb
+      uri: 'internal:/case-studies/verrier-chemical'
+  fw_row_list:
+    -
+      entity: dce3cbd0-460a-54be-b022-452466a23c0d
+  fw_row_text:
+    -
+      value: '<p>12.4 million dollars of working capital released by inventory policy alone.</p>'
+      format: fw_basic

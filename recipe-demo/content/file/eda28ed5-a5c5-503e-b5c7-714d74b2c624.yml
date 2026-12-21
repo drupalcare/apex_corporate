@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: eda28ed5-a5c5-503e-b5c7-714d74b2c624
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: corporate-outage-hours-art.png
+  uri:
+    -
+      value: 'public://hatchout/corporate-outage-hours-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 12004
+  status:
+    -
+      value: true

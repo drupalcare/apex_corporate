@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 73994675-4036-5a7c-a845-a5edc4f0b50b
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    8cc588ad-2302-5352-b9d8-646ba74353c2: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'In penalties and repairs avoided'
+  created:
+    -
+      value: 1795975200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-in-penalties-and-repairs-avoided
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: $18M
+  fw_row_list:
+    -
+      entity: 8cc588ad-2302-5352-b9d8-646ba74353c2
+  fw_row_text:
+    -
+      value: '<p>Counted by Merrowdale Utilities across fines and emergency repair calls.</p>'
+      format: fw_basic

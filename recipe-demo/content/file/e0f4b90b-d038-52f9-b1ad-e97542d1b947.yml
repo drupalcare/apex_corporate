@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: e0f4b90b-d038-52f9-b1ad-e97542d1b947
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: corporate-control-network-webinar-art.png
+  uri:
+    -
+      value: 'public://hatchout/corporate-control-network-webinar-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 15472
+  status:
+    -
+      value: true

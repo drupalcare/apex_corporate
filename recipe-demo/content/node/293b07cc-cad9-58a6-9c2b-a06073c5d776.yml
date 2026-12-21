@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 293b07cc-cad9-58a6-9c2b-a06073c5d776
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    485563dd-3c83-5043-9f1e-3b2826e3015b: taxonomy_term
+    05c606a5-76fd-5d94-bd2e-ba6150c9ccc4: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Days to the check-in'
+  created:
+    -
+      value: 1795914000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-days-to-the-check-in
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 485563dd-3c83-5043-9f1e-3b2826e3015b
+    -
+      entity: 05c606a5-76fd-5d94-bd2e-ba6150c9ccc4
+  fw_row_text:
+    -
+      value: '<p>90</p><p>We return, measure the number again with your team and tell you what we find. It is included.</p>'
+      format: fw_basic

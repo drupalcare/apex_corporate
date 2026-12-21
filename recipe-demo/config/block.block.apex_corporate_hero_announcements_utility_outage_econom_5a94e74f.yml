@@ -1,0 +1,33 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:e22e75d2-e958-52bf-a13a-9ec1dbc5190d'
+  module:
+    - apex_block
+    - block_content
+    - system
+  theme:
+    - apex_corporate
+third_party_settings:
+  apex_block:
+    block__title_visibility: none
+    block__title_tag: h2
+    block__classes: hx-sc-hero-block-hero-announcements-utility-outage-econom-five-a-nine-four-e-seven-four-f
+id: apex_corporate_hero_announcements_utility_outage_econom_5a94e74f
+theme: apex_corporate
+region: hero
+weight: 0
+provider: null
+plugin: 'block_content:e22e75d2-e958-52bf-a13a-9ec1dbc5190d'
+settings:
+  id: 'block_content:e22e75d2-e958-52bf-a13a-9ec1dbc5190d'
+  label: 'Hero: /announcements/utility-outage-economics-report-2026'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /announcements/utility-outage-economics-report-2026

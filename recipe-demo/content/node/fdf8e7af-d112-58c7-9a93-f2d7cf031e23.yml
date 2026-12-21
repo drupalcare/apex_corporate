@@ -1,0 +1,60 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: fdf8e7af-d112-58c7-9a93-f2d7cf031e23
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    7037f511-2744-53db-8790-e54f8fe5c474: node
+    23e55188-aed9-5e8c-b695-8ec913d8c4e2: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Ingrid Halden, Group Chief Financial Officer, Halden Group'
+  created:
+    -
+      value: 1796112000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-ingrid-halden-group-chief-financial-officer-halden-group
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"Ingrid Halden, Group Chief Financial Officer, Halden Group"}'
+  fw_row_address:
+    -
+      title: 'Ingrid Halden, Group Chief Financial Officer, Halden Group'
+      options: {  }
+      target_uuid: 7037f511-2744-53db-8790-e54f8fe5c474
+      uri: 'internal:/case-studies/halden-group'
+  fw_row_kicker:
+    -
+      value: 'November 12, 2026'
+  fw_row_label:
+    -
+      value: 'Sample client voice'
+  fw_row_list:
+    -
+      entity: 23e55188-aed9-5e8c-b695-8ec913d8c4e2
+  fw_row_text:
+    -
+      value: '<p>Finance</p><p>We had three consultancies tell us what good looked like. APEX Corporate was the only one that stayed until my controllers could run the close without them.</p>'
+      format: fw_basic

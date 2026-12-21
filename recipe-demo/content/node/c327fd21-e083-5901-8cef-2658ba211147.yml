@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c327fd21-e083-5901-8cef-2658ba211147
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    963956fa-9128-5502-97f9-08fbee1b668f: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Manufacturers in our benchmark'
+  created:
+    -
+      value: 1795924800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-manufacturers-in-our-benchmark
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 963956fa-9128-5502-97f9-08fbee1b668f
+  fw_row_text:
+    -
+      value: '<p>240</p><p>Inventory, receivables and payables in 9 countries, with the method published.</p>'
+      format: fw_basic

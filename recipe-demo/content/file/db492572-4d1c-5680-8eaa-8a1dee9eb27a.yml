@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: db492572-4d1c-5680-8eaa-8a1dee9eb27a
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: corporate-close-steps-art.png
+  uri:
+    -
+      value: 'public://hatchout/corporate-close-steps-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 24506
+  status:
+    -
+      value: true

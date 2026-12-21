@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8290549e-d35b-5fd0-99d4-29c03f390a4e
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    963956fa-9128-5502-97f9-08fbee1b668f: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Faster close at Halden Group'
+  created:
+    -
+      value: 1795932000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-faster-close-at-halden-group
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 963956fa-9128-5502-97f9-08fbee1b668f
+  fw_row_text:
+    -
+      value: '<p>64%</p><p>An industrial group cut its month-end close from eleven days to four, and it has held for six quarters.</p>'
+      format: fw_basic

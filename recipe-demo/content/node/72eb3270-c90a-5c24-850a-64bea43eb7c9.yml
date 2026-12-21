@@ -1,0 +1,63 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 72eb3270-c90a-5c24-850a-64bea43eb7c9
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    72213f3a-cabc-5d6a-b22b-c43ecb39a5fb: node
+    23e55188-aed9-5e8c-b695-8ec913d8c4e2: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Maren Falk, Head of Regulatory Reporting, Wrenlow Financial'
+  created:
+    -
+      value: 1796097600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-maren-falk-head-of-regulatory-reporting-wrenlow-financial
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"Maren Falk, Head of Regulatory Reporting, Wrenlow Financial"}'
+  fw_row_address:
+    -
+      title: 'Maren Falk, Head of Regulatory Reporting, Wrenlow Financial'
+      options: {  }
+      target_uuid: 72213f3a-cabc-5d6a-b22b-c43ecb39a5fb
+      uri: 'internal:/case-studies/wrenlow-financial'
+  fw_row_facet:
+    -
+      value: financial-services
+  fw_row_kicker:
+    -
+      value: 'June 4, 2026'
+  fw_row_label:
+    -
+      value: 'Sample client voice'
+  fw_row_list:
+    -
+      entity: 23e55188-aed9-5e8c-b695-8ec913d8c4e2
+  fw_row_text:
+    -
+      value: '<p>Financial services</p><p>Every figure in a report now traces back to a source and an owner. We have not filed late since.</p>'
+      format: fw_basic

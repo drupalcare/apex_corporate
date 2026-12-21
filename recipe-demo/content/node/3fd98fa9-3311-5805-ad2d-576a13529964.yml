@@ -1,0 +1,61 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 3fd98fa9-3311-5805-ad2d-576a13529964
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    4c10ec7d-ec48-5121-a2d9-402f31bacf42: node
+    1a9faae8-12fe-538d-a290-ea8560460162: file
+    e84ca2c0-b80c-57ea-95bb-a23a213bb6a8: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The 2026 Utility Outage Economics Report'
+  created:
+    -
+      value: 1795946400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-2026-utility-outage-economics-report-3
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'The 2026 Utility Outage Economics Report'
+      options: {  }
+      target_uuid: 4c10ec7d-ec48-5121-a2d9-402f31bacf42
+      uri: 'internal:/resources/utility-outage-economics-2026'
+  fw_row_image:
+    -
+      alt: 'A printed report on a desk; the bars on its cover get shorter from left to right.'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 1a9faae8-12fe-538d-a290-ea8560460162
+  fw_row_kicker:
+    -
+      value: Report
+  fw_row_label:
+    -
+      value: 'The cost of one outage hour across 38 European distribution networks.'
+  fw_row_list:
+    -
+      entity: e84ca2c0-b80c-57ea-95bb-a23a213bb6a8

@@ -1,0 +1,87 @@
+_meta:
+  version: '1.0'
+  entity_type: block_content
+  uuid: 2a226f1d-0b70-5c2a-a05d-cd6b8c29317a
+  bundle: pb_block
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  info:
+    -
+      value: 'Hero: /insights/csrd-finance-systems'
+  reusable:
+    -
+      value: true
+  revision_translation_affected:
+    -
+      value: true
+  pb_content_paragraph_in_block:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 37bae0ec-ab28-5c58-9336-9d5a4bd08d5a
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Which data points need a source system, which can stay in a spreadsheet, and who signs each one. A practical view for finance and reporting leaders.</p><p><strong>Article</strong></p><p>Marcus Oyelaran</p><p>October 20, 2026</p><p>5 minutes</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'What the CSRD reporting deadline requires from your finance systems'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 15845c1c-71e2-570d-bbc7-c0dd34e6d10d
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_corporate:corporate-csrd-sources-03d5f3'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image

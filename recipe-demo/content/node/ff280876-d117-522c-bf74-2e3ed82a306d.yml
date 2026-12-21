@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ff280876-d117-522c-bf74-2e3ed82a306d
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    50d2772d-dc12-5394-904e-56a74dbbf0f2: file
+    c4b2e507-2edf-5bb7-b564-2defc58a203c: node
+    f8b534fd-3506-58cf-b05a-a057ba7038e5: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Verrier Chemical'
+  created:
+    -
+      value: 1796014800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-verrier-chemical
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_image:
+    -
+      alt: 'Storage tanks and columns joined by pipes at a chemical plant.'
+      title: ''
+      width: 1600
+      height: 900
+      entity: 50d2772d-dc12-5394-904e-56a74dbbf0f2
+  fw_row_kicker:
+    -
+      value: $12.4M
+  fw_row_link:
+    -
+      title: 'Read the case'
+      options: {  }
+      target_uuid: c4b2e507-2edf-5bb7-b564-2defc58a203c
+      uri: 'internal:/apex-case-studies'
+  fw_row_list:
+    -
+      entity: f8b534fd-3506-58cf-b05a-a057ba7038e5
+  fw_row_text:
+    -
+      value: '<p>12.4 million dollars of working capital released by inventory policy alone.</p>'
+      format: fw_basic

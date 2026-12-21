@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 6432419c-c41c-52e3-ae59-b8210087d3b6
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    0d31542d-dab1-5e54-bdf8-5e11394f5331: file
+    c4b2e507-2edf-5bb7-b564-2defc58a203c: node
+    f8b534fd-3506-58cf-b05a-a057ba7038e5: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Wrenlow Financial'
+  created:
+    -
+      value: 1796011200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-wrenlow-financial
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_image:
+    -
+      alt: 'A bank with four columns beside two stacks of coins.'
+      title: ''
+      width: 1600
+      height: 900
+      entity: 0d31542d-dab1-5e54-bdf8-5e11394f5331
+  fw_row_kicker:
+    -
+      value: '15 → 5'
+  fw_row_link:
+    -
+      title: 'Read the case'
+      options: {  }
+      target_uuid: c4b2e507-2edf-5bb7-b564-2defc58a203c
+      uri: 'internal:/apex-case-studies'
+  fw_row_list:
+    -
+      entity: f8b534fd-3506-58cf-b05a-a057ba7038e5
+  fw_row_text:
+    -
+      value: '<p>Regulatory reporting cut from 15 days to 5, with no late submission since.</p>'
+      format: fw_basic

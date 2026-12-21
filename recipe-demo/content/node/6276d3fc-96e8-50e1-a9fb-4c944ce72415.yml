@@ -1,0 +1,65 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 6276d3fc-96e8-50e1-a9fb-4c944ce72415
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    53ad13f2-2707-5d89-867a-ea5df11dbed4: node
+    3f5106b6-0b13-54ae-91c2-1a62cb1f1d00: file
+    5c22996b-2b3e-58e4-8afc-6ca670959fe2: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What an outage hour costs, and why agreeing on it is hard'
+  created:
+    -
+      value: 1795759200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-what-an-outage-hour-costs-and-why-agreeing-on-it-is-hard-5
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"What an outage hour costs, and why agreeing on it is hard"}'
+  fw_row_address:
+    -
+      title: 'What an outage hour costs, and why agreeing on it is hard'
+      options: {  }
+      target_uuid: 53ad13f2-2707-5d89-867a-ea5df11dbed4
+      uri: 'internal:/insights/cost-per-outage-hour'
+  fw_row_image:
+    -
+      alt: 'A map of a power network with the outages marked.'
+      title: ''
+      width: 1600
+      height: 511
+      entity: 3f5106b6-0b13-54ae-91c2-1a62cb1f1d00
+  fw_row_kicker:
+    -
+      value: Article
+  fw_row_list:
+    -
+      entity: 5c22996b-2b3e-58e4-8afc-6ca670959fe2
+  fw_row_text:
+    -
+      value: '<p>Why agreeing on the cost of an outage hour took longer than building the model that uses it.</p>'
+      format: fw_basic

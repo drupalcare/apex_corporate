@@ -1,0 +1,46 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 0d316ab5-304a-5c4d-ab0d-049b7e38a1aa
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    474d8557-a8fa-5b9f-b8a1-05f5f7a8aa1c: menu_link_content
+    07f61a0b-6aa5-54aa-8dac-50a90b758831: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Investor relations'
+  menu_name:
+    -
+      value: footer
+  link:
+    -
+      title: ''
+      options:
+        apex_icon:
+          svg: '<svg fill="currentColor" aria-hidden="true" class="apex-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m123-240-43-43 292-291 167 167 241-241H653v-60h227v227h-59v-123L538-321 371-488 123-240Z"/></svg>'
+          position: before
+      target_uuid: 07f61a0b-6aa5-54aa-8dac-50a90b758831
+      uri: 'internal:/investor-relations'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 5
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:474d8557-a8fa-5b9f-b8a1-05f5f7a8aa1c'
+  revision_translation_affected:
+    -
+      value: true

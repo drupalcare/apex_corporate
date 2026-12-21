@@ -1,0 +1,727 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 53ad13f2-2707-5d89-867a-ea5df11dbed4
+  bundle: apex_article
+  default_langcode: en
+  depends:
+    30a173e8-62f6-5735-996f-b5d2d69224ee: node
+    eb743ecf-320f-5ffb-8e90-af47287f5dab: taxonomy_term
+    eda28ed5-a5c5-503e-b5c7-714d74b2c624: file
+    49b1636a-2917-5d39-b2ff-908f346bfad6: taxonomy_term
+    6f7de389-6830-58c3-94a6-babca59c5ad1: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What an outage hour costs, and why agreeing on it is hard'
+  created:
+    -
+      value: 1796140800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-cost-per-hour
+  path:
+    -
+      alias: /insights/cost-per-outage-hour
+      langcode: en
+  apex_article_reading_time:
+    -
+      value: 2
+  apex_author:
+    -
+      entity: 30a173e8-62f6-5735-996f-b5d2d69224ee
+  apex_body:
+    -
+      value: '<p>Why agreeing on the cost of an outage hour took longer than building the model that uses it. Engineering, finance and the regulator each count a different thing.</p><h2>Three answers</h2><p>Ask a network manager what an outage hour costs and you get a number. Ask finance and you get a different one. Ask the regulator and you get a third. All three are right, because each counts a different thing. Engineering counts the crews and the parts. Finance counts the lost revenue. The regulator counts the penalty. The three answers rarely meet in one document.</p><h2>Price every outage the same way</h2><p>For our study, each network gave us its outage log, its crew records and its repair invoices for one full year. We priced every outage in the same five steps, from the first alarm to the last customer restored. A single method matters more than a clever one. It lets two networks be compared, and it lets one network compare this year with the last.</p><p>No network is named in the study. The method is published, so a network manager can check it against their own records.</p><h2>Where it gets hard</h2><p>The model took weeks to build. Agreeing what to put in it took months. The hard questions were small ones. Does a repair that waits for a part count as outage time? Whose invoice counts when a contractor does the work? When a customer is restored in stages, which restored customer ends the hour?</p><p>Each question had a defensible answer on both sides. The useful move was to write the choice down, with its reason, and to show what the total would be under the other choice. Once the difference was visible, most disagreements shrank.</p><h2>Why it is worth it</h2><p>An outage hour without a price loses every budget meeting. A price that finance has already agreed turns the conversation from whether to invest into which investment comes first. That is the real reason to do the work.</p><p>Start with three months of your own records. Price each outage in the same way, write down every choice, and ask finance to read the page before you take it to a meeting.</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: eb743ecf-320f-5ffb-8e90-af47287f5dab
+  apex_featured_image:
+    -
+      alt: 'A power line and a row of lit houses; three dark houses are circled, without power.'
+      title: ''
+      width: 1600
+      height: 900
+      entity: eda28ed5-a5c5-503e-b5c7-714d74b2c624
+  apex_published_date:
+    -
+      value: '2026-09-22T17:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 519a875e-c5c0-501a-8d1a-346e88e36829
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d5adf3e1-0e42-5a1b-8b5b-7a5e97ca7b00
+                  bundle: link_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_title:
+                    -
+                      value: 'On this page'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-cost-per-hour-body-with-a-side-index-i1
+                  pb_link_section_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 899fd419-322c-5fcb-8b67-74ea643244da
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#three-answers'
+                              title: 'Three answers'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-cost-per-hour-body-with-a-side-index-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f1b131ae-9273-5f46-9a71-5f40ed9d5f3b
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#price-every-outage-the-same-way'
+                              title: 'Price every outage the same way'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-cost-per-hour-body-with-a-side-index-i1-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: cfdcdb30-981d-5931-9534-346cbd742732
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#where-it-gets-hard'
+                              title: 'Where it gets hard'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-cost-per-hour-body-with-a-side-index-i1-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 7c505fef-010c-5245-b7ed-b2f3a9a4cccd
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_url:
+                            -
+                              uri: 'internal:#why-it-is-worth-it'
+                              title: 'Why it is worth it'
+                              options: {  }
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-cost-per-hour-body-with-a-side-index-i1-i4
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d8c8498b-18b7-5474-aae4-98830402f111
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="three-answers">Three answers</h2><p>Ask a network manager what an outage hour costs and you get a number. Ask finance and you get a different one. Ask the regulator and you get a third. All three are right, because each counts a different thing. Engineering counts the crews and the parts. Finance counts the lost revenue. The regulator counts the penalty. The three answers rarely meet in one document.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-cost-per-hour-body-with-a-side-index-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2c8d2a6a-60c1-50f1-9fe9-3fe92d166db6
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_corporate:corporate-three-answers-618f24'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-cost-per-hour-body-with-a-side-index-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 88716d5d-e6db-5ca1-ac35-1f0ac881e56d
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="price-every-outage-the-same-way">Price every outage the same way</h2><p>For our study, each network gave us its outage log, its crew records and its repair invoices for one full year. We priced every outage in the same five steps, from the first alarm to the last customer restored. A single method matters more than a clever one. It lets two networks be compared, and it lets one network compare this year with the last.</p><p>No network is named in the study. The method is published, so a network manager can check it against their own records.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-cost-per-hour-body-with-a-side-index-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5b0bbe5f-cd7b-5c61-ad8a-0e424d2c765b
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="where-it-gets-hard">Where it gets hard</h2><p>The model took weeks to build. Agreeing what to put in it took months. The hard questions were small ones. Does a repair that waits for a part count as outage time? Whose invoice counts when a contractor does the work? When a customer is restored in stages, which restored customer ends the hour?</p><p>Each question had a defensible answer on both sides. The useful move was to write the choice down, with its reason, and to show what the total would be under the other choice. Once the difference was visible, most disagreements shrank.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-cost-per-hour-body-with-a-side-index-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1d304ab8-c337-530e-b06d-69412ffd5a90
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="why-it-is-worth-it">Why it is worth it</h2><p>An outage hour without a price loses every budget meeting. A price that finance has already agreed turns the conversation from whether to invest into which investment comes first. That is the real reason to do the work.</p><p>Start with three months of your own records. Price each outage in the same way, write down every choice, and ask finance to read the page before you take it to a meeting.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-cost-per-hour-body-with-a-side-index-i6
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1de61a80-9411-58c3-9d59-414fb64f382f
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 397f6c8b-3aab-5c38-9127-3f0a72f399fe
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>steps to price each outage, from the first alarm to the last customer restored</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: '5'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-cost-per-hour-key-figures-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 46d24f56-277d-51cf-95f7-b4f4bf8291c0
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>different answers to one question: engineering, finance and the regulator</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: '3'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-cost-per-hour-key-figures-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fcfb7da6-67c5-5ca2-9acf-2586448e14c7
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>European distribution networks in the study</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: '38'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-cost-per-hour-key-figures-i3
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--figures hx-sc-features-grid-figures'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 20
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d2905b03-0116-575b-8f91-4558bcce3b81
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Keep reading'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_content_views:
+            -
+              target_id: fw_rows_related_reading_2
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--latest hx-sc-rows-views-latest'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 162db2f1-7081-5b49-898a-2081e903b6f9
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 61823e10-e6b2-55e0-aee1-adc40fdebfd7
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>The Operating Brief</h2><p>One email a month: one benchmark, one client story and one change in regulation, written for finance and operations leaders.</p><p>Subscribe</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-cost-per-hour-newsletter-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 074c3803-a494-524c-b8a9-f1adc8320810
+                  bundle: webform_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_webform:
+                    -
+                      target_id: fw_newsletter
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-cost-per-hour-newsletter-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--signup hx-sc-features-two-columns-signup'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+  apex_summary:
+    -
+      value: 'Why agreeing on the cost of an outage hour took longer than building the model that uses it.'
+  apex_tags:
+    -
+      entity: 49b1636a-2917-5d39-b2ff-908f346bfad6
+    -
+      entity: 6f7de389-6830-58c3-94a6-babca59c5ad1
+  field_meta_tags:
+    -
+      value: '{"description":"Why agreeing on the cost of an outage hour took longer than building the model that uses it, and the five steps we used to price every outage.","title":"What an outage hour costs, and why agreeing on it is hard"}'
