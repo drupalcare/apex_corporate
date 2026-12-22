@@ -1,23 +1,10 @@
 /**
  * @file
- * APEX Corporate: link-type labels in the main content (feature CO1).
+ * APEX Corporate: link-type labels in the main content.
  *
- * Tells readers before they click that a link leaves the site, opens a file,
- * writes an email or dials a phone. Each qualifying link inside <main> gets one
- * label after its text: a decorative SVG icon (aria-hidden) plus a translated
- * text suffix that screen readers announce. For a file the suffix is visible
- * ("PDF"), because an icon cannot tell one file type from another; for the
- * other kinds it is visually hidden and the icon's shape carries the cue, never
- * a color. The file type comes from the extension only: the size and the real
- * type are not known in the browser.
- *
- * Steps aside for the External Links module (drupal.org/project/extlink): when
- * its settings (drupalSettings.data.extlink) are on the page it marks links
- * itself, so this behavior does nothing; any link that module already marked
- * (data-extlink, its "ext" class or its icon) is skipped as well. Source read
- * 2026-12-11: https://git.drupalcode.org/project/extlink/-/raw/2.0.x/js/extlink.js
- *
- * Without JavaScript the links are plain, as before.
+ * Each qualifying link gets a decorative icon plus a translated suffix for
+ * screen readers; the file type shows visibly. Does nothing when the External
+ * Links module (extlink) is active, and skips links it already marked.
  */
 (function (Drupal, drupalSettings, once) {
   const SVG_NS = 'http://www.w3.org/2000/svg';

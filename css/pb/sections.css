@@ -2,20 +2,9 @@
 /**
  * @file
  * APEX Corporate: the home page content sections, layout, spacing and type only.
- *
- * Source: the approved mockup, mockups/view/corporate/v001/home.html (its inline
- * style: .hero, .strip, .line, .navy, .teal, .cta, .ab, .sign). Colors are in
- * css/scheme/apex_corporate-scheme.css (CSS-87). Lives in css/pb/, outside any layer,
- * because Paragraphs Bundles' own CSS is outside any layer and resets links and buttons
- * inside .paragraphs-bundles with `all: unset`
- * (paragraphs_bundles/css/paragraphs-bundles-base.css:93-99); selectors stay at
- * 0,2,0. Section heading paragraphs carry no item class, so each is found by the
- * section that follows it: .hx-sc-prose-simple:has(+ .hx-sc-<next>).
- * The mockup's own fonts (Inter Tight, Source Sans 3) are the site's font
- * settings, not set here.
  */
 
-/* Hero: the statement (first column). Mockup .hero h1 / .intro / .btn / .fig. */
+/* Hero. */
 .hx-it-block-apex-corporate-hero-home-hero-statement-i1 {
   padding-block: clamp(28px, 3.4vw, 48px) clamp(36px, 4vw, 56px);
 }
@@ -28,9 +17,7 @@
   margin-block: var(--apex-px14) 0;
 }
 
-/* The mockup's .label (16px, 500, uppercase, text role). The selector is 0,4,1 so it beats the
-   section-heading rule below (.hx-pg-home .paragraphs-bundles .pb-ui-inner h2, 0,3,1), which
-   otherwise made this label 36px in the heading role. */
+/* The selector at 0,4,1 beats the section heading rule below it, which would make this label heading-sized. */
 .hx-pg-home .paragraphs-bundles.hx-it-block-apex-corporate-hero-home-hero-statement-i1 .pb-ui-inner h2 {
   letter-spacing: 0.07em;
   text-transform: uppercase;
@@ -49,9 +36,6 @@
   line-height: 1;
 }
 
-/* The four figures sit in one row of four (mockup .figs: 4 columns, 20px gap). The body field is flat markup (label,
-   title, intro, buttons, small heading, then h3 + p pairs), so the first five children span the row and the pairs are
-   placed by position: h3 on one row, its p under it. From 48rem; below that they stack as in the mockup. */
 @media (min-width: 48rem) {
   .hx-it-block-apex-corporate-hero-home-hero-statement-i1 .apex-field--text-formatted {
     display: grid;
@@ -93,7 +77,6 @@
   }
 }
 
-/* The two buttons: 48px high, square-cornered, an arrow after the first. */
 .hx-it-block-apex-corporate-hero-home-hero-statement-i1.hx-it-block-apex-corporate-hero-home-hero-statement-i1 a {
   display: inline-flex;
   align-items: center;
@@ -109,8 +92,7 @@
   min-block-size: 3rem;
 }
 
-/* Section heading rows: a rule above, a 3px rule below (mockup .line and .strip).
-   Every selector below names .paragraphs-bundles (CSS-88 exception for css/pb/). */
+/* Section heading rows. */
 .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-band-slideshow-pillar),
 .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-band-grid),
 .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-rows-vvjb-ledger),
@@ -121,8 +103,7 @@
   border-block-end: 3px solid;
 }
 
-/* The strip: number and heading left, text and link right (mockup .strip, from 62rem).
-   The body field's paragraphs and heading become grid items of .pb-content__full. */
+/* The strip. */
 @media (min-width: 62rem) {
   .paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-band-slideshow-pillar), :has(+ .hx-sc-band-grid), :has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-cards-card-spotlight), :has(+ .hx-sc-rows-vvja-faq)) .pb-content__full {
     display: grid;
@@ -155,10 +136,7 @@
   }
 }
 
-/* Section headings: 26 to 36px at weight 600, in the heading role (mockup h2 and h1, h2, h3 rule).
-   Beats paragraphs_bundles/css/paragraphs-bundles-custom.css:119, which sets the color to inherit
-   for every heading inside .pb-ui-inner (0,2,0), so the role is read here (0,4,1). Main region only: the footer
-   headings keep their own size (css/pb/footer-brand.css). */
+/* Section headings. */
 .hx-pg-home .apex-main .paragraphs-bundles .pb-ui-inner h2 {
   letter-spacing: -0.02em;
   color: var(--r-heading);
@@ -167,7 +145,6 @@
   line-height: 1.12;
 }
 
-/* The slides, the flip-card grid, the ledger, the cards and the FAQ sit on the page gutter. */
 .paragraphs-bundles.hx-sc-band-slideshow-pillar,
 .paragraphs-bundles.hx-sc-band-grid,
 .paragraphs-bundles.hx-sc-rows-vvjb-ledger,
@@ -176,28 +153,24 @@
   padding-block-end: clamp(40px, 4.6vw, 68px);
 }
 
-/* Navy results: heading row and ledger share one band (mockup .navy). */
+/* Navy results. */
 .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-rows-vvjb-ledger),
 .paragraphs-bundles.hx-sc-rows-vvjb-ledger {
   padding-inline: clamp(16px, 3.4vw, 48px);
 }
 
-/* Signup band (mockup .teal + .pad + .sign). */
+/* Signup band. */
 .paragraphs-bundles.hx-sc-features-two-columns-signup {
   padding-block: clamp(40px, 4.6vw, 68px);
   padding-inline: clamp(16px, 3.4vw, 48px);
 }
 
-/* Closing band (mockup .cta + .ab). The action band pattern already lays out text left and
-   buttons right; its title, button and secondary-link rules are 0,4,0 to 0,5,1
-   (paragraphs_bundles_patterns/patterns/simple_bundle/action_band/pb-pattern-simple-action-band.css:25-29, 52-74),
-   so each override repeats that pattern's classes plus .hx-sc-prose-simple-action-band. */
+/* Closing band. */
 .paragraphs-bundles.hx-sc-prose-simple-action-band {
   padding-inline: clamp(16px, 3.4vw, 48px);
   border-block-start: 1px solid;
 }
 
-/* The pattern's inner box already pads 48px; the mockup's .pad is 40 to 68px in total, so the inner box carries it. */
 .paragraphs-bundles.hx-sc-prose-simple-action-band > .pb-ui-inner {
   padding-block: clamp(40px, 4.6vw, 68px);
 }
@@ -222,7 +195,6 @@
   min-block-size: 3.5rem;
 }
 
-/* Roles only (no new colors): the first button is filled with the button roles, the second is outlined in the heading role. */
 .paragraphs-bundles.paragraph--type--simple-bundle.pb-pattern--simple-action-band.hx-sc-prose-simple-action-band .field--name-pb-content-link a {
   color: var(--r-button-text);
   border-color: var(--r-button-background);
@@ -235,14 +207,13 @@
   background-color: transparent;
 }
 
-/* The mockup's phone rules: buttons stack. */
+/* Phones: buttons stack. */
 @media (max-width: 47.99rem) {
   .hx-it-block-apex-corporate-hero-home-hero-statement-i1 a {
     margin-block-end: var(--apex-px12);
   }
 }
 
-/* Type scale: the mockup's own --apex-text-* values (module-css apex-tokens.css), so the built home page sets text at the mockup's size. */
 .hx-pg-home main {
   --apex-text-base: clamp(0.875rem, 0.838rem + 0.1852vw, 1rem);
   --apex-text-lg: clamp(0.96rem, 0.8741rem + 0.4296vw, 1.25rem);
@@ -252,9 +223,7 @@
   --apex-text-4xl: clamp(1.9907rem, 1.6763rem + 1.572vw, 3.0518rem);
 }
 
-/* Slides: image and text side by side from 62rem (mockup .pair: 7fr 5fr; the text panel centres and pads 20 to 48px).
-   The slideshow stylesheet stacks the slide with .paragraphs-bundles.pb-slideshow .pb-slideshow__slide > .pb-slideshow__slide-inner (0,4,0),
-   so this rule is 0,5,0. */
+/* Slides: image and text side by side. */
 @media (min-width: 62rem) {
   .hx-pg-home .paragraphs-bundles.hx-sc-band-slideshow-pillar .pb-slideshow__slide > .pb-slideshow__slide-inner {
     display: grid;
@@ -280,9 +249,6 @@
   }
 }
 
-/* Heading strips (round 5): the theme's paragraph margins (1em) and the grid row gap stacked on the mockup's
-   .strip (number 16px with 12px under it, heading, text and link flush, 20px under the strip). Margins go, the number
-   carries the 12px, and the gap goes. Same five heading rows as above; 0,6,1 beats the prose margins. */
 @media (min-width: 62rem) {
   .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-band-slideshow-pillar), :has(+ .hx-sc-band-grid), :has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-cards-card-spotlight), :has(+ .hx-sc-rows-vvja-faq)) .pb-content__full {
     row-gap: 0;
@@ -300,8 +266,6 @@
   }
 }
 
-/* Insights FAQ (round 5): the mockup's list is flush, no inner padding and no expand-all row (.slides, single toggles only).
-   The FAQ pattern pads 20 to 64px and shows the global toggle; both stay off here. */
 .hx-pg-home .paragraphs-bundles.hx-sc-rows-vvja-faq .vvj-pattern.vvja.vvj-pattern--vvja-faq {
   padding: 0;
 }
@@ -310,33 +274,25 @@
   display: none;
 }
 
-/* The mockup's list starts 12px under the strip (.slides margin-top 12) and the strip's rule is 3px; the five heading rows carry both. */
 @media (min-width: 62rem) {
   .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-band-slideshow-pillar), :has(+ .hx-sc-band-grid), :has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-cards-card-spotlight), :has(+ .hx-sc-rows-vvja-faq)) {
     padding-block-end: calc(var(--apex-px20) + 16px);
   }
 }
 
-/*
- * Site map: the mockup sets `.sys-map{columns:3 19rem;column-gap:3rem}` around the contents lists, with
- * `.sys-map .pb-link{padding-block-end:2rem;break-inside:avoid}` and a 1.25rem list title. The built
- * page has no .sys-map wrapper (the intro and the lists are siblings in .node__content), so the
- * columns go on .node__content and the intro spans them all.
- */
 .hx-pg-page-sitemap.hx-pg-page-sitemap.hx-pg-page-sitemap > .node__content {
   columns: 3 19rem;
   column-gap: 3rem;
   padding-inline: 32px;
 }
 
-/* The mockup's .sys.wrap carries the 32px page gutter once; the list sections' own gutter is zero there. */
 .hx-pg-page-sitemap.hx-pg-page-sitemap .paragraphs-bundles.hx-sc-links-link-contents.pb-sl-links .pb-link__inner .pb-content__full.pb-content__full {
   padding-inline: 0;
 }
 
 .hx-pg-page-sitemap > .node__content > .paragraphs-bundles.hx-sc-intro-simple-intro {
   column-span: all;
-  margin-inline: -32px; /* the intro keeps its own 32px gutter, so it sits at the mockup's single gutter */
+  margin-inline: -32px;
 }
 
 .hx-pg-page-sitemap > .node__content > .paragraphs-bundles.pb-sl.hx-sc-links-link-contents.hx-sc-links-link-contents {
@@ -355,8 +311,6 @@
   break-after: avoid;
 }
 
-/* Site map lists: mockup `.pb-link-section a{font-size:1.125rem}` (the built link took --apex-text-base, 21px, pb-sl-links.css),
-   the list title's line-height is the mockup's 1 (20px), and the links' own line-height 1.3. */
 .hx-pg-page-sitemap .paragraphs-bundles.pb-sl-links.pb-link.hx-sc-links-link-contents .pb-link-section a {
   font-size: 1.125rem;
   line-height: 1.3;
@@ -366,14 +320,11 @@
   line-height: 1;
 }
 
-/* Site map list items fill the column (mockup .pb-link-section is 422px wide; the built one shrank to its text, 185px). */
 .hx-pg-page-sitemap .paragraphs-bundles.pb-sl-links.pb-link.hx-sc-links-link-contents .pb-link-section {
   inline-size: 100%;
   max-inline-size: none;
 }
 
-/* Site map intro: the mockup's .sys section has no band padding, an h1 margin of .75rem, 1.0625rem body text, and the
-   `.sys` row gap plus the intro's own 2rem before the lists (measured on the mockup: intro 129px, 72px to the lists). */
 .hx-pg-page-sitemap.hx-pg-page-sitemap > .node__content > .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
   margin-block-end: calc(clamp(1.5rem, 1rem + 1.5vw, 2.5rem) + 2rem);
   padding-block-end: 0;
@@ -388,17 +339,15 @@
   line-height: 1.6;
 }
 
-/* The mockup's .sys section ends with padding-block-end clamp(2.5rem,2rem + 2vw,4rem) below the last list. */
 .hx-pg-page-sitemap.hx-pg-page-sitemap.hx-pg-page-sitemap > .node__content {
   padding-block-end: clamp(2.5rem, 2rem + 2vw, 4rem);
 }
 
-/* The mockup's .sys section starts with padding-block-start clamp(1.5rem,1rem + 2vw,3rem) above the intro. */
 .hx-pg-page-sitemap.hx-pg-page-sitemap.hx-pg-page-sitemap > .node__content {
   padding-block-start: clamp(1.5rem, 1rem + 2vw, 3rem);
 }
 
-/* Article, "Keep reading" (article-erp-close.html `[data-section=cards-related]`): the mockup prints ONE `.views-row` holding three `.views-col` cards in a 3-column grid (gap 24px, 16:9 image, band padding 0). The built view prints one `.views-row` per article, so the grid sits on `.view-content` and each row becomes a block card; the pattern's ledger rule (`.pb-sl-listing--latest .views-row`, a 9rem date column) and the band padding are overridden here. */
+/* Keep reading: one views-row holds three views-col cards in a 3-column grid. */
 .hx-pg-article-erp-close .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest {
   padding-block: 0;
   margin-block: 0;
@@ -436,7 +385,6 @@
   }
 }
 
-/* Article bands (article-erp-close.html): every mockup band is `.wrap.pad`, padding-block clamp(40px, 4.6vw, 68px), and "Keep reading" is a two-column strip (title left, intro and link right, 20px under it, a 3px rule) followed by the cards 12px lower. The built bands come with 0 above and 51px below, and the strip stacks its three fields. */
 .hx-pg-article-erp-close .paragraphs-bundles.pb-sl.pb-sl-grid--figures.hx-sc-features-grid-figures,
 .paragraphs-bundles.pb-sl.pb-sl-two-col--signup.hx-sc-features-two-columns-signup {
   padding-block: clamp(40px, 4.6vw, 68px);
@@ -499,7 +447,7 @@
   }
 }
 
-/* Article, round 3 (article-erp-close.html): the mockup's fixed sizes and bare fields. Cards: h3 25px/1.25 weight 600, summary without paragraph margins. Strip: title 36px, link a 46px-tall target (10px above and below). Figures: number 48.8px on a 1.55 line. Signup: no inner padding, label 16px, title 36px with 8px above and 10px below, no paragraph margins, and the form as the mockup has it (label above, input and button on one row, the note under them). */
+/* Article. */
 .hx-pg-article-erp-close .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .views-row .views-field-apex-summary p {
   margin: 0;
 }
@@ -585,14 +533,13 @@
   }
 }
 
-/* Article, round 9: the mockup sets story text at a fixed 1.125rem (.story .pb-col-right p), 18px; the built (side by side the fluid scale already lands within 24px, so only below 62rem) two-column text reads --apex-text-base, a fluid 14.2px at 390. Set the token on the article page's text bands only. */
 @media (max-width: 61.99rem) {
   .hx-pg-article-erp-close main .paragraphs-bundles.pb-sl-two-col {
     --apex-text-base: 1.125rem;
   }
 }
 
-/* The two-column pattern wraps each text pane in a padded card (pb-sl-two-col.css, :where, 0,0,0); below 62rem the mockup's story panes are bare (side by side the card padding matches). Signup band keeps its own treatment. */
+/* The two-column pattern pads each text pane through a :where rule, so this resets it on narrow screens. */
 @media (max-width: 61.99rem) {
   .hx-pg-article-erp-close main .paragraphs-bundles.pb-sl-two-col:not(.pb-sl-two-col--signup) .pb-simple__inner {
     padding: 0;
@@ -603,13 +550,13 @@
   }
 }
 
-/* Search results (round 9): the mockup's `.sys-rows` list. Each result is one row, padding-block 1.25rem, a 1px --r-border line under it, title (and the address) on the left third, snippet on the right (2fr / 3fr from 48rem), about 94px tall. Built rows were the full card image (681px) or a 33px title above a stack of field output. Scoped to the search page body class (path /search is the apex_search view). */
+/* Search results. */
 .page-view-apex-search .view-apex-search {
   display: flex;
   flex-direction: column;
 }
 
-/* The mockup puts the search form first and the "N results" line under it; the view prints the line first. */
+/* Search form first, results line under it; the view prints the line first. */
 .page-view-apex-search .view-apex-search .view-filters {
   order: -1;
 }
@@ -622,7 +569,7 @@
 .page-view-apex-search .view-apex-search .view-content .apex-search-result {
   margin: 0;
   border-block-end: 1px solid var(--r-border);
-  font-size: 1.0625rem; /* the mockup's .sys type size */
+  font-size: 1.0625rem;
   padding-block: 1.25rem;
   padding-inline: 0;
 }
@@ -660,7 +607,6 @@
   line-height: 1.3;
 }
 
-/* Landing-page result: the featured image becomes the same 4rem thumbnail as a card result. */
 .page-view-apex-search .view-apex-search .apex-search-result .node--type-apex-landing-page .apex-field--media {
   min-block-size: 0;
 }
@@ -672,7 +618,6 @@
   object-fit: cover;
 }
 
-/* Card result (apex_* content): a small square thumbnail, then the same title / summary pair. */
 .page-view-apex-search .view-apex-search .apex-search-result .apex-ct {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -680,7 +625,6 @@
   gap: 0.25rem 1.5rem;
 }
 
-/* Only a result that has a thumbnail gets the 4rem column; an FAQ card has none and its body would be squeezed into it. */
 .page-view-apex-search .view-apex-search .apex-search-result .apex-ct:has(> .apex-ct__media) {
   grid-template-columns: 4rem minmax(0, 1fr);
 }
@@ -730,12 +674,10 @@
   }
 }
 
-/* "Try these instead": the mockup's `.sys` links are a single column, each link a 50px row. */
 .page-view-apex-search .pb-sl-links--quick .pb-content__full {
   grid-template-columns: minmax(0, 1fr);
 }
 
-/* The mockup's search form is 78px: label, 6px gap, 48px field, with the button level with the field; the built form carried 17px above the button and 16px below. */
 .page-view-apex-search .view-apex-search .view-filters .form-actions {
   padding-block-start: 0;
 }
@@ -747,10 +689,9 @@
 }
 
 .page-view-apex-search .view-apex-search .view-header .apex-search-summary {
-  margin: clamp(1.5rem, 1rem + 1.5vw, 2.5rem) 0 0; /* the mockup's .sys grid gap above the results line */
+  margin: clamp(1.5rem, 1rem + 1.5vw, 2.5rem) 0 0;
 }
 
-/* The mockup's "N results" line is body size, and its page-head band has no bottom padding (the section grid gap does the spacing). */
 .page-view-apex-search .view-apex-search .view-header .apex-search-summary {
   font-size: 1.0625rem;
   line-height: inherit;
@@ -760,7 +701,6 @@
   padding-block-end: 0;
 }
 
-/* Article, round 9 (390): the mockup's "On this page" links are 44px tall targets set at 17px on a 1.55 line, and its figure numbers 33px on a 1.55 line (built: 32px links, 35px on line 1). The 1440 rules above already match side by side. */
 @media (max-width: 61.99rem) {
   .hx-pg-article-erp-close main .paragraphs-bundles.pb-link .pb-link-section a {
     display: flex;
@@ -776,7 +716,6 @@
   }
 }
 
-/* "Latest" card lists on every page (announcement, case study, person, article): the mockups print ONE `.views-row` holding three `.views-col` cards in a 3-column grid (gap 24px, 16:9 image, one column with 2rem rows below 48rem). The built view prints one `.views-row` per item, so the grid sits on `.view-content` and each row becomes a block card, overriding the pattern's ledger rule (`.pb-sl-listing--latest .views-row`, a 9rem date column). Scoped to the section class so every page using it gets it; the page-scoped article-erp-close blocks above add that page's own band spacing. */
 .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .view-content:has(> .views-row) {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0 1.5rem;
@@ -814,12 +753,7 @@
   }
 }
 
-/*
- * Round 14e: the contact page (mockup contact.html). The mockup's `.pair` is two white cards, the form card 7fr with a
- * 1px border and the "What happens next" card 5fr, each padded 43.2px, inside a band padded 66.24px / 48px with a
- * 1px rule under it; the form is a two-column grid (18px gap) with the note, the message and the button full width;
- * title 36px, steps 20px, text 18px. Then the strip: "Looking for something else?" left, its line right, 66px under the rule.
- */
+/* The contact page. */
 :is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .node__content > .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns {
   box-sizing: border-box;
   padding-block: clamp(40px, 4.6vw, 68px);
@@ -871,7 +805,6 @@
   padding-block-start: clamp(40px, 4.6vw, 68px);
 }
 
-/* The form is a grid with an 18px gap at every width (mockup .formcard form); two columns from 40rem. */
 :is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .node__content > .paragraphs-bundles.hx-sc-band-two-columns form.webform-submission-form {
   display: grid;
   gap: 18px;
@@ -909,7 +842,6 @@
   }
 }
 
-/* Form notes sit in a 28px line at 18px (mockup form > p, 608px wide); the button is 48px tall with 22px side padding. */
 :is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .node__content > .paragraphs-bundles.hx-sc-band-two-columns form.webform-submission-form :is(.form-item-note, .form-item-note-2) p {
   margin-block: 0;
   max-inline-size: 608px;
@@ -921,7 +853,6 @@
   padding: 10px 22px;
 }
 
-/* Round 15b: phone values the mockup's `.pair` / `.formcard` carry (the 17px base reaches form labels; image gap, right title 26px, step titles 18px above). */
 @media (max-width: 61.99rem) {
   :is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .node__content > .paragraphs-bundles.hx-sc-band-two-columns form.webform-submission-form label {
     display: block;
@@ -949,7 +880,6 @@
   }
 }
 
-/* Round 17b: offices. The mockup lists the head office and the first listed office across two tracks, and sets each tab panel as text (3fr) beside its picture (2fr) once the width allows. */
 @media (min-width: 62rem) {
   .hx-pg-page-offices .node__content > .paragraphs-bundles.hx-sc-features-grid-entries .pb-grid__wrapper > :nth-child(-n + 2) {
     grid-column: span 2;
@@ -970,7 +900,7 @@
   }
 }
 
-/* Round 17b (2): offices. The tab list needs one more class to beat the shipped vertical-tabs rule (0,6,0); the text half of each panel carries the mockup's padding and ground; office cards use the mockup's title size and unspaced lines. */
+/* Offices. */
 @media (min-width: 62rem) {
   .hx-pg-page-offices .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__tabset.pb-u-vertical-tabs .pb-tabs__tablist {
     flex: 0 0 22%;
@@ -998,7 +928,7 @@
   }
 }
 
-/* Round 17b (3): offices. The mockup crops each tab picture to the height of the text beside it (object-fit: cover); the inline art does the same here, sized by the text cell and never by its own height. */
+/* Offices. */
 @media (min-width: 62rem) {
   .hx-pg-page-offices .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel[aria-hidden="false"] > .pb-image {
     position: relative;
@@ -1022,7 +952,6 @@
   }
 }
 
-/* Round 17f: about-us. The "How the firm runs" tabs: the package has no .pair wrapper, so the text and picture stacked. Same fix as offices: text (3fr) beside picture (2fr) on the active panel, list 22%, picture cropped to the text height. */
 @media (min-width: 62rem) {
   .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__tabset.pb-u-vertical-tabs .pb-tabs__tablist {
     flex: 0 0 22%;
@@ -1065,9 +994,6 @@
   }
 }
 
-/* Phone text size (round 17): below the desktop breakpoint the mockups set body text to 17px, while APEX's fluid
-   --apex-text-base gives about 14px at 390 and the patterns read either that token or 1em. Setting both on main fixes
-   each kind; the header and footer keep their own sizes. Page rules above still win. Measured 2026-12-15 on all pages. */
 @media (max-width: 61.99rem) {
   main {
     --apex-text-base: 1.0625rem;
@@ -1076,7 +1002,7 @@
   }
 }
 
-/* Round 17f (2): about-us. The mockup's "How the firm runs" strip is a two-column head (heading left, sentence right, 3px rule below) joined to the tabs with 12px between; the story band (picture beside text) carries the same block padding as the other bands. The panel keeps its own side and bottom padding, as in the mockup; text sizes and gaps follow the mockup's panel text. */
+/* About us. */
 @media (min-width: 62rem) {
   .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-tabs-text-side) {
     padding-block-start: clamp(40px, 4.6vw, 68px);
@@ -1129,14 +1055,14 @@
   }
 }
 
-/* Round 17f (3): about-us. The four-figures band carries the same block padding as the mockup's bands. */
+/* About us. */
 @media (min-width: 62rem) {
   .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-features-grid-icon-stats {
     padding-block: clamp(40px, 4.6vw, 68px);
   }
 }
 
-/* Round 17r (the industry landing pages): the "How we help" tabs. The package has no .pair wrapper, so picture and text stacked; the mockup puts the picture left and the text right in two equal halves, the text padded 16px / 28px. The picture is cropped to the row height as on about-us. */
+/* The "How we help" tabs. */
 @media (min-width: 62rem) {
   article:is(.hx-pg-landing-energy, .hx-pg-landing-industrials, .hx-pg-landing-sciences, .hx-pg-landing-financial-services, .hx-pg-landing-transport, .hx-pg-landing-chemicals-process) .node__content > .paragraphs-bundles.hx-sc-band-tabs-folder .pb-tabs__panel[aria-hidden="false"] {
     display: grid;
@@ -1173,7 +1099,7 @@
   }
 }
 
-/* Round 18a (solutions index): the six practices tabs. Same fix as the industry pages above: the package has no .pair wrapper, so picture and text stacked; the mockup puts the picture left and the text right in two equal halves, text padded 16px / 28px, panel without block padding. */
+/* The six practices tabs. */
 @media (min-width: 62rem) {
   article.hx-pg-listing-solutions.hx-pg-listing-solutions.hx-pg-listing-solutions .node__content > .paragraphs-bundles.hx-sc-tabs-image-side .pb-tabs__tabset.pb-u-vertical-tabs.pb__992 .pb-tabs__panel[aria-hidden="false"] {
     display: grid;
@@ -1211,8 +1137,6 @@
   }
 }
 
-/* Shared look (round 19): VVJ patterns use this theme's fonts, as the mockups do; their own stacks are a system serif
-   for titles and the system font for text. */
 .apex-page .vvj-pattern.vvj-pattern.vvj-pattern {
   --vvj-font-display: var(--apex-font-heading), var(--apex-font-heading-fallback, sans-serif);
   --vvj-font-ui: var(--apex-font-global);
@@ -1229,7 +1153,6 @@
   display: none;
 }
 
-/* Accordion spacing (round 19): the mockups' own values; the pattern pads its frame and its rows for a card. */
 .apex-page .vvj-pattern.vvja.vvj-pattern--vvja-faq {
   padding: 0;
 }
@@ -1252,11 +1175,6 @@
   }
 }
 
-/* Shared look of the inner pages (round 20): the small parts every inner page repeats, from the mockups' own rules
-   (.cta/.ab/.abb, .btn, .more, .pair, .label). Colors are in css/scheme/apex_corporate-scheme.css. The home page
-   (.hx-pg-home) is left out of every rule. */
-
-/* Closing band (mockup .cta): full width, the band's own ground, no box; the two buttons stand in one column on the right. */
 .apex-page .node .paragraphs-bundles.hx-sc-prose-simple-action-band {
   padding-inline: 0;
 }
@@ -1322,8 +1240,7 @@
   }
 }
 
-/* Buttons (mockup .btn): 48px high, square-cornered, an arrow after the filled one. Hero buttons are the two links of
-   the hero's last paragraph. */
+/* Buttons. */
 .apex-page .paragraphs-bundles.hx-sc-hero-keyline .field--name-pb-content-body p:has(> a:first-child:last-child),
 .apex-page .paragraphs-bundles.hx-sc-hero-keyline .field--name-pb-content-body p:has(> a:first-child + a:last-child) {
   display: flex;
@@ -1364,7 +1281,6 @@
   content: "\2192" / "";
 }
 
-/* Text links in a section head, a tab and the dark band (mockup .more): underlined, bold, an arrow after. */
 .apex-page .node:not(.hx-pg-home) .paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-link a,
 .apex-page .node:not(.hx-pg-home) .paragraphs-bundles:is(.hx-sc-tabs-image-side, .hx-sc-tabs-text-side) .field--name-pb-content-link a,
 .apex-page .hx-pg-listing-solutions .paragraphs-bundles.hx-sc-features-two-columns-layout .field--name-pb-content-link a {
@@ -1377,7 +1293,7 @@
   font-weight: 600;
 }
 
-/* Figures: the icon stands bare above the number (mockup .stat), centered. */
+/* Figures. */
 .apex-page .node:not(.hx-pg-home) .paragraphs-bundles.hx-sc-features-grid-icon-stats .pb-icon__header {
   display: flex;
   flex-direction: column;
@@ -1392,7 +1308,7 @@
   background-color: transparent;
 }
 
-/* Cards, pictures and text panels have square corners in the mockups. */
+/* Square corners on cards, pictures and panels. */
 .apex-page .node:not(.hx-pg-home) .paragraphs-bundles:is(.hx-sc-features-grid-icon-stats, .hx-sc-features-two-columns-picture-text, .hx-sc-features-two-columns-sticky-aside, .hx-sc-features-two-columns-signup, .hx-sc-features-two-columns-faq-photo, .hx-sc-features-three-columns-layout, .hx-sc-features-two-columns-layout, .hx-sc-tabs-image-side, .hx-sc-tabs-text-side) :is(.pb-icon__inner, .pb-simple__inner, .pb-default__inner, .pb-image__wrapper, .pb-tabs__tabset, .pb-tabs__tablist),
 .apex-page .node:not(.hx-pg-home) .paragraphs-bundles.hx-sc-rows-views-latest .views-field-apex-featured-image img {
   border-radius: 0;
@@ -1402,7 +1318,7 @@
   border-radius: var(--apex-px2);
 }
 
-/* Small label above a title (mockup .label): uppercase, spaced. The font is the site's own. */
+/* Small label above a title: uppercase, spaced. */
 .apex-page .node:not(.hx-pg-home) .paragraphs-bundles:is(.hx-sc-features-two-columns-picture-text, .hx-sc-band-tabs-folder) .field--name-pb-content-body > p:first-child:has(+ :is(h2, h3)) {
   letter-spacing: 0.07em;
   text-transform: uppercase;
@@ -1411,7 +1327,6 @@
   line-height: 1.4;
 }
 
-/* Text beside a picture (mockup .pair): a panel of its own, padded, the text centered against the picture. */
 .apex-page .node:not(.hx-pg-home) .paragraphs-bundles.hx-sc-features-two-columns-picture-text .pb-col-right .pb-simple__inner {
   display: grid;
   align-content: center;
@@ -1425,10 +1340,7 @@
 .apex-page .node:not(.hx-pg-home) .paragraphs-bundles.hx-sc-features-two-columns-picture-text .pb-col-right .pb-simple {
   block-size: 100%;
 }
-/* End of the shared look of the inner pages (round 20). */
 
-/* Section spacing and heads of the inner pages (round 19), generated from the mockups by lead_tones.py.
-   Each section starts and ends at the distance its mockup section has. */
 .apex-page :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup,
 .apex-page .hx-pg-page-offices .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side.hx-sc-tabs-text-side {
   padding-block-end: 0;
@@ -1812,7 +1724,6 @@
   }
 }
 
-/* Section heads: heading left, its line and link right, the rule under both. */
 @media (min-width: 62rem) {
   :is(.apex-page .hx-pg-about-this-design .hx-sc-prose-simple, .apex-page .hx-pg-article-announcement .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-project-halden .hx-sc-prose-simple:nth-child(5), .apex-page .hx-pg-project-halden .hx-sc-prose-simple:nth-child(7), .apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .hx-sc-prose-simple, .apex-page .hx-pg-page-faq .hx-sc-prose-simple, .apex-page .hx-pg-listing-case-studies .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-listing-industries .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-landing-energy .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-landing-energy .hx-sc-prose-simple:nth-child(4), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(5), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(7), .apex-page .hx-pg-page-offices .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-page-offices .hx-sc-prose-simple:nth-child(3), .apex-page .hx-pg-about-helena-vasquez .hx-sc-prose-simple:nth-child(3), .apex-page .hx-pg-service-finance .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-service-finance .hx-sc-prose-simple:nth-child(5)) .pb-content__full {
     display: grid;
@@ -1847,10 +1758,6 @@
   }
 }
 
-/* End of the generated section spacing. */
-
-/* Home, round 22 (mockup home.html .strip, .pair, .flips, the client results ledger).
-   Section heads: the heavy rule stays inside the page gutter, the thin rule above runs full width. */
 .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-band-slideshow-pillar), :has(+ .hx-sc-band-grid), :has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-cards-card-spotlight), :has(+ .hx-sc-rows-vvja-faq)) {
   --apex-region-padding-inline: 0px;
 
@@ -1868,7 +1775,7 @@
   font-weight: 600;
 }
 
-/* Arrow links and the filled button (mockup .more, .btn). */
+/* Arrow links and the filled button. */
 .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-band-slideshow-pillar), :has(+ .hx-sc-band-grid), :has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-cards-card-spotlight), :has(+ .hx-sc-rows-vvja-faq)) .field--name-pb-content-link a,
 .hx-pg-home .paragraphs-bundles.hx-sc-band-slideshow-pillar .pb-slideshow__slide .field--name-pb-content-link a {
   display: inline-flex;
@@ -1905,14 +1812,13 @@
   font-weight: 600;
 }
 
-/* Sector cards: card titles at the mockup's 24px. */
+/* Sector cards. */
 .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-band-grid .pb-3d-flip-box .pb-ui-inner h3 {
   font-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
   font-weight: 600;
   line-height: 1.25;
 }
 
-/* Client results: picture left, the text, then the result figure at the far right. */
 .hx-pg-home .paragraphs-bundles.hx-sc-rows-vvjb-ledger {
   --apex-region-padding-inline: 0px;
 }
@@ -1975,7 +1881,6 @@
   }
 }
 
-/* Home, the firm (mockup .firm, .spec): term left, text right, a line between rows, the link under the text. */
 .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout {
   --apex-region-padding-inline: 0px;
 
@@ -2040,7 +1945,6 @@
   }
 }
 
-/* Newsletter band on the home page and the listings: the mockup's band padding and its small capitals label. */
 .apex-page .apex-main .paragraphs-bundles.pb-sl-two-col--signup.hx-sc-features-two-columns-signup {
   padding-block: clamp(40px, 4.6vw, 68px);
 }
@@ -2054,7 +1958,7 @@
   align-items: center;
 }
 
-/* Home: the closing band's two buttons sit centered beside the text. */
+/* Home: closing band buttons. */
 @media (min-width: 48rem) {
   .apex-page .hx-pg-home .paragraphs-bundles.paragraph--type--simple-bundle.pb-pattern--simple-action-band.hx-sc-prose-simple-action-band .field--name-pb-content-link {
     grid-row: 1;
@@ -2066,7 +1970,6 @@
   }
 }
 
-/* Type of the sections (round 22), taken from the mockups by lead_type.py. */
 .apex-page .apex-main .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid .pb-pattern--3d-flip-box-hinge .pb-content__full > .field--name-pb-content-body > p:first-child,
 .apex-page .apex-main .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid .pb-pattern--3d-flip-box-hinge .pb-content__full > .field--name-pb-content-link > a,
 .apex-page .apex-main .paragraphs-bundles.hx-sc-band-slideshow-pillar.hx-sc-band-slideshow-pillar .pb-ui-row.pb-slideshow__slide-inner > .pb-ui-row.pb-slideshow__title,
@@ -2253,9 +2156,7 @@
   font-weight: 600;
 }
 
-/* End of the type of the sections. */
-
-/* Inner pages, round 26 (mockups: a thin rule above every section, white word panels, ruled fact rows). */
+/* Inner pages. */
 .apex-page .apex-main :is(.node__content, article.apex-ct-sections) > .paragraphs-bundles:is(.hx-sc-prose-simple:has(h2):not(:first-child), .hx-sc-facts-widget-compare, .hx-sc-cards-card-spotlight, :first-child:not(:has(h1))),
 .apex-page .apex-main .hx-pg-service-finance .hx-sc-band-two-columns:nth-child(4),
 .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .hx-sc-band-two-columns:last-child {
@@ -2266,7 +2167,6 @@
   border-image-outset: 0 100vmax;
 }
 
-/* Two equal columns: the words stand in a white panel, level with the picture or the form. */
 .apex-page .apex-main .paragraphs-bundles.pb-layout:is(.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout, .hx-sc-band-two-columns.hx-sc-band-two-columns) .pb-two-columns--l6-l6 :is(.pb-col-left, .pb-col-right):not(:has(.pb-grid)) > .pb-layout-col__content > .paragraphs-bundles:has(> .pb-simple__inner),
 .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .hx-sc-band-two-columns:last-child .pb-col-right > .pb-layout-col__content > .paragraphs-bundles {
   box-sizing: border-box;
@@ -2308,7 +2208,6 @@
   padding-block: 66px;
 }
 
-/* Words and picture, two thirds and one third: a heavy rule under the heading, the picture as tall as the facts. */
 @media (min-width: 62rem) {
   .apex-page .apex-main .paragraphs-bundles.pb-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-two-columns.pb-two-columns--l8-l4 {
     gap: 56px;
@@ -2404,7 +2303,6 @@
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 
-  /* Insight: each part has its heading on the left and its words on the right. */
   .apex-page .apex-main .hx-pg-article-erp-close .hx-sc-features-two-columns-sticky-aside .pb-col-right .field--name-pb-content-body:has(> h2) {
     display: grid;
     grid-template-columns: minmax(0, 4fr) minmax(0, 9fr);
@@ -2422,12 +2320,12 @@
   }
 }
 
-/* Case studies: the list keeps the page's side room. */
+/* Case studies: list side room. */
 .apex-page .apex-main .hx-pg-listing-case-studies .paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette {
   padding-inline: clamp(16px, 3.4vw, 48px);
 }
 
-/* Energy: the five figures fill the row and their numbers fit the tiles. */
+/* Energy: five figures. */
 .apex-page .apex-main .hx-pg-landing-energy .hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures .vvj-flipbox,
 .apex-page .apex-main .hx-pg-landing-energy .hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures :is(vvjf-flipbox, .flipbox-inner) {
   inline-size: 100%;
@@ -2439,7 +2337,6 @@
   font-size: 4.5rem;
 }
 
-/* Solutions: the diagnostic band is one heading row over three ruled columns, and the cards pad their titles. */
 @media (min-width: 62rem) {
   .apex-page .apex-main .hx-pg-listing-solutions .paragraphs-bundles.pb-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-two-columns.pb-two-columns--l6-l6 {
     grid-template-columns: minmax(0, 1fr);
@@ -2485,7 +2382,6 @@
   block-size: auto;
 }
 
-/* A section rule drawn as a border image hides the section's other borders, so the heavy rule sits on the heading row. */
 .apex-page .apex-main :is(.node__content, article.apex-ct-sections) > .hx-sc-prose-simple:has(h2):has(+ :is(.hx-sc-rows-vvja-faq, .hx-sc-tabs-text-side-dots)) > .pb-ui-inner > .pb-content__full {
   padding-block-end: 20px;
   border-block-end: 3px solid var(--r-heading);
@@ -2497,7 +2393,7 @@
   border: 0;
 }
 
-/* The contact page's right column is one panel already: no second inset. */
+/* Contact page: the right column is one panel, no second inset. */
 .apex-page .apex-main :is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .paragraphs-bundles.pb-layout.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-two-columns--l6-l6 .pb-layout-col__content > .paragraphs-bundles.paragraphs-bundles:has(> .pb-simple__inner) {
   padding: 0;
 }
@@ -2506,7 +2402,6 @@
   padding: 0;
 }
 
-/* Room under the two "before and after" bands, above the next section rule. */
 .apex-page .apex-main .hx-pg-listing-solutions .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
 .apex-page .apex-main .hx-pg-service-finance .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
 .apex-page .apex-main .hx-pg-project-halden .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns {
@@ -2523,16 +2418,15 @@
   border-block-end: 3px solid var(--r-heading);
 }
 
-/* Card icons: the size the mockups draw (colors: the scheme file). */
+/* Card icons. */
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-icon__header .icon-wrapper,
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-icon__header .icon-wrapper :is(.pb-svg, svg) {
   inline-size: 48px;
   block-size: 48px;
 }
 
-/* Inner pages, round 35: the list rows, panels and spacing of the mockups. */
+/* Inner pages: list rows, panels and spacing. */
 
-/* List of articles: one row each, the date, the kind, the words, the link. */
 body .apex-page .apex-main :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain {
   padding: 64px clamp(16px, 3.4vw, 48px) 72px;
 }
@@ -2723,7 +2617,7 @@ body .apex-page .apex-main .hx-pg-page-sitemap .paragraphs-bundles.paragraphs-bu
   }
 }
 
-/* About this design: the words first, the picture at the right. */
+/* The words first, the picture at the right. */
 @media (min-width: 62rem) {
   body .apex-page .apex-main .hx-pg-about-this-design .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-left.pb-col-left {
     order: 2;
@@ -2826,7 +2720,6 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
   }
 }
 
-/* Numbers with an icon: the icon at full size, the words close to the number. */
 body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats .pb-icon__header .icon-wrapper {
   inline-size: 64px;
   block-size: 64px;
@@ -3008,7 +2901,6 @@ body .apex-page .apex-main .hx-pg-about-leadership .paragraphs-bundles.paragraph
   }
 }
 
-/* Log in, round 32: the words in a full panel at the left, the form at the right, the other account page under it. */
 .path-user-login.path-user-login {
   --apex-auth-max-width: none;
 }
@@ -3151,7 +3043,6 @@ body:is(.path-user-login, .path-user-password).path-user .apex-page .apex-main .
   }
 }
 
-/* Search results: plain rows, every title at the left, every summary at the right, a card's picture at the end. */
 body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-search-result__excerpt,
 body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .node__content {
   padding: 0;
@@ -3209,7 +3100,6 @@ body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .a
   text-underline-offset: 0.2em;
 }
 
-/* Search page: the box and its button fill one row, in line with the results. */
 body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .apex-main__slot--content.apex-main__slot--content > .apex-main__slot-inner.apex-main__slot-inner {
   padding-inline: 0;
 }
@@ -3259,10 +3149,6 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
   font-weight: 700;
 }
 
-/* End of log in. */
-
-/* Round 38, pages by their mockups */
-/* Announcement opening: text and cover side by side (3fr 2fr), no panel; the cover fills the row height and is cropped. */
 @media (min-width: 62rem) {
   .hx-pg-article-announcement .apex-hero .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns {
     padding-block: 78px 66px;
@@ -3324,7 +3210,6 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
   }
 }
 
-/* Event: the accordion column ends with its list, the bands breathe 66px like the mockup. */
 @media (min-width: 62rem) {
   .apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(2) {
     padding-block-end: 66px;
@@ -3339,7 +3224,6 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
   }
 }
 
-/* Announcement opening on a phone: the essay uses the full width, no side panel padding. */
 @media (max-width: 61.99rem) {
   .hx-pg-article-announcement .apex-hero .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns {
     padding-block: 32px 40px;
@@ -3360,7 +3244,6 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
   }
 }
 
-/* Round 38b, phone */
 @media (max-width: 47.9375rem) {
   /* Event: tighter bands and panels. */
   body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
@@ -3427,9 +3310,7 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
   }
 }
 
-/* Round 38c, phone */
 @media (max-width: 47.9375rem) {
-  /* Event: panels keep 20px, same selector shape as the two equal columns rule. */
   .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.pb-layout:is(.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout, .hx-sc-band-two-columns.hx-sc-band-two-columns) .pb-two-columns--l6-l6 :is(.pb-col-left, .pb-col-right):not(:has(.pb-grid)) > .pb-layout-col__content > .paragraphs-bundles:has(> .pb-simple__inner),
   .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .hx-sc-band-two-columns.hx-sc-band-two-columns:last-child .pb-col-right > .pb-layout-col__content > .paragraphs-bundles {
     padding: 20px;
@@ -3445,9 +3326,8 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
   }
 }
 
-/* Round 42 */
 @media (min-width: 62rem) {
-  /* Case studies: numbers band and list spacing match the mockup. */
+  /* Case studies: numbers band and list spacing. */
   .apex-page .apex-main .hx-pg-listing-case-studies .pb-sl-grid--stats.pb-sl-grid--stats.pb-sl-grid--stats {
     padding-block-end: 71px;
   }
@@ -3471,7 +3351,6 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
   }
 }
 
-/* Round 42, phone */
 @media (max-width: 47.9375rem) {
   body .apex-page .apex-main .hx-pg-listing-case-studies .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row .views-field-fw-row-text p {
     margin-block: 8px 0;
@@ -3483,7 +3362,6 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
   }
 }
 
-/* Round 42b, phone */
 @media (max-width: 47.9375rem) {
   /* Case studies: the cards run the full content width. */
   body .apex-page .apex-main .hx-pg-listing-case-studies .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .pb-content__full {
@@ -3518,15 +3396,13 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
     block-size: 48px;
   }
 
-  /* Case studies: tile padding as in the mockup. */
+  /* Case studies: tile padding. */
   body .apex-page .apex-main .hx-pg-listing-case-studies .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats .pb-icon__inner {
     padding-block: 26px;
   }
 }
 
-/* Round 44, pages by their mockups */
 @media (min-width: 62rem) {
-  /* Solutions index: the six practices keep the mockup's air above and below the tabs. */
   body .apex-page .apex-main .hx-pg-listing-solutions .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side {
     padding-block: 61px 113px;
   }
@@ -3542,7 +3418,6 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
     padding-block: 28px 66px;
   }
 
-  /* A generated id rule sets gap to 0, so the columns are flex items with margins. */
   body .apex-page .apex-main .hx-pg-listing-solutions .hx-sc-features-grid-index.hx-sc-features-grid-index.hx-sc-features-grid-index .pb-grid__wrapper {
     display: flex;
     flex-wrap: wrap;
@@ -3577,7 +3452,7 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
     line-height: 1.55;
   }
 
-  /* Solutions index: the diagnostic strip, head and three columns as in the mockup. */
+  /* Solutions index: the diagnostic strip, head and three columns. */
   body .apex-page .apex-main .hx-pg-listing-solutions .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-col-left :is(p, .field--name-pb-content-link) {
     margin-block: 0;
   }
@@ -3621,7 +3496,7 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
 }
 
 @media (max-width: 47.9375rem) {
-  /* Solutions index on a phone: service cards and sector list as in the mockup. */
+  /* Solutions index on a phone: service cards and sector list. */
   body .apex-page .apex-main .hx-pg-listing-solutions .paragraphs-bundles.hx-sc-features-three-columns-layout.hx-sc-features-three-columns-layout.hx-sc-features-three-columns-layout {
     padding-block: 48px 70px;
   }
@@ -3661,12 +3536,11 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
 }
 
 @media (min-width: 62rem) {
-  /* Finance solution: opening pair has the mockup's air above and below. */
+  /* Finance solution: opening pair spacing. */
   body .apex-page .apex-main .hx-pg-service-finance .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
     padding-block: 66px;
   }
 
-  /* Finance solution: the steps accordion sits flush in its column, no extra padding. */
   body .apex-page .apex-main .hx-pg-service-finance .hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(3) .pb-col-left .paragraphs-bundles {
     padding-block: 0;
   }
@@ -3676,7 +3550,6 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
   }
 }
 
-/* Round 44b, finance page on a phone */
 @media (max-width: 47.9375rem) {
   body .apex-page .apex-main .hx-pg-service-finance .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
     padding-block: 41px 40px;
@@ -3713,7 +3586,6 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
   }
 }
 
-/* Round 45, article page on a phone */
 @media (max-width: 47.9375rem) {
   body .apex-page .apex-main .hx-pg-article-erp-close .pb-sl-two-col .pb-col-right .pb-simple__inner {
     padding-block: 26px;
@@ -3724,14 +3596,12 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
   }
 }
 
-/* Round 46, text overlaps */
 @media (min-width: 62rem) {
   body .apex-page .apex-main .hx-pg-home .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full {
     grid-template-rows: auto minmax(1.8rem, auto);
   }
 }
 
-/* Round 50, pages by their mockups */
 @media (min-width: 62rem) {
   body .apex-page .apex-main .hx-pg-page-faq .paragraphs-bundles.hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo {
     padding-block: 15px 66px;
@@ -3758,7 +3628,6 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
   }
 }
 
-/* Round 51, case studies on a phone */
 @media (max-width: 47.9375rem) {
   body .apex-page .apex-main .hx-pg-listing-case-studies .hx-sc-rows-views-gazette + .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple {
     padding-block: 0 8px;
@@ -3786,7 +3655,7 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
   }
 }
 
-/* Round 63, pages by their mockups: FAQ at phone width (hero foot, accordion, action band). */
+/* FAQ at phone width. */
 @media (max-width: 47.9375rem) {
   .apex-hero__inner:has(.hx-sc-hero-block-hero-faq) {
     padding-block-end: 0;
@@ -3809,7 +3678,6 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
   }
 }
 
-/* Round 65, pages by their mockups: the outage map on the first figures tile of /industries/energy-and-utilities. */
 .hx-pg-landing-energy .hx-sc-rows-vvjf-figures .flipbox-item:first-child .flipbox-front > img {
   display: block;
   inline-size: min(100%, 42rem);
@@ -3825,7 +3693,6 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
   }
 }
 
-/* Round 67, pages by their mockups: the before and after band on the case study pages sits closer to the pictures below it. */
 @media (min-width: 62rem) {
   body .apex-page .apex-main .hx-pg-project-halden .hx-sc-facts-widget-compare.hx-sc-facts-widget-compare {
     padding-block-end: 1.25rem;
@@ -3848,7 +3715,7 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
   }
 }
 
-/* Round 67: the opening hero runs straight into the first band, as in the mockups. */
+/* The opening hero runs straight into the first band. */
 @media (min-width: 62rem) {
   body.hx-pg-service-finance .apex-hero > .apex-hero__inner.apex-hero__inner,
   body.hx-pg-project-halden .apex-hero > .apex-hero__inner.apex-hero__inner {
@@ -3856,7 +3723,6 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
   }
 }
 
-/* Round 67b, pages by their mockups: the two figures in a case study hero sit side by side, each under a rule. */
 .apex-page .paragraphs-bundles.hx-sc-hero-keyline .field--name-pb-content-body > dl {
   display: grid;
   grid-template-rows: auto auto;
@@ -3880,7 +3746,6 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
   margin: 0;
 }
 
-/* Round 67b: the article page keeps the mockup's space between the header picture and the rule above the article body. */
 @media (min-width: 62rem) {
   body.hx-pg-article-erp-close .apex-hero > .apex-hero__inner.apex-hero__inner {
     padding-block-end: 2.5rem;

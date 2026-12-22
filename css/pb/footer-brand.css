@@ -1,14 +1,6 @@
 /**
  * @file
  * APEX Corporate: the footer brand name beside the logo.
- *
- * The name is a link in a Paragraphs Bundles text paragraph, and Paragraphs
- * Bundles resets its links outside any cascade layer, so this override lives
- * here, also outside a layer, naming the PB class (CSS-88 exception).
- * Layout (logo and name in one row): css/regions/footer.css.
- * Source: mockups/view/corporate/v001/home.html (.site-name: 600 1.375rem/1,
- * heading font, -0.02em).
- * Color: css/scheme/apex_corporate-scheme.css.
  */
 
 .hx-sc-footer-block-block-footer-first-one .paragraphs-bundles p:first-child a[href] {
@@ -20,7 +12,6 @@
   line-height: var(--apex-leading-none);
 }
 
-/* Footer column headings ("14 offices...", "This site"): 16px, medium, capitals, 0.07em, 12px (8px in "This site") above the lines, as in the mockup (.label). */
 .hx-sc-footer-block-block-footer-second-one .pb-simple__inner h2,
 .hx-sc-footer-block-block-nav-footer-one .pb-simple__inner h2 {
   margin: 0 0 12px;
@@ -35,7 +26,6 @@
   margin-block-end: 8px;
 }
 
-/* The office text: 18px, line 1.65, 16px under it, as wide as 68 letters, as in the mockup (.off p). */
 .hx-sc-footer-block-block-footer-second-one .pb-simple__inner p {
   max-inline-size: 68ch;
   margin: 0 0 16px;
@@ -43,7 +33,6 @@
   line-height: 1.65;
 }
 
-/* The brand text: 17px, line 1.55, 24px under the name row, as wide as 68 letters, as in the mockup (.ft .brand p). */
 .hx-sc-footer-block-block-footer-first-one .pb-simple__inner p {
   max-inline-size: 68ch;
   margin: 0;
@@ -55,7 +44,6 @@
   margin-block-start: 24px;
 }
 
-/* Icon rows ("Find an office", "This site"): the 18px icon 8px before the link, rows 42px (36px in "This site"), as in the mockup. */
 .hx-sc-footer-block-block-footer-second-one .pb-icon .pb-content__full,
 .hx-sc-footer-block-block-nav-footer-one .pb-icon .pb-content__full {
   display: flex;
@@ -86,7 +74,6 @@
   line-height: 1.3;
 }
 
-/* Brand block paragraphs (they sit in the block's text field, not in a simple bundle): no margins, the text 24px under the name row, as in the mockup. */
 .apex-footer .hx-sc-footer-block-block-footer-first-one .field p {
   margin-block: 0;
 }
@@ -95,15 +82,13 @@
   margin-block-start: 24px;
 }
 
-/* Icon rows start at the column edge (PB centers icon paragraphs). */
 .hx-sc-footer-block-block-footer-second-one .pb-icon .pb-icon__inner,
 .hx-sc-footer-block-block-nav-footer-one .pb-icon .pb-icon__inner {
   align-items: flex-start;
   justify-content: flex-start;
 }
 
-/* The name line is set in past the 58px logo, which shares its grid cell (css/regions/footer.css). The margin reset above
-   took that away. */
+/* The name line clears the logo, which shares its grid cell. */
 .hx-sc-footer-block-block-footer-first-one .pb-simple__inner p:first-child {
   margin-inline-start: 70px;
 }

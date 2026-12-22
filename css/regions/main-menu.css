@@ -1,25 +1,16 @@
 /**
  * @file
- * APEX Corporate: the main menu (in the header region), layout and type only.
- *
- * Source: the approved mockup, mockups/view/corporate/v001/home.html (.nav).
- * Verdicts (CSS-10): SUB; the spacing uses the variable apex_menu reads (CSS-94);
- * no APEX setting gives the label weight or the underline. Colors of the
- * underline are in css/scheme/apex_corporate-scheme.css (CSS-87).
+ * APEX Corporate: the main menu, layout and type only.
  */
 
 @layer apex.subtheme {
-  /* No inline padding on the links and 13px between items, as in the mockup. The variables are set on the menu itself (APEX sets them on .apex-menu). */
   .hx-sc-main-menu.apex-menu {
     --apex-menu-padding-inline: 0;
     --apex-menu-gap: calc(var(--apex-px12) + var(--apex-border-thin));
-
-    /* The dropdown arrow sits right after its label, small, as in the mockup (24px button, 16px arrow). */
     --apex-menu-toggler-size: var(--apex-px24);
     --apex-menu-toggler-icon-size: var(--apex-px16);
   }
 
-  /* Medium labels, semibold with an underline on the current page, as in the mockup (2px). Its color: css/scheme/apex_corporate-scheme.css. */
   .hx-sc-main-menu .apex-menu__link {
     border-width: 0 0 var(--apex-px2);
     border-style: solid;
@@ -31,7 +22,6 @@
     font-weight: var(--apex-font-semibold);
   }
 
-  /* "Contact": a filled button with no underline, as in the mockup (colors: css/scheme/apex_corporate-scheme.css). */
   .hx-sc-main-menu .hx-sc-menu-call {
     border-block-end-width: 0;
     border-radius: var(--apex-px2) 0 0 var(--apex-px2);
@@ -40,7 +30,6 @@
     min-block-size: calc(var(--apex-px32) + var(--apex-px12));
   }
 
-  /* Its dropdown arrow joins the button, split by a thin light line, as in the mockup. */
   .hx-sc-main-menu .hx-sc-menu-call + .apex-menu__toggler {
     align-self: stretch;
     border-width: 0 0 0 var(--apex-border-thin);
@@ -48,8 +37,6 @@
     border-radius: 0 var(--apex-px2) var(--apex-px2) 0;
   }
 
-  /* From the fold up the menu fills the row between the brand and search, its items at the end, 50px links, as in the
-     mockup (.mm justify-content flex-end, links 12px above and below). */
   @media (min-width: 62rem) {
     .apex-header__inner > .hx-sc-main-menu {
       flex: 1 1 auto;
@@ -62,11 +49,7 @@
     }
   }
 
-  /* Below the fold (APEX's 992 menu breakpoint) the menu button stays in the header row, as in the mockup (62px
-   * "Menu"); the open list drops under the header at full width. The mockup puts search before the button; APEX's
-   * header layout CSS (outside any CSS layer, apex_layout) fixes the order brand, menu, utilities, so the two are swapped. APEX puts the whole
-   * nav on its own row (apex_menu breakpoints/standard/apex-menu-standard-992.css:138) and stretches the button
-   * (apex_theme css/base/apex-svg-toggle.css:21). */
+  /* APEX's header layout sits outside any cascade layer and fixes the order brand, menu, utilities, so the items are swapped here. */
   @media (max-width: 61.9988rem) {
     .apex-header__inner {
       position: relative;
@@ -94,7 +77,6 @@
       z-index: var(--apex-menu-z-base);
     }
 
-    /* The open list's links: 17px, 50px rows, as in the mockup at 390 (APEX's fluid base gives 14px and 42px rows). */
     .hx-sc-main-menu .apex-menu__link--main {
       font-size: 1.0625rem;
       min-block-size: 50px;

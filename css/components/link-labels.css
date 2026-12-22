@@ -1,12 +1,6 @@
 /**
  * @file
- * APEX Corporate: link-type labels in the main content (feature CO1), layout only.
- *
- * js/link-labels.js appends span.apex-link-label (an aria-hidden SVG and a text
- * suffix) to external, file, email and phone links inside <main>. The icon is
- * stroked with currentColor, so it takes the link's color and follows forced
- * colors; no color is set here (website rule CSS-87, CSS-98). The text suffix is
- * visible for files and visually hidden (core's .visually-hidden) for the rest.
+ * APEX Corporate: link-type labels in the main content, layout only.
  */
 
 @layer apex.subtheme {

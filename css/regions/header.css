@@ -1,19 +1,9 @@
 /**
  * @file
- * APEX Corporate: the header region (logo and site name), layout and type only.
- *
- * Source: the approved mockup, mockups/view/corporate/v001/home.html (.hd, .brand).
- * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
- * Verdicts (CSS-10): SUB, Corporate's own look; APEX has no setting for the logo
- * size or the branding gap. The sticky header is the APEX setting
- * style__header_sticky_on, written by mockup-to-spec.py. The mockup's 1px line
- * under the header is not drawn: it would style the region box (CSS-28) and
- * APEX has no header border setting (BLOCKERS.md).
+ * APEX Corporate: the header region, layout and type only.
  */
 
 @layer apex.subtheme {
-  /* One 68px row at every width, no padding above or below, a 1px line under it, as in the mockup (.hd-in min-height
-     68px, .hd border-bottom; line color: css/scheme/apex_corporate-scheme.css). */
   .apex-header__inner {
     min-block-size: calc(var(--apex-px48) + var(--apex-px16) + var(--apex-px4));
     padding-block: 0;
@@ -23,7 +13,6 @@
     border-block-end: var(--apex-border-thin) solid;
   }
 
-  /* Logo 36px high, as in the mockup. */
   .hx-sc-site-logo .apex-branding__logo-svg > :where(svg) {
     inline-size: auto;
     block-size: calc(var(--apex-px32) + var(--apex-px4));
@@ -34,7 +23,6 @@
     gap: var(--apex-px10);
   }
 
-  /* The site name: the heading font (APEX's site-name list holds display faces only), semibold, slightly tight, no heading margin in the bar. */
   .hx-sc-site-logo .site-name {
     margin: 0;
     letter-spacing: -0.02em;
@@ -42,7 +30,6 @@
     font-weight: var(--apex-font-semibold);
   }
 
-  /* The search button: 44px square, 1px line, 2px corners, as in the mockup (colors: css/scheme/apex_corporate-scheme.css). */
   .apex-overlay-search__trigger--open > button {
     inline-size: calc(var(--apex-px32) + var(--apex-px12));
     block-size: calc(var(--apex-px32) + var(--apex-px12));
@@ -52,8 +39,6 @@
     border-radius: var(--apex-px2);
   }
 
-  /* Phones (under 30rem): a smaller logo (the name's phone size is the APEX setting typography__site_name_font_size_sm) and tighter gaps keep brand, search and the menu button on one row,
-   * as in the mockup (42x26 logo, 8px gaps). */
   @media (max-width: 29.99rem) {
     .apex-header__inner {
       --apex-header-gap: var(--apex-px8);
