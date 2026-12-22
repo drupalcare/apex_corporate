@@ -94,7 +94,7 @@
 }
 
 /* The two buttons: 48px high, square-cornered, an arrow after the first. */
-.hx-it-block-apex-corporate-hero-home-hero-statement-i1 a {
+.hx-it-block-apex-corporate-hero-home-hero-statement-i1.hx-it-block-apex-corporate-hero-home-hero-statement-i1 a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -820,88 +820,88 @@
  * 1px rule under it; the form is a two-column grid (18px gap) with the note, the message and the button full width;
  * title 36px, steps 20px, text 18px. Then the strip: "Looking for something else?" left, its line right, 66px under the rule.
  */
-.hx-pg-contact .node__content > .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns {
+:is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .node__content > .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns {
   box-sizing: border-box;
   padding-block: clamp(40px, 4.6vw, 68px);
   border-block-end: 1px solid var(--r-heading);
 }
 
-.hx-pg-contact .node__content > .paragraphs-bundles.hx-sc-band-two-columns .pb-two-columns--l6-l6 {
+:is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .node__content > .paragraphs-bundles.hx-sc-band-two-columns .pb-two-columns--l6-l6 {
   gap: 0;
 }
 
-.hx-pg-contact .node__content > .paragraphs-bundles.hx-sc-band-two-columns .pb-two-columns--l6-l6 > :is(.pb-col-left, .pb-col-right) {
+:is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .node__content > .paragraphs-bundles.hx-sc-band-two-columns .pb-two-columns--l6-l6 > :is(.pb-col-left, .pb-col-right) {
   box-sizing: border-box;
   padding: clamp(20px, 3vw, 48px);
   background-color: var(--r-form-background);
 }
 
-.hx-pg-contact .node__content > .paragraphs-bundles.hx-sc-band-two-columns .pb-two-columns--l6-l6 > .pb-col-left {
+:is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .node__content > .paragraphs-bundles.hx-sc-band-two-columns .pb-two-columns--l6-l6 > .pb-col-left {
   border: 1px solid var(--r-border);
 }
 
-.hx-pg-contact .node__content > .paragraphs-bundles:is(.hx-sc-band-two-columns, .hx-sc-prose-simple) :is(h2.pb-content__title, h2) {
+:is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .node__content > .paragraphs-bundles:is(.hx-sc-band-two-columns, .hx-sc-prose-simple) :is(h2.pb-content__title, h2) {
   font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.25rem);
   line-height: 1.12;
 }
 
-.hx-pg-contact .node__content > .paragraphs-bundles.hx-sc-band-two-columns .pb-col-right h3 {
+:is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .node__content > .paragraphs-bundles.hx-sc-band-two-columns .pb-col-right h3 {
   font-size: 1.25rem;
 }
 
-.hx-pg-contact .node__content > .paragraphs-bundles.hx-sc-band-two-columns .pb-col-right :is(p, li) {
+:is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .node__content > .paragraphs-bundles.hx-sc-band-two-columns .pb-col-right :is(p, li) {
   font-size: 1.125rem;
 }
 
-.hx-pg-contact .node__content > .paragraphs-bundles.hx-sc-band-two-columns form :is(input.apex-input, select.apex-select, textarea.apex-textarea) {
+:is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .node__content > .paragraphs-bundles.hx-sc-band-two-columns form :is(input.apex-input, select.apex-select, textarea.apex-textarea) {
   box-sizing: border-box;
   inline-size: 100%;
   padding: 10px 14px;
 }
 
-.hx-pg-contact .node__content > .paragraphs-bundles.hx-sc-band-two-columns form :is(input.apex-input, select.apex-select) {
+:is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .node__content > .paragraphs-bundles.hx-sc-band-two-columns form :is(input.apex-input, select.apex-select) {
   min-block-size: 48px;
 }
 
-.hx-pg-contact .node__content > .paragraphs-bundles.hx-sc-band-two-columns form textarea.apex-textarea {
+:is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .node__content > .paragraphs-bundles.hx-sc-band-two-columns form textarea.apex-textarea {
   min-block-size: 180px;
 }
 
-.hx-pg-contact .node__content > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple {
+:is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .node__content > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple {
   padding-block-start: clamp(40px, 4.6vw, 68px);
 }
 
 /* The form is a grid with an 18px gap at every width (mockup .formcard form); two columns from 40rem. */
-.hx-pg-contact .node__content > .paragraphs-bundles.hx-sc-band-two-columns form.webform-submission-form {
+:is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .node__content > .paragraphs-bundles.hx-sc-band-two-columns form.webform-submission-form {
   display: grid;
   gap: 18px;
 }
 
-.hx-pg-contact .node__content > .paragraphs-bundles.hx-sc-band-two-columns form.webform-submission-form > * {
+:is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .node__content > .paragraphs-bundles.hx-sc-band-two-columns form.webform-submission-form > * {
   min-inline-size: 0;
   margin-block: 0;
 }
 
 @media (min-width: 40rem) {
-  .hx-pg-contact .node__content > .paragraphs-bundles.hx-sc-band-two-columns form.webform-submission-form {
+  :is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .node__content > .paragraphs-bundles.hx-sc-band-two-columns form.webform-submission-form {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .hx-pg-contact .node__content > .paragraphs-bundles.hx-sc-band-two-columns form.webform-submission-form > :is(.form-item-note, .form-item-note-2, .form-item-message, .form-actions) {
+  :is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .node__content > .paragraphs-bundles.hx-sc-band-two-columns form.webform-submission-form > :is(.form-item-note, .form-item-note-2, .form-item-message, .form-actions) {
     grid-column: 1 / -1;
   }
 }
 
 @media (min-width: 62rem) {
-  .hx-pg-contact .node__content > .paragraphs-bundles:is(.hx-sc-band-two-columns, .hx-sc-prose-simple) :is(h2.pb-content__title, h2) {
+  :is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .node__content > .paragraphs-bundles:is(.hx-sc-band-two-columns, .hx-sc-prose-simple) :is(h2.pb-content__title, h2) {
     line-height: 1.1;
   }
 
-  .hx-pg-contact .node__content > .paragraphs-bundles.pb-layout.hx-sc-band-two-columns .pb-two-columns.pb-two-columns--l6-l6 {
+  :is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .node__content > .paragraphs-bundles.pb-layout.hx-sc-band-two-columns .pb-two-columns.pb-two-columns--l6-l6 {
     grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
   }
 
-  .hx-pg-contact .node__content > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full {
+  :is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .node__content > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     align-items: end;
@@ -910,40 +910,40 @@
 }
 
 /* Form notes sit in a 28px line at 18px (mockup form > p, 608px wide); the button is 48px tall with 22px side padding. */
-.hx-pg-contact .node__content > .paragraphs-bundles.hx-sc-band-two-columns form.webform-submission-form :is(.form-item-note, .form-item-note-2) p {
+:is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .node__content > .paragraphs-bundles.hx-sc-band-two-columns form.webform-submission-form :is(.form-item-note, .form-item-note-2) p {
   margin-block: 0;
   max-inline-size: 608px;
   font-size: 1.125rem;
 }
 
-.hx-pg-contact .node__content > .paragraphs-bundles.hx-sc-band-two-columns form.webform-submission-form .form-actions .form-submit {
+:is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .node__content > .paragraphs-bundles.hx-sc-band-two-columns form.webform-submission-form .form-actions .form-submit {
   min-block-size: 48px;
   padding: 10px 22px;
 }
 
 /* Round 15b: phone values the mockup's `.pair` / `.formcard` carry (the 17px base reaches form labels; image gap, right title 26px, step titles 18px above). */
 @media (max-width: 61.99rem) {
-  .hx-pg-contact .node__content > .paragraphs-bundles.hx-sc-band-two-columns form.webform-submission-form label {
+  :is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .node__content > .paragraphs-bundles.hx-sc-band-two-columns form.webform-submission-form label {
     display: block;
     margin-block-end: 6px;
     font-size: 1.0625rem;
   }
 
-  .hx-pg-contact .node__content > .paragraphs-bundles.hx-sc-band-two-columns .pb-col-right .pb-image {
+  :is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .node__content > .paragraphs-bundles.hx-sc-band-two-columns .pb-col-right .pb-image {
     margin-block-end: 20px;
   }
 
-  .hx-pg-contact .node__content > .paragraphs-bundles.hx-sc-band-two-columns .pb-col-right :is(h2.pb-content__title, h2) {
+  :is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .node__content > .paragraphs-bundles.hx-sc-band-two-columns .pb-col-right :is(h2.pb-content__title, h2) {
     margin-block-end: 12px;
     font-size: 1.625rem;
     line-height: 1.12;
   }
 
-  .hx-pg-contact .node__content > .paragraphs-bundles.hx-sc-band-two-columns .pb-col-right h3 {
+  :is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .node__content > .paragraphs-bundles.hx-sc-band-two-columns .pb-col-right h3 {
     margin-block: 18px 0;
   }
 
-  .hx-pg-contact .node__content > .paragraphs-bundles.hx-sc-band-two-columns .pb-col-right :is(p, li) {
+  :is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .node__content > .paragraphs-bundles.hx-sc-band-two-columns .pb-col-right :is(p, li) {
     margin-block: 0;
     line-height: 1.55;
   }
@@ -1429,7 +1429,7 @@
 
 /* Section spacing and heads of the inner pages (round 19), generated from the mockups by lead_tones.py.
    Each section starts and ends at the distance its mockup section has. */
-.apex-page .hx-pg-listing-articles .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup,
+.apex-page :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup,
 .apex-page .hx-pg-page-offices .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side.hx-sc-tabs-text-side {
   padding-block-end: 0;
 }
@@ -1468,7 +1468,7 @@
 .apex-page .hx-pg-article-announcement .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest,
 .apex-page .hx-pg-about-helena-vasquez .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest,
 .apex-page .hx-pg-project-halden .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest,
-.apex-page .hx-pg-page-event .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout,
+.apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout,
 .apex-page .hx-pg-about-us .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side.hx-sc-tabs-text-side,
 .apex-page .hx-pg-landing-energy .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(7),
 .apex-page .hx-pg-about-helena-vasquez .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
@@ -1485,7 +1485,7 @@
   padding-block-end: 4.5rem;
 }
 
-.apex-page .hx-pg-page-event .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(4) {
+.apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(4) {
   padding-block-end: 5rem;
 }
 
@@ -1494,7 +1494,7 @@
 }
 
 .apex-page .hx-pg-listing-solutions .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
-.apex-page .hx-pg-listing-articles .paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain,
+.apex-page :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain,
 .apex-page .hx-pg-project-halden .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
   padding-block-end: 6rem;
 }
@@ -1513,7 +1513,7 @@
   padding-block-start: 0;
 }
 
-.apex-page .hx-pg-contact .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links {
+.apex-page :is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links {
   padding-block-start: 0.5rem;
 }
 
@@ -1532,7 +1532,7 @@
 .apex-page .hx-pg-landing-energy .paragraphs-bundles.hx-sc-band-tabs-folder.hx-sc-band-tabs-folder.hx-sc-band-tabs-folder,
 .apex-page .hx-pg-service-finance .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
 .apex-page .hx-pg-about-helena-vasquez .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout,
-.apex-page .hx-pg-page-event .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout,
+.apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout,
 .apex-page .hx-pg-landing-energy .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(7),
 .apex-page .hx-pg-page-sitemap .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
   padding-block-start: 1.5rem;
@@ -1556,7 +1556,7 @@
 .apex-page .hx-pg-about-helena-vasquez .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(3),
 .apex-page .hx-pg-service-finance .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(5),
 .apex-page .hx-pg-article-announcement .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(1),
-.apex-page .hx-pg-page-event .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+.apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
 .apex-page .hx-pg-page-faq .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
 .apex-page .hx-pg-about-us .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
 .apex-page .hx-pg-listing-industries .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(1),
@@ -1576,7 +1576,7 @@
 
 .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-band-slideshow-pillar.hx-sc-band-slideshow-pillar.hx-sc-band-slideshow-pillar,
 .apex-page .hx-pg-listing-solutions .paragraphs-bundles.hx-sc-features-grid-index.hx-sc-features-grid-index.hx-sc-features-grid-index,
-.apex-page .hx-pg-page-event .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(4),
+.apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(4),
 .apex-page .hx-pg-listing-solutions .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
 .apex-page .hx-pg-page-not-found .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro,
 .apex-page .hx-pg-service-finance .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(4) {
@@ -1596,7 +1596,7 @@
   padding-block-start: 5rem;
 }
 
-.apex-page .hx-pg-listing-articles .paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain {
+.apex-page :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain {
   padding-block-start: 10rem;
 }
 
@@ -1604,7 +1604,7 @@
   .apex-page .hx-pg-landing-energy .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures,
   .apex-page .hx-pg-listing-solutions .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
   .apex-page .hx-pg-service-finance .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(4),
-  .apex-page .hx-pg-page-event .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout,
+  .apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout,
   .apex-page .hx-pg-landing-energy .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(7) {
     padding-block-end: 0;
   }
@@ -1617,7 +1617,7 @@
     padding-block-end: 1rem;
   }
 
-  .apex-page .hx-pg-listing-articles .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup {
+  .apex-page :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup {
     padding-block-end: 1.5rem;
   }
 
@@ -1626,27 +1626,27 @@
     padding-block-end: 2rem;
   }
 
-  .apex-page .hx-pg-listing-articles .paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain,
+  .apex-page :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain,
   .apex-page .hx-pg-service-finance .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
     padding-block-end: 2.5rem;
   }
 
-  .apex-page .hx-pg-page-event .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(4),
+  .apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(4),
   .apex-page .hx-pg-listing-case-studies .paragraphs-bundles.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats,
   .apex-page .hx-pg-project-halden .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(6),
-  .apex-page .hx-pg-contact .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
+  .apex-page :is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
   .apex-page .hx-pg-about-us .paragraphs-bundles.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats,
   .apex-page .hx-pg-listing-case-studies .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(4) {
     padding-block-end: 3rem;
   }
 
-  .apex-page .hx-pg-page-event .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(2) {
+  .apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(2) {
     padding-block-end: 3.5rem;
   }
 
   .apex-page .hx-pg-about-this-design .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards,
   .apex-page .hx-pg-article-erp-close .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup,
-  .apex-page .hx-pg-contact .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
+  .apex-page :is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
   .apex-page .hx-pg-page-offices .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side.hx-sc-tabs-text-side,
   .apex-page .hx-pg-article-announcement .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(1),
   .apex-page .hx-pg-project-halden .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout,
@@ -1706,7 +1706,7 @@
     padding-block-start: 0.5rem;
   }
 
-  .apex-page .hx-pg-contact .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
+  .apex-page :is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
   .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
   .apex-page .hx-pg-landing-energy .paragraphs-bundles.hx-sc-band-tabs-folder.hx-sc-band-tabs-folder.hx-sc-band-tabs-folder,
   .apex-page .hx-pg-landing-energy .paragraphs-bundles.hx-sc-rows-vvja-faq.hx-sc-rows-vvja-faq.hx-sc-rows-vvja-faq,
@@ -1721,7 +1721,7 @@
   .apex-page .hx-pg-project-halden .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest,
   .apex-page .hx-pg-listing-solutions .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
   .apex-page .hx-pg-about-helena-vasquez .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest,
-  .apex-page .hx-pg-listing-articles .paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain,
+  .apex-page :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain,
   .apex-page .hx-pg-about-leadership .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
   .apex-page .hx-pg-page-sitemap .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
     padding-block-start: 2rem;
@@ -1755,7 +1755,7 @@
   .apex-page .hx-pg-article-announcement .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(1),
   .apex-page .hx-pg-article-erp-close .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
   .apex-page .hx-pg-project-halden .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout,
-  .apex-page .hx-pg-page-event .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+  .apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
   .apex-page .hx-pg-page-faq .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
   .apex-page .hx-pg-about-us .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
   .apex-page .hx-pg-listing-case-studies .paragraphs-bundles.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats,
@@ -1793,7 +1793,7 @@
     padding-block-start: 6rem;
   }
 
-  .apex-page .hx-pg-page-event .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(4) {
+  .apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(4) {
     padding-block-start: 7.5rem;
   }
 
@@ -1805,7 +1805,7 @@
     padding-block-start: 8.5rem;
   }
 
-  .apex-page .hx-pg-page-event .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout,
+  .apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout,
   .apex-page .hx-pg-landing-energy .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(7),
   .apex-page .hx-pg-page-not-found .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
     padding-block-start: 10rem;
@@ -1814,7 +1814,7 @@
 
 /* Section heads: heading left, its line and link right, the rule under both. */
 @media (min-width: 62rem) {
-  :is(.apex-page .hx-pg-about-this-design .hx-sc-prose-simple, .apex-page .hx-pg-article-announcement .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-project-halden .hx-sc-prose-simple:nth-child(5), .apex-page .hx-pg-project-halden .hx-sc-prose-simple:nth-child(7), .apex-page .hx-pg-page-event .hx-sc-prose-simple, .apex-page .hx-pg-page-faq .hx-sc-prose-simple, .apex-page .hx-pg-listing-case-studies .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-listing-industries .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-landing-energy .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-landing-energy .hx-sc-prose-simple:nth-child(4), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(5), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(7), .apex-page .hx-pg-page-offices .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-page-offices .hx-sc-prose-simple:nth-child(3), .apex-page .hx-pg-about-helena-vasquez .hx-sc-prose-simple:nth-child(3), .apex-page .hx-pg-service-finance .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-service-finance .hx-sc-prose-simple:nth-child(5)) .pb-content__full {
+  :is(.apex-page .hx-pg-about-this-design .hx-sc-prose-simple, .apex-page .hx-pg-article-announcement .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-project-halden .hx-sc-prose-simple:nth-child(5), .apex-page .hx-pg-project-halden .hx-sc-prose-simple:nth-child(7), .apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .hx-sc-prose-simple, .apex-page .hx-pg-page-faq .hx-sc-prose-simple, .apex-page .hx-pg-listing-case-studies .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-listing-industries .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-landing-energy .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-landing-energy .hx-sc-prose-simple:nth-child(4), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(5), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(7), .apex-page .hx-pg-page-offices .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-page-offices .hx-sc-prose-simple:nth-child(3), .apex-page .hx-pg-about-helena-vasquez .hx-sc-prose-simple:nth-child(3), .apex-page .hx-pg-service-finance .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-service-finance .hx-sc-prose-simple:nth-child(5)) .pb-content__full {
     display: grid;
     grid-template-rows: 1fr auto auto;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -1822,24 +1822,24 @@
     column-gap: 2rem;
   }
 
-  :is(.apex-page .hx-pg-about-this-design .hx-sc-prose-simple, .apex-page .hx-pg-article-announcement .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-project-halden .hx-sc-prose-simple:nth-child(5), .apex-page .hx-pg-project-halden .hx-sc-prose-simple:nth-child(7), .apex-page .hx-pg-page-event .hx-sc-prose-simple, .apex-page .hx-pg-page-faq .hx-sc-prose-simple, .apex-page .hx-pg-listing-case-studies .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-listing-industries .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-landing-energy .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-landing-energy .hx-sc-prose-simple:nth-child(4), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(5), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(7), .apex-page .hx-pg-page-offices .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-page-offices .hx-sc-prose-simple:nth-child(3), .apex-page .hx-pg-about-helena-vasquez .hx-sc-prose-simple:nth-child(3), .apex-page .hx-pg-service-finance .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-service-finance .hx-sc-prose-simple:nth-child(5)) .field--name-pb-content-body {
+  :is(.apex-page .hx-pg-about-this-design .hx-sc-prose-simple, .apex-page .hx-pg-article-announcement .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-project-halden .hx-sc-prose-simple:nth-child(5), .apex-page .hx-pg-project-halden .hx-sc-prose-simple:nth-child(7), .apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .hx-sc-prose-simple, .apex-page .hx-pg-page-faq .hx-sc-prose-simple, .apex-page .hx-pg-listing-case-studies .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-listing-industries .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-landing-energy .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-landing-energy .hx-sc-prose-simple:nth-child(4), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(5), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(7), .apex-page .hx-pg-page-offices .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-page-offices .hx-sc-prose-simple:nth-child(3), .apex-page .hx-pg-about-helena-vasquez .hx-sc-prose-simple:nth-child(3), .apex-page .hx-pg-service-finance .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-service-finance .hx-sc-prose-simple:nth-child(5)) .field--name-pb-content-body {
     display: contents;
   }
 
-  :is(.apex-page .hx-pg-about-this-design .hx-sc-prose-simple, .apex-page .hx-pg-article-announcement .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-project-halden .hx-sc-prose-simple:nth-child(5), .apex-page .hx-pg-project-halden .hx-sc-prose-simple:nth-child(7), .apex-page .hx-pg-page-event .hx-sc-prose-simple, .apex-page .hx-pg-page-faq .hx-sc-prose-simple, .apex-page .hx-pg-listing-case-studies .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-listing-industries .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-landing-energy .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-landing-energy .hx-sc-prose-simple:nth-child(4), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(5), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(7), .apex-page .hx-pg-page-offices .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-page-offices .hx-sc-prose-simple:nth-child(3), .apex-page .hx-pg-about-helena-vasquez .hx-sc-prose-simple:nth-child(3), .apex-page .hx-pg-service-finance .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-service-finance .hx-sc-prose-simple:nth-child(5)) .pb-content__full :is(p, .field--name-pb-content-link) {
+  :is(.apex-page .hx-pg-about-this-design .hx-sc-prose-simple, .apex-page .hx-pg-article-announcement .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-project-halden .hx-sc-prose-simple:nth-child(5), .apex-page .hx-pg-project-halden .hx-sc-prose-simple:nth-child(7), .apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .hx-sc-prose-simple, .apex-page .hx-pg-page-faq .hx-sc-prose-simple, .apex-page .hx-pg-listing-case-studies .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-listing-industries .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-landing-energy .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-landing-energy .hx-sc-prose-simple:nth-child(4), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(5), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(7), .apex-page .hx-pg-page-offices .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-page-offices .hx-sc-prose-simple:nth-child(3), .apex-page .hx-pg-about-helena-vasquez .hx-sc-prose-simple:nth-child(3), .apex-page .hx-pg-service-finance .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-service-finance .hx-sc-prose-simple:nth-child(5)) .pb-content__full :is(p, .field--name-pb-content-link) {
     grid-column: 2;
     justify-self: end;
     margin-block: 0 0.5rem;
     text-align: end;
   }
 
-  :is(.apex-page .hx-pg-about-this-design .hx-sc-prose-simple, .apex-page .hx-pg-article-announcement .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-project-halden .hx-sc-prose-simple:nth-child(5), .apex-page .hx-pg-project-halden .hx-sc-prose-simple:nth-child(7), .apex-page .hx-pg-page-event .hx-sc-prose-simple, .apex-page .hx-pg-page-faq .hx-sc-prose-simple, .apex-page .hx-pg-listing-case-studies .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-listing-industries .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-landing-energy .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-landing-energy .hx-sc-prose-simple:nth-child(4), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(5), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(7), .apex-page .hx-pg-page-offices .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-page-offices .hx-sc-prose-simple:nth-child(3), .apex-page .hx-pg-about-helena-vasquez .hx-sc-prose-simple:nth-child(3), .apex-page .hx-pg-service-finance .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-service-finance .hx-sc-prose-simple:nth-child(5)) .pb-content__full h2 {
+  :is(.apex-page .hx-pg-about-this-design .hx-sc-prose-simple, .apex-page .hx-pg-article-announcement .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-project-halden .hx-sc-prose-simple:nth-child(5), .apex-page .hx-pg-project-halden .hx-sc-prose-simple:nth-child(7), .apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .hx-sc-prose-simple, .apex-page .hx-pg-page-faq .hx-sc-prose-simple, .apex-page .hx-pg-listing-case-studies .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-listing-industries .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-landing-energy .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-landing-energy .hx-sc-prose-simple:nth-child(4), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(5), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(7), .apex-page .hx-pg-page-offices .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-page-offices .hx-sc-prose-simple:nth-child(3), .apex-page .hx-pg-about-helena-vasquez .hx-sc-prose-simple:nth-child(3), .apex-page .hx-pg-service-finance .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-service-finance .hx-sc-prose-simple:nth-child(5)) .pb-content__full h2 {
     grid-row: 1 / span 3;
     grid-column: 1;
     margin-block: 0;
   }
 
-  :is(.apex-page .hx-pg-about-this-design .hx-sc-prose-simple, .apex-page .hx-pg-article-announcement .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-project-halden .hx-sc-prose-simple:nth-child(5), .apex-page .hx-pg-project-halden .hx-sc-prose-simple:nth-child(7), .apex-page .hx-pg-page-event .hx-sc-prose-simple, .apex-page .hx-pg-page-faq .hx-sc-prose-simple, .apex-page .hx-pg-listing-case-studies .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-listing-industries .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-landing-energy .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-landing-energy .hx-sc-prose-simple:nth-child(4), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(5), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(7), .apex-page .hx-pg-page-offices .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-page-offices .hx-sc-prose-simple:nth-child(3), .apex-page .hx-pg-about-helena-vasquez .hx-sc-prose-simple:nth-child(3), .apex-page .hx-pg-service-finance .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-service-finance .hx-sc-prose-simple:nth-child(5)) .pb-content__full::after {
+  :is(.apex-page .hx-pg-about-this-design .hx-sc-prose-simple, .apex-page .hx-pg-article-announcement .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-project-halden .hx-sc-prose-simple:nth-child(5), .apex-page .hx-pg-project-halden .hx-sc-prose-simple:nth-child(7), .apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .hx-sc-prose-simple, .apex-page .hx-pg-page-faq .hx-sc-prose-simple, .apex-page .hx-pg-listing-case-studies .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-listing-industries .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-landing-energy .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-landing-energy .hx-sc-prose-simple:nth-child(4), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(5), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(7), .apex-page .hx-pg-page-offices .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-page-offices .hx-sc-prose-simple:nth-child(3), .apex-page .hx-pg-about-helena-vasquez .hx-sc-prose-simple:nth-child(3), .apex-page .hx-pg-service-finance .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-service-finance .hx-sc-prose-simple:nth-child(5)) .pb-content__full::after {
     grid-column: 1 / -1;
     margin-block-start: 20px;
     content: "";
@@ -2132,7 +2132,7 @@
   font-weight: 600;
 }
 
-.apex-page .hx-pg-page-event.hx-pg-page-event .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-content__full > .field--name-pb-content-link > a,
+.apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through):is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-content__full > .field--name-pb-content-link > a,
 .apex-page .apex-main .paragraphs-bundles.hx-sc-links-link-contents.hx-sc-links-link-contents h2.pb-content__title > .field--name-pb-content-title {
   line-height: 1.55;
 }
@@ -2177,7 +2177,7 @@
   font-size: 1rem;
 }
 
-.apex-page .hx-pg-page-event.hx-pg-page-event .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-content__full > .field--name-pb-content-body > p:first-child,
+.apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through):is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-content__full > .field--name-pb-content-body > p:first-child,
 .apex-page .hx-pg-landing-energy.hx-pg-landing-energy .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-content__full > .field--name-pb-content-body > p:first-child,
 .apex-page .hx-pg-about-helena-vasquez.hx-pg-about-helena-vasquez .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-content__full > .field--name-pb-content-body > p:first-child,
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-content__full > .field--name-pb-content-body > p:first-child {
@@ -2192,7 +2192,7 @@
   line-height: 1;
 }
 
-.apex-page .hx-pg-page-event.hx-pg-page-event .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-content__full > .field--name-pb-content-link > a,
+.apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through):is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-content__full > .field--name-pb-content-link > a,
 .apex-page .hx-pg-about-helena-vasquez.hx-pg-about-helena-vasquez .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-content__full > .field--name-pb-content-link > a,
 .apex-page .hx-pg-page-offices.hx-pg-page-offices .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side .pb-content__full > .field--name-pb-content-link > a {
   line-height: 1.2;
@@ -2258,7 +2258,7 @@
 /* Inner pages, round 26 (mockups: a thin rule above every section, white word panels, ruled fact rows). */
 .apex-page .apex-main :is(.node__content, article.apex-ct-sections) > .paragraphs-bundles:is(.hx-sc-prose-simple:has(h2):not(:first-child), .hx-sc-facts-widget-compare, .hx-sc-cards-card-spotlight, :first-child:not(:has(h1))),
 .apex-page .apex-main .hx-pg-service-finance .hx-sc-band-two-columns:nth-child(4),
-.apex-page .apex-main .hx-pg-page-event .hx-sc-band-two-columns:last-child {
+.apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .hx-sc-band-two-columns:last-child {
   border-block-start: 1px solid;
   border-image-source: linear-gradient(var(--r-section-rule), var(--r-section-rule));
   border-image-slice: 1;
@@ -2268,7 +2268,7 @@
 
 /* Two equal columns: the words stand in a white panel, level with the picture or the form. */
 .apex-page .apex-main .paragraphs-bundles.pb-layout:is(.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout, .hx-sc-band-two-columns.hx-sc-band-two-columns) .pb-two-columns--l6-l6 :is(.pb-col-left, .pb-col-right):not(:has(.pb-grid)) > .pb-layout-col__content > .paragraphs-bundles:has(> .pb-simple__inner),
-.apex-page .apex-main .hx-pg-page-event .hx-sc-band-two-columns:last-child .pb-col-right > .pb-layout-col__content > .paragraphs-bundles {
+.apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .hx-sc-band-two-columns:last-child .pb-col-right > .pb-layout-col__content > .paragraphs-bundles {
   box-sizing: border-box;
   block-size: 100%;
   padding: 42px;
@@ -2281,15 +2281,15 @@
 }
 
 @media (min-width: 62rem) {
-  .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-landing-energy, .hx-pg-about-helena-vasquez) .paragraphs-bundles.pb-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-two-columns--l6-l6 {
+  .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through, .hx-pg-landing-energy, .hx-pg-about-helena-vasquez) .paragraphs-bundles.pb-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-two-columns--l6-l6 {
     gap: 0;
   }
 
-  .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-landing-energy, .hx-pg-about-helena-vasquez) .paragraphs-bundles.pb-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-two-columns--l6-l6 > .pb-col-left {
+  .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through, .hx-pg-landing-energy, .hx-pg-about-helena-vasquez) .paragraphs-bundles.pb-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-two-columns--l6-l6 > .pb-col-left {
     order: 2;
   }
 
-  .apex-page .apex-main .hx-pg-page-event .paragraphs-bundles.pb-layout.hx-sc-band-two-columns:last-child .pb-two-columns--l6-l6 {
+  .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.pb-layout.hx-sc-band-two-columns:last-child .pb-two-columns--l6-l6 {
     gap: 0;
   }
 
@@ -2298,13 +2298,13 @@
   }
 }
 
-.apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-about-helena-vasquez) .paragraphs-bundles.pb-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-content__full > .field--name-pb-content-link > a {
+.apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through, .hx-pg-about-helena-vasquez) .paragraphs-bundles.pb-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-content__full > .field--name-pb-content-link > a {
   display: inline-block;
   padding: 12px 22px;
   text-decoration: none;
 }
 
-.apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-landing-energy, .hx-pg-about-helena-vasquez) .paragraphs-bundles.pb-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
+.apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through, .hx-pg-landing-energy, .hx-pg-about-helena-vasquez) .paragraphs-bundles.pb-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
   padding-block: 66px;
 }
 
@@ -2498,7 +2498,7 @@
 }
 
 /* The contact page's right column is one panel already: no second inset. */
-.apex-page .apex-main .hx-pg-contact .paragraphs-bundles.pb-layout.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-two-columns--l6-l6 .pb-layout-col__content > .paragraphs-bundles.paragraphs-bundles:has(> .pb-simple__inner) {
+.apex-page .apex-main :is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .paragraphs-bundles.pb-layout.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-two-columns--l6-l6 .pb-layout-col__content > .paragraphs-bundles.paragraphs-bundles:has(> .pb-simple__inner) {
   padding: 0;
 }
 
@@ -2533,11 +2533,11 @@
 /* Inner pages, round 35: the list rows, panels and spacing of the mockups. */
 
 /* List of articles: one row each, the date, the kind, the words, the link. */
-body .apex-page .apex-main .hx-pg-listing-articles .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain {
+body .apex-page .apex-main :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain {
   padding: 64px clamp(16px, 3.4vw, 48px) 72px;
 }
 
-body .apex-page .apex-main .hx-pg-listing-articles .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .form--inline {
+body .apex-page .apex-main :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .form--inline {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
@@ -2545,32 +2545,32 @@ body .apex-page .apex-main .hx-pg-listing-articles .paragraphs-bundles.paragraph
   margin-block-end: 24px;
 }
 
-body .apex-page .apex-main .hx-pg-listing-articles .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .views-exposed-form .form-item {
+body .apex-page .apex-main :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .views-exposed-form .form-item {
   inline-size: min(100%, 384px);
   margin: 0;
 }
 
-body .apex-page .apex-main .hx-pg-listing-articles .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .views-exposed-form .selectify {
+body .apex-page .apex-main :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .views-exposed-form .selectify {
   inline-size: 100%;
   max-inline-size: none;
 }
 
-body .apex-page .apex-main .hx-pg-listing-articles .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .views-exposed-form .form-actions {
+body .apex-page .apex-main :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .views-exposed-form .form-actions {
   margin: 0;
   padding: 0;
   border: 0;
 }
 
-body .apex-page .apex-main .hx-pg-listing-articles .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .views-exposed-form .selectify-selected-display {
+body .apex-page .apex-main :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .views-exposed-form .selectify-selected-display {
   inline-size: 100%;
 }
 
-body .apex-page .apex-main .hx-pg-listing-articles .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .view-content.view-content.view-content {
+body .apex-page .apex-main :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .view-content.view-content.view-content {
   display: block;
   border-block-start: 3px solid var(--r-heading);
 }
 
-body .apex-page .apex-main .hx-pg-listing-articles .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .view-content .views-row.views-row {
+body .apex-page .apex-main :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .view-content .views-row.views-row {
   display: grid;
   gap: 6px 32px;
   inline-size: 100%;
@@ -2579,47 +2579,47 @@ body .apex-page .apex-main .hx-pg-listing-articles .paragraphs-bundles.paragraph
   border-block-end: 1px solid #dce3e8;
 }
 
-body .apex-page .apex-main .hx-pg-listing-articles .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .view-content .views-row.views-row:last-child {
+body .apex-page .apex-main :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .view-content .views-row.views-row:last-child {
   border-block-end: 0;
 }
 
-body .apex-page .apex-main .hx-pg-listing-articles .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .views-row h3 {
+body .apex-page .apex-main :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .views-row h3 {
   margin: 0;
   line-height: 1.2;
 }
 
-body .apex-page .apex-main .hx-pg-listing-articles .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .views-row h3 a {
+body .apex-page .apex-main :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .views-row h3 a {
   text-decoration: none;
 }
 
-body .apex-page .apex-main .hx-pg-listing-articles .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .views-row h3 a:is(:hover, :focus-visible) {
+body .apex-page .apex-main :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .views-row h3 a:is(:hover, :focus-visible) {
   text-decoration: underline;
 }
 
-body .apex-page .apex-main .hx-pg-listing-articles .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .views-field-apex-summary {
+body .apex-page .apex-main :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .views-field-apex-summary {
   max-inline-size: 60ch;
 }
 
-body .apex-page .apex-main .hx-pg-listing-articles .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .views-field-apex-category .field-content > div:first-child {
+body .apex-page .apex-main :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .views-field-apex-category .field-content > div:first-child {
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
 
 @media (min-width: 62rem) {
-  body .apex-page .apex-main .hx-pg-listing-articles .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .view-content .views-row.views-row {
+  body .apex-page .apex-main :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .view-content .views-row.views-row {
     grid-template-columns: 2fr 2fr 6fr auto;
     align-items: start;
   }
 
-  body .apex-page .apex-main .hx-pg-listing-articles .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .views-row :is(.views-field-apex-published-date, .views-field-apex-category) {
+  body .apex-page .apex-main :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .views-row :is(.views-field-apex-published-date, .views-field-apex-category) {
     grid-row: 1 / 3;
   }
 
-  body .apex-page .apex-main .hx-pg-listing-articles .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .views-row :is(.views-field-title, .views-field-apex-summary) {
+  body .apex-page .apex-main :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .views-row :is(.views-field-title, .views-field-apex-summary) {
     grid-column: 3;
   }
 
-  body .apex-page .apex-main .hx-pg-listing-articles .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .views-row .views-field-view-node {
+  body .apex-page .apex-main :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .views-row .views-field-view-node {
     grid-area: 1 / 4 / 3 / 5;
     align-self: center;
   }
@@ -2847,19 +2847,19 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
 
 /* Steps beside a picture: the picture wider, the steps at the top. */
 @media (min-width: 62rem) {
-  body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-service-finance) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-two-columns--l8-l4 {
+  body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through, .hx-pg-service-finance) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-two-columns--l8-l4 {
     grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
     gap: 56px;
     align-items: start;
   }
 
-  body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-service-finance) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-two-columns--l8-l4 .pb-image__wrapper {
+  body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through, .hx-pg-service-finance) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-two-columns--l8-l4 .pb-image__wrapper {
     position: relative;
     overflow: hidden;
     aspect-ratio: 514 / 380;
   }
 
-  body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-service-finance) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-two-columns--l8-l4 .pb-image__wrapper svg {
+  body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through, .hx-pg-service-finance) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-two-columns--l8-l4 .pb-image__wrapper svg {
     position: absolute;
     inset-block: 0;
     inset-inline-start: 50%;
@@ -2870,16 +2870,16 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
   }
 }
 
-body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-service-finance) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-sl-accordion--timeline.pb-accordion.pb-accordion {
+body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through, .hx-pg-service-finance) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-sl-accordion--timeline.pb-accordion.pb-accordion {
   padding-block-start: 12px;
 }
 
-body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-service-finance) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-sl-accordion--timeline .pb-accordion-wrap__inner {
+body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through, .hx-pg-service-finance) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-sl-accordion--timeline .pb-accordion-wrap__inner {
   padding-block: 0;
   margin-block: 0;
 }
 
-body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-service-finance) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-sl-accordion--timeline .pb-grid__expand-button {
+body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through, .hx-pg-service-finance) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-sl-accordion--timeline .pb-grid__expand-button {
   padding-block: 0;
 }
 
@@ -2898,7 +2898,7 @@ body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-service-finance) .parag
     padding: 12px 12px 16px;
   }
 
-  body .apex-page .apex-main .hx-pg-listing-articles .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain {
+  body .apex-page .apex-main :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain {
     padding-inline: 0;
   }
 
@@ -2965,7 +2965,7 @@ body .apex-page .apex-main .hx-pg-article-erp-close .paragraphs-bundles.paragrap
   padding-inline: 0;
 }
 
-body .apex-page .apex-main .hx-pg-listing-articles .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup {
+body .apex-page .apex-main :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup {
   padding-block-end: 68px;
 }
 
@@ -2985,7 +2985,7 @@ body .apex-page .apex-main .hx-pg-about-leadership .paragraphs-bundles.paragraph
   padding-block: 68px 0;
 }
 
-body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-service-finance) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-two-columns--l8-l4 .pb-image__wrapper {
+body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through, .hx-pg-service-finance) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-two-columns--l8-l4 .pb-image__wrapper {
   margin-block-start: 6px;
 }
 
@@ -2994,7 +2994,7 @@ body .apex-page .apex-main .hx-pg-about-leadership .paragraphs-bundles.paragraph
 }
 
 @media (min-width: 62rem) {
-  body .apex-page .apex-main .hx-pg-page-event .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-two-columns--l8-l4 .pb-image__wrapper svg {
+  body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-two-columns--l8-l4 .pb-image__wrapper svg {
     inset-block: 50% auto;
     inset-inline-start: 0;
     translate: 0 -50%;
@@ -3002,7 +3002,7 @@ body .apex-page .apex-main .hx-pg-about-leadership .paragraphs-bundles.paragraph
     block-size: auto;
   }
 
-  body .apex-page .apex-main .hx-pg-listing-articles .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .exposed-form.exposed-form {
+  body .apex-page .apex-main :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .exposed-form.exposed-form {
     inline-size: 100%;
     max-inline-size: none;
   }
@@ -3326,15 +3326,15 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
 
 /* Event: the accordion column ends with its list, the bands breathe 66px like the mockup. */
 @media (min-width: 62rem) {
-  .apex-page .hx-pg-page-event .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(2) {
+  .apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(2) {
     padding-block-end: 66px;
   }
 
-  .apex-page .hx-pg-page-event .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(2) .pb-col-left > .pb-layout-col__content > .paragraphs-bundles {
+  .apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(2) .pb-col-left > .pb-layout-col__content > .paragraphs-bundles {
     padding-block-end: 0;
   }
 
-  .apex-page .hx-pg-page-event .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(4) {
+  .apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(4) {
     padding-block: 66px;
   }
 }
@@ -3363,17 +3363,17 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
 /* Round 38b, phone */
 @media (max-width: 47.9375rem) {
   /* Event: tighter bands and panels. */
-  body .apex-page .apex-main .hx-pg-page-event .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
+  body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
     padding-block: 40px;
   }
 
-  body .apex-page .apex-main .hx-pg-page-event .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:last-child {
+  body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:last-child {
     padding-block: 40px;
   }
 
-  body .apex-page .apex-main .hx-pg-page-event .hx-it-content-page-event-team-speaker-i2.hx-it-content-page-event-team-speaker-i2.hx-it-content-page-event-team-speaker-i2.hx-it-content-page-event-team-speaker-i2.hx-it-content-page-event-team-speaker-i2,
-  body .apex-page .apex-main .hx-pg-page-event .hx-it-content-page-event-form-register-i1.hx-it-content-page-event-form-register-i1.hx-it-content-page-event-form-register-i1.hx-it-content-page-event-form-register-i1.hx-it-content-page-event-form-register-i1,
-  body .apex-page .apex-main .hx-pg-page-event .hx-it-content-page-event-form-register-i2.hx-it-content-page-event-form-register-i2.hx-it-content-page-event-form-register-i2.hx-it-content-page-event-form-register-i2.hx-it-content-page-event-form-register-i2 {
+  body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .hx-it-content-page-event-team-speaker-i2.hx-it-content-page-event-team-speaker-i2.hx-it-content-page-event-team-speaker-i2.hx-it-content-page-event-team-speaker-i2.hx-it-content-page-event-team-speaker-i2,
+  body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .hx-it-content-page-event-form-register-i1.hx-it-content-page-event-form-register-i1.hx-it-content-page-event-form-register-i1.hx-it-content-page-event-form-register-i1.hx-it-content-page-event-form-register-i1,
+  body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .hx-it-content-page-event-form-register-i2.hx-it-content-page-event-form-register-i2.hx-it-content-page-event-form-register-i2.hx-it-content-page-event-form-register-i2.hx-it-content-page-event-form-register-i2 {
     padding: 20px;
   }
 
@@ -3430,17 +3430,17 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
 /* Round 38c, phone */
 @media (max-width: 47.9375rem) {
   /* Event: panels keep 20px, same selector shape as the two equal columns rule. */
-  .apex-page .apex-main .hx-pg-page-event .paragraphs-bundles.pb-layout:is(.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout, .hx-sc-band-two-columns.hx-sc-band-two-columns) .pb-two-columns--l6-l6 :is(.pb-col-left, .pb-col-right):not(:has(.pb-grid)) > .pb-layout-col__content > .paragraphs-bundles:has(> .pb-simple__inner),
-  .apex-page .apex-main .hx-pg-page-event .hx-sc-band-two-columns.hx-sc-band-two-columns:last-child .pb-col-right > .pb-layout-col__content > .paragraphs-bundles {
+  .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.pb-layout:is(.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout, .hx-sc-band-two-columns.hx-sc-band-two-columns) .pb-two-columns--l6-l6 :is(.pb-col-left, .pb-col-right):not(:has(.pb-grid)) > .pb-layout-col__content > .paragraphs-bundles:has(> .pb-simple__inner),
+  .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .hx-sc-band-two-columns.hx-sc-band-two-columns:last-child .pb-col-right > .pb-layout-col__content > .paragraphs-bundles {
     padding: 20px;
   }
 
   /* Event: agenda accordion without the extra padding above and below. */
-  body .apex-page .apex-main .hx-pg-page-event .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-sl-accordion--timeline.pb-accordion.pb-accordion.pb-accordion {
+  body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-sl-accordion--timeline.pb-accordion.pb-accordion.pb-accordion {
     padding-block: 0;
   }
 
-  body .apex-page .apex-main .hx-pg-page-event .paragraphs-bundles.pb-accordion.pb-accordion.pb-accordion :is(.pb-is-expand-all, .pb-is-collapse-all) {
+  body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.pb-accordion.pb-accordion.pb-accordion :is(.pb-is-expand-all, .pb-is-collapse-all) {
     margin-block-start: 0;
   }
 }

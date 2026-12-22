@@ -111,24 +111,25 @@
 }
 
 /* Hero buttons (the closing band's buttons are in css/pb/sections.css): the first filled with the button roles, the second outlined. */
-.hx-it-block-apex-corporate-hero-home-hero-statement-i1 a {
+/* The class is doubled to pass PB's link rule outside any layer (.paragraphs-bundles .pb-ui-inner :where(a), 0,2,0), which set teal text on the amber button. */
+.hx-it-block-apex-corporate-hero-home-hero-statement-i1.hx-it-block-apex-corporate-hero-home-hero-statement-i1 a {
   color: var(--r-button-text);
   border-color: var(--r-button-background);
   background-color: var(--r-button-background);
 }
 
-.hx-it-block-apex-corporate-hero-home-hero-statement-i1 a:hover {
+.hx-it-block-apex-corporate-hero-home-hero-statement-i1.hx-it-block-apex-corporate-hero-home-hero-statement-i1 a:hover {
   color: var(--r-button-text-hover);
   background-color: var(--r-button-background-hover);
 }
 
-.hx-it-block-apex-corporate-hero-home-hero-statement-i1 a + a {
+.hx-it-block-apex-corporate-hero-home-hero-statement-i1.hx-it-block-apex-corporate-hero-home-hero-statement-i1 a + a {
   color: var(--r-heading);
   border-color: var(--r-heading);
   background-color: transparent;
 }
 
-.hx-it-block-apex-corporate-hero-home-hero-statement-i1 a + a:hover {
+.hx-it-block-apex-corporate-hero-home-hero-statement-i1.hx-it-block-apex-corporate-hero-home-hero-statement-i1 a + a:hover {
   color: var(--r-background);
   background-color: var(--r-heading);
 }
@@ -275,7 +276,7 @@
 }
 
 .apex-page .apex-main .vvj-pattern.vvjf.vvj-pattern--vvjf-figures .flipbox-item:first-child .flipbox-front {
-  background-image: url("images/corporate-outage-map.svg");
+  background-image: url("../../images/pb-svg-icons/corporate-outage-map-1051a1.svg");
   background-repeat: no-repeat;
   background-position: top 44px center;
   background-size: min(100%, 42rem) auto;
@@ -324,6 +325,15 @@ body:is(.hx-pg-listing-solutions, .hx-pg-page-not-found, .hx-pg-page-sitemap) .a
 
 .apex-page .hx-pg-article-erp-close .hx-sc-features-two-columns-signup,
 .apex-page .hx-pg-about-us .hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-page-careers .hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-page-investor-relations .hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-page-partners-alliances .hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-page-sustainability-esg .hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-landing-chemicals-process .hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-landing-financial-services .hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-landing-industrials .hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-landing-sciences .hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-landing-transport .hx-sc-features-two-columns-picture-text,
 .apex-page .hx-pg-landing-energy .hx-sc-features-two-columns-picture-text {
   --r-background: var(--apex-scheme-secondary);
   --r-text: var(--apex-scheme-ink-light);
@@ -427,16 +437,16 @@ body:is(.hx-pg-listing-solutions, .hx-pg-page-not-found, .hx-pg-page-sitemap) .a
 }
 
 .apex-page .apex-main .paragraphs-bundles.pb-layout:is(.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout, .hx-sc-band-two-columns.hx-sc-band-two-columns):not(.hx-pg-listing-solutions .hx-sc-features-two-columns-layout) .pb-two-columns--l6-l6 :is(.pb-col-left, .pb-col-right):not(:has(.pb-grid)) > .pb-layout-col__content > .paragraphs-bundles:has(> .pb-simple__inner),
-.apex-page .apex-main .hx-pg-page-event .hx-sc-band-two-columns:last-child .pb-col-right > .pb-layout-col__content > .paragraphs-bundles {
+.apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .hx-sc-band-two-columns:last-child .pb-col-right > .pb-layout-col__content > .paragraphs-bundles {
   background-color: #fff;
 }
 
-.apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-about-helena-vasquez) .paragraphs-bundles.pb-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-content__full > .field--name-pb-content-link > a {
+.apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through, .hx-pg-about-helena-vasquez) .paragraphs-bundles.pb-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-content__full > .field--name-pb-content-link > a {
   color: #fff;
   background-color: #ab5d11;
 }
 
-.apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-about-helena-vasquez) .paragraphs-bundles.pb-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-content__full > .field--name-pb-content-link > a:is(:hover, :focus-visible) {
+.apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through, .hx-pg-about-helena-vasquez) .paragraphs-bundles.pb-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-content__full > .field--name-pb-content-link > a:is(:hover, :focus-visible) {
   color: #fff;
   background-color: #004c6a;
 }
@@ -459,7 +469,7 @@ body:is(.hx-pg-listing-solutions, .hx-pg-page-not-found, .hx-pg-page-sitemap) .a
 }
 
 /* Inner pages, round 35: the colors of the list rows and panels. */
-body .apex-page .apex-main .hx-pg-listing-articles .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .views-exposed-form .form-actions :is(button, input) {
+body .apex-page .apex-main :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .views-exposed-form .form-actions :is(button, input) {
   color: var(--r-button-text);
   border-color: var(--r-button-background);
   background: var(--r-button-background);

@@ -213,7 +213,7 @@ body.hx-pg-article-erp-close .apex-main .pb-sl-grid--figures .pb-grid__wrapper.p
   }
 }
 
-body:is(.hx-pg-contact, .hx-pg-service-finance) .apex-main .paragraphs-bundles.pb-sl-links--quick.pb-link .pb-link-section.pb-link-section .field--name-pb-content-link-section-title {
+body:is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an, .hx-pg-service-finance) .apex-main .paragraphs-bundles.pb-sl-links--quick.pb-link .pb-link-section.pb-link-section .field--name-pb-content-link-section-title {
   padding-top: 10px;
   font-size: 1rem;
 }
