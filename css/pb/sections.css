@@ -995,7 +995,7 @@
 }
 
 @media (max-width: 61.99rem) {
-  main {
+  body:not(.path-admin) .apex-page main.apex-main__slot--content {
     --apex-text-base: 1.0625rem;
 
     font-size: var(--apex-text-base);

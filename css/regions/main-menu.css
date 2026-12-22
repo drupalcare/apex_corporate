@@ -31,7 +31,9 @@
   }
 
   .hx-sc-main-menu .hx-sc-menu-call + .apex-menu__toggler {
-    align-self: stretch;
+    align-self: center;
+    padding-block: 0;
+    block-size: calc(var(--apex-px32) + var(--apex-px12));
     border-width: 0 0 0 var(--apex-border-thin);
     border-style: solid;
     border-radius: 0 var(--apex-px2) var(--apex-px2) 0;
