@@ -29,6 +29,13 @@
   color: inherit;
 }
 
+/* The Contact call button's sub-menu arrow takes the button text color (it was link blue on the orange ground, 1.9:1). */
+.hx-sc-main-menu .hx-sc-menu-call + .apex-menu__toggler .apex-menu__toggler-icon,
+.hx-sc-main-menu .hx-sc-menu-call + .apex-menu__toggler .apex-menu__toggler-icon svg {
+  color: inherit;
+  fill: currentColor;
+}
+
 .apex-overlay-search__trigger--open > button {
   color: var(--r-heading);
   border-color: var(--r-border);
