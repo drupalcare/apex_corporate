@@ -4,8 +4,6 @@ _meta:
   uuid: 2fbccb1f-475b-5a37-9992-ed6be58d72aa
   bundle: pb_block
   default_langcode: en
-  depends:
-    5b096a9e-abbb-566c-9dcf-2dc5aa60183e: node
 default:
   status:
     -
@@ -40,14 +38,8 @@ default:
               value: true
           pb_content_body:
             -
-              value: '<p>The margin lives in the few shipments that go wrong. We work on fleet, warehouse and demand planning, with the people who run the depots.</p><dl><dt>2 hours</dt><dd>to a first view, with three of your people</dd><dt>90</dt><dd>days to the check-in, included</dd></dl><p><a href="/solutions/benchmark-study">Read the study</a></p>'
+              value: '<p>The margin lives in the few shipments that go wrong. We work on fleet, warehouse and demand planning, with the people who run the depots.</p><dl><dt>2 hours</dt><dd>to a first view, with three of your people</dd><dt>90</dt><dd>days to the check-in, included</dd></dl><p><a href="/contact-talk-to-sales">Book a 30-minute call</a> <a href="/solutions/benchmark-study">Read the study</a></p>'
               format: fw_basic
-          pb_content_link:
-            -
-              title: 'Book a 30-minute call'
-              options: {  }
-              target_uuid: 5b096a9e-abbb-566c-9dcf-2dc5aa60183e
-              uri: 'internal:/contact-talk-to-sales'
           pb_content_svg_hero:
             -
               value: 'apex_corporate:corporate-sector-logistics-96b299'

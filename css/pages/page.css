@@ -1,0 +1,356 @@
+/* cspell:ignore vvja vvjb */
+/**
+ * @file
+ * APEX Corporate: Basic pages (legal, policy, sitemap and other plain pages).
+ */
+
+/* Slides: image and text side by side. */
+.hx-pg-page-sitemap.hx-pg-page-sitemap.hx-pg-page-sitemap > .node__content {
+  columns: 3 19rem;
+  column-gap: 3rem;
+  padding-inline: 32px;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .paragraphs-bundles.hx-sc-links-link-contents.pb-sl-links .pb-link__inner .pb-content__full.pb-content__full {
+  padding-inline: 0;
+}
+
+.hx-pg-page-sitemap > .node__content > .paragraphs-bundles.hx-sc-intro-simple-intro {
+  column-span: all;
+  margin-inline: -32px;
+}
+
+.hx-pg-page-sitemap > .node__content > .paragraphs-bundles.pb-sl.hx-sc-links-link-contents.hx-sc-links-link-contents {
+  break-inside: avoid;
+  padding-block-end: 2rem;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .paragraphs-bundles.pb-sl-links.hx-sc-links-link-contents .pb-link__inner .pb-content__full.pb-content__full {
+  columns: auto;
+}
+
+.hx-pg-page-sitemap .paragraphs-bundles.hx-sc-links-link-contents h2.pb-content__title.pb-content__title {
+  margin: 0 0 0.5rem;
+  column-span: none;
+  font-size: 1.25rem;
+  break-after: avoid;
+}
+
+.hx-pg-page-sitemap .paragraphs-bundles.pb-sl-links.pb-link.hx-sc-links-link-contents .pb-link-section a {
+  font-size: 1.125rem;
+  line-height: 1.3;
+}
+
+.hx-pg-page-sitemap .paragraphs-bundles.hx-sc-links-link-contents h2.pb-content__title.pb-content__title {
+  line-height: 1;
+}
+
+.hx-pg-page-sitemap .paragraphs-bundles.pb-sl-links.pb-link.hx-sc-links-link-contents .pb-link-section {
+  inline-size: 100%;
+  max-inline-size: none;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap > .node__content > .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
+  margin-block-end: calc(clamp(1.5rem, 1rem + 1.5vw, 2.5rem) + 2rem);
+  padding-block-end: 0;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .paragraphs-bundles.hx-sc-intro-simple-intro h1.pb-content__title {
+  margin-block-end: 0.75rem;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .paragraphs-bundles.hx-sc-intro-simple-intro .field--name-pb-content-body p {
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap.hx-pg-page-sitemap > .node__content {
+  padding-block-end: clamp(2.5rem, 2rem + 2vw, 4rem);
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap.hx-pg-page-sitemap > .node__content {
+  padding-block-start: clamp(1.5rem, 1rem + 2vw, 3rem);
+}
+/* The contact page. */
+@media (min-width: 62rem) {
+  .hx-pg-page-offices .node__content > .paragraphs-bundles.hx-sc-features-grid-entries .pb-grid__wrapper > :nth-child(-n + 2) {
+    grid-column: span 2;
+  }
+
+  .hx-pg-page-offices .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__tablist {
+    flex: 0 0 22%;
+  }
+
+  .hx-pg-page-offices .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel[aria-hidden="false"] {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    align-items: stretch;
+  }
+
+  .hx-pg-page-offices .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel .pb-image {
+    align-self: stretch;
+  }
+
+  .hx-pg-page-offices .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__tabset.pb-u-vertical-tabs .pb-tabs__tablist {
+    flex: 0 0 22%;
+  }
+
+  .hx-pg-page-offices .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel[aria-hidden="false"] > .paragraph--type--simple-bundle {
+    align-content: center;
+    justify-items: start;
+    padding: clamp(20px, 3vw, 48px);
+    background: var(--r-form-background);
+  }
+
+  .hx-pg-page-offices .node__content > .paragraphs-bundles.hx-sc-features-grid-entries .pb-grid__wrapper > .paragraph {
+    padding-block: 16px;
+  }
+
+  .hx-pg-page-offices .node__content > .paragraphs-bundles.hx-sc-features-grid-entries .pb-grid__wrapper > .paragraph h3.pb-content__title {
+    font-size: 1.125rem;
+    line-height: 1.2;
+  }
+
+  .hx-pg-page-offices .node__content > .paragraphs-bundles.hx-sc-features-grid-entries .pb-grid__wrapper > .paragraph .field--name-pb-content-body p {
+    margin-block: 0;
+    line-height: 1.55;
+  }
+
+  .hx-pg-page-offices .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel[aria-hidden="false"] > .pb-image {
+    position: relative;
+    min-height: 0;
+  }
+
+  .hx-pg-page-offices .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel[aria-hidden="false"] > .pb-image .pb-image__wrapper {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    container-type: size;
+  }
+
+  .hx-pg-page-offices .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel[aria-hidden="false"] > .pb-image .pb-svg--art > svg {
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline-start: 50%;
+    width: max(100cqw, 134cqh);
+    height: auto;
+    transform: translate(-50%, -50%);
+  }
+}
+
+/* Small label above a title: uppercase, spaced. */
+.apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(4) {
+  padding-block-end: 5rem;
+}
+
+@media (min-width: 62rem) {
+  .apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(2) {
+    padding-block-end: 3.5rem;
+  }
+
+  .apex-page .hx-pg-page-not-found .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links {
+    padding-block-end: 9rem;
+  }
+
+  .apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(4) {
+    padding-block-start: 7.5rem;
+  }
+
+  .apex-page .hx-pg-page-not-found .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links {
+    padding-block-start: 8rem;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.pb-layout.hx-sc-band-two-columns:last-child .pb-two-columns--l6-l6 {
+    gap: 0;
+  }
+}
+
+/* Page not found: a dark panel and the list of ways on, side by side. */
+body .apex-page .apex-main .hx-pg-page-not-found .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro,
+body .apex-page .apex-main .hx-pg-page-not-found .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-quick-links {
+  border: 1px solid #cfdbe2;
+}
+
+body .apex-page .apex-main .hx-pg-page-not-found .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro :is(.pb-simple__inner, .pb-content__full, h1, .field, p) {
+  margin-inline: 0;
+  padding-inline: 0;
+  border: 0;
+}
+
+body .apex-page .apex-main .hx-pg-page-not-found .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro,
+body .apex-page .apex-main .hx-pg-page-not-found .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-quick-links {
+  margin: 0;
+  padding: 40px clamp(16px, 3.4vw, 48px);
+}
+
+body .apex-page .apex-main .hx-pg-page-not-found .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-quick-links :is(.pb-link__inner, .pb-content__full) {
+  margin: 0;
+  padding: 0;
+}
+
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-page-not-found .node__content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    padding: 44px clamp(16px, 3.4vw, 48px) 60px;
+  }
+
+  body .apex-page .apex-main .hx-pg-page-not-found .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro {
+    display: grid;
+    align-content: center;
+    padding: 48px 52px;
+  }
+
+  body .apex-page .apex-main .hx-pg-page-not-found .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-quick-links {
+    padding: 48px 52px;
+    border-inline-start: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-page-not-found .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-quick-links .pb-content__full {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Site map: no frame around the heading, the columns on the page edge. */
+body .apex-page .apex-main .hx-pg-page-sitemap .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro {
+  margin: 0;
+  padding: 52px clamp(16px, 3.4vw, 48px) 44px;
+  border: 0;
+}
+
+body .apex-page .apex-main .hx-pg-page-sitemap .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro :is(.pb-simple__inner, .pb-content__full, h1, .field, p) {
+  margin-inline: 0;
+  padding-inline: 0;
+  border: 0;
+}
+
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-page-sitemap .node__content {
+    padding-inline: clamp(16px, 3.4vw, 48px);
+  }
+
+  body .apex-page .apex-main .hx-pg-page-sitemap .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro {
+    padding-inline: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-page-sitemap .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-contents {
+    padding-inline: 0;
+  }
+}
+
+/* Phones: the rows, tiles and pictures keep one page margin. */
+@media (max-width: 61.99rem) {
+  body .apex-page .apex-main .hx-pg-page-sitemap .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro {
+    padding-inline: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-page-sitemap .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-contents {
+    padding-inline: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-page-not-found .node__content {
+    padding: 24px 16px 40px;
+  }
+
+  body .apex-page .apex-main .hx-pg-page-not-found .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro,
+  body .apex-page .apex-main .hx-pg-page-not-found .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-quick-links {
+    padding: 28px 24px;
+  }
+}
+
+/* Sign-up band on an article: the words on the page edge. */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-two-columns--l8-l4 .pb-image__wrapper svg {
+    inset-block: 50% auto;
+    inset-inline-start: 0;
+    translate: 0 -50%;
+    inline-size: 100%;
+    block-size: auto;
+  }
+
+  .apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(2) {
+    padding-block-end: 66px;
+  }
+
+  .apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(2) .pb-col-left > .pb-layout-col__content > .paragraphs-bundles {
+    padding-block-end: 0;
+  }
+
+  .apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(4) {
+    padding-block: 66px;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  /* Event: tighter bands and panels. */
+  body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
+    padding-block: 40px;
+  }
+
+  body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:last-child {
+    padding-block: 40px;
+  }
+
+  body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .hx-it-content-page-event-team-speaker-i2.hx-it-content-page-event-team-speaker-i2.hx-it-content-page-event-team-speaker-i2.hx-it-content-page-event-team-speaker-i2.hx-it-content-page-event-team-speaker-i2,
+  body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .hx-it-content-page-event-form-register-i1.hx-it-content-page-event-form-register-i1.hx-it-content-page-event-form-register-i1.hx-it-content-page-event-form-register-i1.hx-it-content-page-event-form-register-i1,
+  body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .hx-it-content-page-event-form-register-i2.hx-it-content-page-event-form-register-i2.hx-it-content-page-event-form-register-i2.hx-it-content-page-event-form-register-i2.hx-it-content-page-event-form-register-i2 {
+    padding: 20px;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.pb-layout:is(.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout, .hx-sc-band-two-columns.hx-sc-band-two-columns) .pb-two-columns--l6-l6 :is(.pb-col-left, .pb-col-right):not(:has(.pb-grid)) > .pb-layout-col__content > .paragraphs-bundles:has(> .pb-simple__inner),
+  .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .hx-sc-band-two-columns.hx-sc-band-two-columns:last-child .pb-col-right > .pb-layout-col__content > .paragraphs-bundles {
+    padding: 20px;
+  }
+
+  /* Event: agenda accordion without the extra padding above and below. */
+  body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-sl-accordion--timeline.pb-accordion.pb-accordion.pb-accordion {
+    padding-block: 0;
+  }
+
+  body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.pb-accordion.pb-accordion.pb-accordion :is(.pb-is-expand-all, .pb-is-collapse-all) {
+    margin-block-start: 0;
+  }
+}
+
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-page-faq .paragraphs-bundles.hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo {
+    padding-block: 15px 66px;
+  }
+
+  body .apex-page .apex-main .hx-pg-page-faq .hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo .pb-sl-accordion {
+    padding-block: 3rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-page-faq .hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo .pb-accordion__heading {
+    margin-block-end: 8.75px;
+  }
+
+  body .apex-page .apex-main .hx-pg-page-faq .hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo .pb-accordion__button {
+    padding-block: 12px;
+    font-size: 1.25rem;
+    line-height: 1.25;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-page-faq .paragraphs-bundles.hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo {
+    padding-block: 12px 40px;
+  }
+
+  body .apex-page .apex-main .hx-pg-page-faq .hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo .pb-sl-accordion {
+    padding-block: 2.44rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-page-faq .hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo .pb-accordion__heading {
+    font-size: 1.1786rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-page-faq .hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band .field--name-pb-content-body {
+    padding-block-end: 12px;
+  }
+
+  body .apex-page .apex-main .hx-pg-page-faq .hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band .field--name-pb-content-body p {
+    line-height: 1.55;
+  }
+}

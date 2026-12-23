@@ -1,0 +1,158 @@
+/* cspell:ignore vvja vvjb */
+/**
+ * @file
+ * APEX Corporate: About pages.
+ */
+
+/* Offices. */
+@media (min-width: 62rem) {
+  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__tabset.pb-u-vertical-tabs .pb-tabs__tablist {
+    flex: 0 0 22%;
+    height: auto;
+  }
+
+  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel[aria-hidden="false"] {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    align-items: stretch;
+  }
+
+  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel[aria-hidden="false"] > .paragraph--type--simple-bundle {
+    align-content: center;
+    justify-items: start;
+    padding: clamp(20px, 3vw, 48px);
+    background: var(--r-form-background);
+  }
+
+  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel[aria-hidden="false"] > .pb-image {
+    position: relative;
+    align-self: stretch;
+    min-height: 0;
+  }
+
+  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel[aria-hidden="false"] > .pb-image .pb-image__wrapper {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    container-type: size;
+  }
+
+  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel[aria-hidden="false"] > .pb-image .pb-svg--art > svg {
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline-start: 50%;
+    width: max(100cqw, 134cqh);
+    height: auto;
+    transform: translate(-50%, -50%);
+  }
+
+  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-tabs-text-side) {
+    padding-block-start: clamp(40px, 4.6vw, 68px);
+    border-block-start: 1px solid var(--r-heading);
+  }
+
+  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-tabs-text-side) .pb-content__full {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    align-items: end;
+    padding-block-end: 20px;
+    border-block-end: 3px solid var(--r-heading);
+  }
+
+  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-tabs-text-side) .pb-content__title {
+    margin-block: 0;
+  }
+
+  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-tabs-text-side) .pb-content__full > :last-child {
+    justify-self: end;
+    text-align: end;
+  }
+
+  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-tabs-text-side) .pb-content__full > :last-child p {
+    margin-block: 0;
+  }
+
+  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-tabs-text-side {
+    padding-block: 12px clamp(40px, 4.6vw, 68px);
+  }
+
+  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel[aria-hidden="false"] .pb-content__title {
+    margin-block: 0 12px;
+    font-size: 1.75rem;
+  }
+
+  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel[aria-hidden="false"] .field--name-pb-content-body p {
+    margin-block: 12px 0;
+    font-size: 1.125rem;
+    line-height: 1.55;
+  }
+
+  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel[aria-hidden="false"] .field--name-pb-content-body p:first-child {
+    margin-block-start: 0;
+  }
+
+  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-features-two-columns-picture-text {
+    padding-block: clamp(40px, 4.6vw, 68px);
+  }
+
+  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-features-grid-icon-stats {
+    padding-block: clamp(40px, 4.6vw, 68px);
+  }
+
+  .apex-page .hx-pg-about-helena-vasquez .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
+    padding-block-end: 0.5rem;
+  }
+
+  .apex-page .hx-pg-about-us .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text {
+    padding-block-start: 3.5rem;
+  }
+}
+
+/* Contact page: the right column is one panel, no second inset. */
+.apex-page .apex-main .hx-pg-about-leadership .paragraphs-bundles.hx-sc-prose-simple:first-child > .pb-ui-inner {
+  margin-inline: clamp(16px, 3.4vw, 48px);
+}
+
+.apex-page .apex-main .hx-pg-about-leadership .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:first-child > .pb-ui-inner > .pb-content__full {
+  padding-inline: 0;
+  padding-block-end: 20px;
+  border-block-end: 3px solid var(--r-heading);
+}
+/* The words first, the picture at the right. */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-about-this-design .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-left.pb-col-left {
+    order: 2;
+  }
+}
+
+/* Phones: the rows, tiles and pictures keep one page margin. */
+@media (max-width: 61.99rem) {
+  body .apex-page .apex-main .hx-pg-about-leadership .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid .pb-3d-flip-box__front .pb-svg--art {
+    position: relative;
+    display: block;
+    overflow: hidden;
+  }
+
+  body .apex-page .apex-main .hx-pg-about-leadership .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid .pb-3d-flip-box__front .pb-svg--art svg {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-end: 0;
+    inline-size: auto;
+    max-inline-size: none;
+    block-size: 100%;
+  }
+}
+
+/* Sign-up band on an article: the words on the page edge. */
+body .apex-page .apex-main .hx-pg-about-leadership .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:first-child > .pb-ui-inner.pb-ui-inner {
+  margin-block: 0;
+}
+
+body .apex-page .apex-main .hx-pg-about-leadership .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:first-child {
+  padding-block: 68px 0;
+}
+
+body .apex-page .apex-main .hx-pg-about-leadership .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid {
+  padding-block-start: 20px;
+}

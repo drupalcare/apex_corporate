@@ -1,7 +1,7 @@
 /* cspell:ignore vvja vvjb */
 /**
  * @file
- * APEX Corporate: the home page content sections, layout, spacing and type only.
+ * APEX Corporate: section layout that applies on every page. Rules for one kind of page are in css/pages/.
  */
 
 /* Hero. */
@@ -18,16 +18,6 @@
 }
 
 /* The selector at 0,4,1 beats the section heading rule below it, which would make this label heading-sized. */
-.hx-pg-home .paragraphs-bundles.hx-it-block-apex-corporate-hero-home-hero-statement-i1 .pb-ui-inner h2 {
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
-  color: var(--r-text);
-  font-size: var(--apex-text-base);
-  font-weight: 500;
-  line-height: 1.4;
-  margin-block: 2.25rem var(--apex-px12);
-}
-
 .hx-it-block-apex-corporate-hero-home-hero-statement-i1 h3 {
   margin-block-end: var(--apex-px8);
   padding-block-start: var(--apex-px14);
@@ -77,6 +67,7 @@
   }
 }
 
+/* The selector at 0,4,1 beats the section heading rule below it, which would make this label heading-sized. */
 .hx-it-block-apex-corporate-hero-home-hero-statement-i1.hx-it-block-apex-corporate-hero-home-hero-statement-i1 a {
   display: inline-flex;
   align-items: center;
@@ -102,7 +93,6 @@
   border-block-start: 1px solid;
   border-block-end: 3px solid;
 }
-
 /* The strip. */
 @media (min-width: 62rem) {
   .paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-band-slideshow-pillar), :has(+ .hx-sc-band-grid), :has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-cards-card-spotlight), :has(+ .hx-sc-rows-vvja-faq)) .pb-content__full {
@@ -137,14 +127,6 @@
 }
 
 /* Section headings. */
-.hx-pg-home .apex-main .paragraphs-bundles .pb-ui-inner h2 {
-  letter-spacing: -0.02em;
-  color: var(--r-heading);
-  font-size: clamp(1.625rem, 1.3rem + 1.2vw, 2.25rem);
-  font-weight: 600;
-  line-height: 1.12;
-}
-
 .paragraphs-bundles.hx-sc-band-slideshow-pillar,
 .paragraphs-bundles.hx-sc-band-grid,
 .paragraphs-bundles.hx-sc-rows-vvjb-ledger,
@@ -206,7 +188,6 @@
   border-color: var(--r-heading);
   background-color: transparent;
 }
-
 /* Phones: buttons stack. */
 @media (max-width: 47.99rem) {
   .hx-it-block-apex-corporate-hero-home-hero-statement-i1 a {
@@ -214,249 +195,13 @@
   }
 }
 
-.hx-pg-home main {
-  --apex-text-base: clamp(0.875rem, 0.838rem + 0.1852vw, 1rem);
-  --apex-text-lg: clamp(0.96rem, 0.8741rem + 0.4296vw, 1.25rem);
-  --apex-text-xl: clamp(1.152rem, 1.0304rem + 0.6081vw, 1.5625rem);
-  --apex-text-2xl: clamp(1.3824rem, 1.2133rem + 0.8455vw, 1.9531rem);
-  --apex-text-3xl: clamp(1.6589rem, 1.427rem + 1.1593vw, 2.4414rem);
-  --apex-text-4xl: clamp(1.9907rem, 1.6763rem + 1.572vw, 3.0518rem);
-}
-
-/* Slides: image and text side by side. */
-@media (min-width: 62rem) {
-  .hx-pg-home .paragraphs-bundles.hx-sc-band-slideshow-pillar .pb-slideshow__slide > .pb-slideshow__slide-inner {
-    display: grid;
-    grid-template-areas: none;
-    grid-template-rows: auto;
-    grid-template-columns: 7fr 5fr;
-    align-items: stretch;
-  }
-
-  .hx-pg-home .paragraphs-bundles.hx-sc-band-slideshow-pillar .pb-slideshow__slide > .pb-slideshow__slide-inner > .paragraphs-bundles:nth-child(1) {
-    grid-area: 1 / 1;
-  }
-
-  .hx-pg-home .paragraphs-bundles.hx-sc-band-slideshow-pillar .pb-slideshow__slide > .pb-slideshow__slide-inner > .paragraphs-bundles:nth-child(2) {
-    grid-area: 1 / 2;
-  }
-
-  .hx-pg-home .paragraphs-bundles.hx-sc-band-slideshow-pillar .pb-slideshow__slide-inner > .pb-simple {
-    display: grid;
-    align-content: center;
-    justify-items: start;
-    padding: clamp(20px, 3vw, 48px);
-  }
-}
-
-@media (min-width: 62rem) {
-  .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-band-slideshow-pillar), :has(+ .hx-sc-band-grid), :has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-cards-card-spotlight), :has(+ .hx-sc-rows-vvja-faq)) .pb-content__full {
-    row-gap: 0;
-  }
-
-  .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-band-slideshow-pillar), :has(+ .hx-sc-band-grid), :has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-cards-card-spotlight), :has(+ .hx-sc-rows-vvja-faq)) .field--name-pb-content-body > p,
-  .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-band-slideshow-pillar), :has(+ .hx-sc-band-grid), :has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-cards-card-spotlight), :has(+ .hx-sc-rows-vvja-faq)) .field--name-pb-content-body > h2 {
-    margin-block: 0;
-  }
-
-  .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-band-slideshow-pillar), :has(+ .hx-sc-band-grid), :has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-cards-card-spotlight), :has(+ .hx-sc-rows-vvja-faq)) .field--name-pb-content-body > p:first-child {
-    margin-block-end: var(--apex-px12);
-    font-size: 1rem;
-    line-height: 1;
-  }
-}
-
-.hx-pg-home .paragraphs-bundles.hx-sc-rows-vvja-faq .vvj-pattern.vvja.vvj-pattern--vvja-faq {
-  padding: 0;
-}
-
-.hx-pg-home .paragraphs-bundles.hx-sc-rows-vvja-faq .vvj-pattern.vvja.vvj-pattern--vvja-faq .global-toggle {
-  display: none;
-}
-
-@media (min-width: 62rem) {
-  .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-band-slideshow-pillar), :has(+ .hx-sc-band-grid), :has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-cards-card-spotlight), :has(+ .hx-sc-rows-vvja-faq)) {
-    padding-block-end: calc(var(--apex-px20) + 16px);
-  }
-}
-
-.hx-pg-page-sitemap.hx-pg-page-sitemap.hx-pg-page-sitemap > .node__content {
-  columns: 3 19rem;
-  column-gap: 3rem;
-  padding-inline: 32px;
-}
-
-.hx-pg-page-sitemap.hx-pg-page-sitemap .paragraphs-bundles.hx-sc-links-link-contents.pb-sl-links .pb-link__inner .pb-content__full.pb-content__full {
-  padding-inline: 0;
-}
-
-.hx-pg-page-sitemap > .node__content > .paragraphs-bundles.hx-sc-intro-simple-intro {
-  column-span: all;
-  margin-inline: -32px;
-}
-
-.hx-pg-page-sitemap > .node__content > .paragraphs-bundles.pb-sl.hx-sc-links-link-contents.hx-sc-links-link-contents {
-  break-inside: avoid;
-  padding-block-end: 2rem;
-}
-
-.hx-pg-page-sitemap.hx-pg-page-sitemap .paragraphs-bundles.pb-sl-links.hx-sc-links-link-contents .pb-link__inner .pb-content__full.pb-content__full {
-  columns: auto;
-}
-
-.hx-pg-page-sitemap .paragraphs-bundles.hx-sc-links-link-contents h2.pb-content__title.pb-content__title {
-  margin: 0 0 0.5rem;
-  column-span: none;
-  font-size: 1.25rem;
-  break-after: avoid;
-}
-
-.hx-pg-page-sitemap .paragraphs-bundles.pb-sl-links.pb-link.hx-sc-links-link-contents .pb-link-section a {
-  font-size: 1.125rem;
-  line-height: 1.3;
-}
-
-.hx-pg-page-sitemap .paragraphs-bundles.hx-sc-links-link-contents h2.pb-content__title.pb-content__title {
-  line-height: 1;
-}
-
-.hx-pg-page-sitemap .paragraphs-bundles.pb-sl-links.pb-link.hx-sc-links-link-contents .pb-link-section {
-  inline-size: 100%;
-  max-inline-size: none;
-}
-
-.hx-pg-page-sitemap.hx-pg-page-sitemap > .node__content > .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
-  margin-block-end: calc(clamp(1.5rem, 1rem + 1.5vw, 2.5rem) + 2rem);
-  padding-block-end: 0;
-}
-
-.hx-pg-page-sitemap.hx-pg-page-sitemap .paragraphs-bundles.hx-sc-intro-simple-intro h1.pb-content__title {
-  margin-block-end: 0.75rem;
-}
-
-.hx-pg-page-sitemap.hx-pg-page-sitemap .paragraphs-bundles.hx-sc-intro-simple-intro .field--name-pb-content-body p {
-  font-size: 1.0625rem;
-  line-height: 1.6;
-}
-
-.hx-pg-page-sitemap.hx-pg-page-sitemap.hx-pg-page-sitemap > .node__content {
-  padding-block-end: clamp(2.5rem, 2rem + 2vw, 4rem);
-}
-
-.hx-pg-page-sitemap.hx-pg-page-sitemap.hx-pg-page-sitemap > .node__content {
-  padding-block-start: clamp(1.5rem, 1rem + 2vw, 3rem);
-}
-
 /* Keep reading: one views-row holds three views-col cards in a 3-column grid. */
-.hx-pg-article-erp-close .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest {
-  padding-block: 0;
-  margin-block: 0;
-}
-
-.hx-pg-article-erp-close .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .view-content:has(> .views-row) {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0 1.5rem;
-  padding-block: 1rem;
-}
-
-.hx-pg-article-erp-close .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .view-content > .views-row {
-  display: block;
-  padding: 0;
-  border: 0;
-}
-
-.hx-pg-article-erp-close .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .views-row .views-field-apex-featured-image img {
-  inline-size: 100%;
-  block-size: auto;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-}
-
-@media (min-width: 48rem) {
-  .hx-pg-article-erp-close .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .views-row .views-field-title {
-    font-size: 1.25rem;
-  }
-}
-
-@media (max-width: 47.99875rem) {
-  .hx-pg-article-erp-close .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .view-content:has(> .views-row) {
-    grid-template-columns: minmax(0, 1fr);
-    row-gap: 2rem;
-  }
-}
-
 .hx-pg-article-erp-close .paragraphs-bundles.pb-sl.pb-sl-grid--figures.hx-sc-features-grid-figures,
 .paragraphs-bundles.pb-sl.pb-sl-two-col--signup.hx-sc-features-two-columns-signup {
   padding-block: clamp(40px, 4.6vw, 68px);
 }
 
-.hx-pg-article-erp-close .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-rows-views-latest) {
-  padding-block: clamp(40px, 4.6vw, 68px) 0;
-  border-block-start: 1px solid var(--r-heading);
-}
-
-.hx-pg-article-erp-close .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-rows-views-latest) .pb-simple__inner {
-  padding: 0;
-}
-
-.hx-pg-article-erp-close .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-rows-views-latest) .pb-content__full {
-  display: grid;
-  grid-template-rows: auto auto;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  align-items: end;
-  padding-block-end: 20px;
-  border-block-end: 3px solid var(--r-heading);
-  gap: 0 0.75rem;
-}
-
-.hx-pg-article-erp-close .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-rows-views-latest) .pb-content__title {
-  grid-row: 1 / span 2;
-  grid-column: 1;
-  margin: 0;
-}
-
-.hx-pg-article-erp-close .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-rows-views-latest) .field--name-pb-content-body,
-.hx-pg-article-erp-close .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-rows-views-latest) .field--name-pb-content-link {
-  grid-column: 2;
-  justify-self: end;
-  text-align: end;
-}
-
-.hx-pg-article-erp-close .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-rows-views-latest) .field--name-pb-content-body p {
-  margin: 0;
-}
-
-.hx-pg-article-erp-close .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest {
-  margin-block-start: 12px;
-  padding-block-end: clamp(40px, 4.6vw, 68px);
-}
-
-@media (max-width: 47.99875rem) {
-  .hx-pg-article-erp-close .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-rows-views-latest) .pb-content__full {
-    grid-template-rows: none;
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .hx-pg-article-erp-close .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-rows-views-latest) .pb-content__title,
-  .hx-pg-article-erp-close .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-rows-views-latest) .field--name-pb-content-body,
-  .hx-pg-article-erp-close .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-rows-views-latest) .field--name-pb-content-link {
-    grid-row: auto;
-    grid-column: 1;
-    justify-self: start;
-    text-align: start;
-  }
-}
-
 /* Article. */
-.hx-pg-article-erp-close .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .views-row .views-field-apex-summary p {
-  margin: 0;
-}
-
-.hx-pg-article-erp-close .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-rows-views-latest) .field--name-pb-content-link a {
-  display: inline-block;
-  padding-block: 10px;
-}
-
 .paragraphs-bundles.pb-sl.pb-sl-two-col--signup.hx-sc-features-two-columns-signup .pb-ui-inner {
   padding: 0;
   border: 0;
@@ -511,211 +256,13 @@
 }
 
 @media (min-width: 48rem) {
-  .hx-pg-article-erp-close .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .views-row .views-field-title h3 {
-    font-size: 1.5625rem;
-    font-weight: 600;
-    line-height: 1.25;
-  }
-
-  .hx-pg-article-erp-close .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-rows-views-latest) .pb-content__title {
-    font-size: 2.25rem;
-    line-height: 1.12;
-  }
-
   .paragraphs-bundles.pb-sl.pb-sl-two-col--signup.hx-sc-features-two-columns-signup .field__item > h2 {
     font-size: 2.25rem;
     line-height: 1.12;
   }
-
-  .hx-pg-article-erp-close .paragraphs-bundles.pb-sl.pb-sl-grid--figures.hx-sc-features-grid-figures .pb-content__title {
-    font-size: 3.05rem;
-    line-height: 1.55;
-  }
-}
-
-@media (max-width: 61.99rem) {
-  .hx-pg-article-erp-close main .paragraphs-bundles.pb-sl-two-col {
-    --apex-text-base: 1.125rem;
-  }
-}
-
-/* The two-column pattern pads each text pane through a :where rule, so this resets it on narrow screens. */
-@media (max-width: 61.99rem) {
-  .hx-pg-article-erp-close main .paragraphs-bundles.pb-sl-two-col:not(.pb-sl-two-col--signup) .pb-simple__inner {
-    padding: 0;
-    border: 0;
-    border-radius: 0;
-    background: none;
-    box-shadow: none;
-  }
-}
-
-/* Search results. */
-.page-view-apex-search .view-apex-search {
-  display: flex;
-  flex-direction: column;
-}
-
-/* Search form first, results line under it; the view prints the line first. */
-.page-view-apex-search .view-apex-search .view-filters {
-  order: -1;
-}
-
-.page-view-apex-search .view-apex-search .view-content {
-  margin-block-start: 1rem;
-  border-block-start: 1px solid var(--r-border);
-}
-
-.page-view-apex-search .view-apex-search .view-content .apex-search-result {
-  margin: 0;
-  border-block-end: 1px solid var(--r-border);
-  font-size: 1.0625rem;
-  padding-block: 1.25rem;
-  padding-inline: 0;
 }
 
 /* PB Content result: title left, excerpt right. */
-.page-view-apex-search .view-apex-search .apex-search-result :is(.node--type-pb-content, .node--type-apex-landing-page) {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  align-items: start;
-  gap: 0.25rem 2.5rem;
-}
-
-.page-view-apex-search .view-apex-search .apex-search-result :is(.node--type-pb-content, .node--type-apex-landing-page) .node__header {
-  margin: 0;
-  padding: 0;
-}
-
-.page-view-apex-search .view-apex-search .apex-search-result :is(.node--type-pb-content, .node--type-apex-landing-page) h3.node__title {
-  margin: 0;
-  font-size: 1.25rem;
-  line-height: 1.3;
-}
-
-.page-view-apex-search .view-apex-search .apex-search-result :is(.node--type-pb-content, .node--type-apex-landing-page) .node__title a {
-  color: var(--r-link);
-}
-
-.page-view-apex-search .view-apex-search .apex-search-result :is(.node--type-pb-content, .node--type-apex-landing-page) .apex-search-result__excerpt {
-  margin: 0;
-}
-
-.page-view-apex-search .view-apex-search .apex-search-result .node--type-apex-landing-page h3.apex-listing__heading {
-  margin: 0;
-  font-size: 1.25rem;
-  line-height: 1.3;
-}
-
-.page-view-apex-search .view-apex-search .apex-search-result .node--type-apex-landing-page .apex-field--media {
-  min-block-size: 0;
-}
-
-.page-view-apex-search .view-apex-search .apex-search-result .node--type-apex-landing-page .apex-field--media img {
-  display: block;
-  inline-size: 4rem;
-  block-size: 4rem;
-  object-fit: cover;
-}
-
-.page-view-apex-search .view-apex-search .apex-search-result .apex-ct {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  align-items: start;
-  gap: 0.25rem 1.5rem;
-}
-
-.page-view-apex-search .view-apex-search .apex-search-result .apex-ct:has(> .apex-ct__media) {
-  grid-template-columns: 4rem minmax(0, 1fr);
-}
-
-.page-view-apex-search .view-apex-search .apex-search-result .apex-ct .apex-ct__media {
-  inline-size: 4rem;
-  margin: 0;
-}
-
-.page-view-apex-search .view-apex-search .apex-search-result .apex-ct .apex-ct__media img {
-  display: block;
-  inline-size: 4rem;
-  block-size: 4rem;
-  object-fit: cover;
-}
-
-.page-view-apex-search .view-apex-search .apex-search-result .apex-ct .apex-ct__body {
-  display: grid;
-  gap: 0.25rem 2.5rem;
-  grid-template-columns: minmax(0, 1fr);
-  padding: 0;
-}
-
-.page-view-apex-search .view-apex-search .apex-search-result .apex-ct h3.apex-listing__heading {
-  margin: 0;
-  font-size: 1.25rem;
-  line-height: 1.3;
-}
-
-.page-view-apex-search .view-apex-search .apex-search-result .apex-ct .apex-ct__summary {
-  margin: 0;
-}
-
-@media (min-width: 48rem) {
-  .page-view-apex-search .view-apex-search .apex-search-result :is(.node--type-pb-content, .node--type-apex-landing-page) {
-    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
-  }
-
-  .page-view-apex-search .view-apex-search .apex-search-result :is(.node--type-pb-content, .node--type-apex-landing-page) .node__content {
-    grid-row: 1;
-    grid-column: 2;
-  }
-
-  .page-view-apex-search .view-apex-search .apex-search-result .apex-ct .apex-ct__body {
-    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
-    align-items: center;
-  }
-}
-
-.page-view-apex-search .pb-sl-links--quick .pb-content__full {
-  grid-template-columns: minmax(0, 1fr);
-}
-
-.page-view-apex-search .view-apex-search .view-filters .form-actions {
-  padding-block-start: 0;
-}
-
-.page-view-apex-search .view-apex-search .view-filters .views-exposed-form {
-  gap: 0;
-  margin: 0;
-  padding: 0;
-}
-
-.page-view-apex-search .view-apex-search .view-header .apex-search-summary {
-  margin: clamp(1.5rem, 1rem + 1.5vw, 2.5rem) 0 0;
-}
-
-.page-view-apex-search .view-apex-search .view-header .apex-search-summary {
-  font-size: 1.0625rem;
-  line-height: inherit;
-}
-
-.page-view-apex-search .hx-sc-intro-block-above-search .paragraphs-bundles.pb-sl-text--intro {
-  padding-block-end: 0;
-}
-
-@media (max-width: 61.99rem) {
-  .hx-pg-article-erp-close main .paragraphs-bundles.pb-link .pb-link-section a {
-    display: flex;
-    align-items: center;
-    min-height: 44px;
-    font-size: 1.0625rem;
-    line-height: 1.55;
-  }
-
-  .hx-pg-article-erp-close .paragraphs-bundles.pb-sl.pb-sl-grid--figures.hx-sc-features-grid-figures .pb-content__title {
-    font-size: 2.06rem;
-    line-height: 1.55;
-  }
-}
-
 .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .view-content:has(> .views-row) {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0 1.5rem;
@@ -741,6 +288,7 @@
   }
 }
 
+/* PB Content result: title left, excerpt right. */
 .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .views-row .views-field-apex-summary p {
   margin: 0;
 }
@@ -842,6 +390,7 @@
   }
 }
 
+/* The contact page. */
 :is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .node__content > .paragraphs-bundles.hx-sc-band-two-columns form.webform-submission-form :is(.form-item-note, .form-item-note-2) p {
   margin-block: 0;
   max-inline-size: 608px;
@@ -878,123 +427,7 @@
     margin-block: 0;
     line-height: 1.55;
   }
-}
 
-@media (min-width: 62rem) {
-  .hx-pg-page-offices .node__content > .paragraphs-bundles.hx-sc-features-grid-entries .pb-grid__wrapper > :nth-child(-n + 2) {
-    grid-column: span 2;
-  }
-
-  .hx-pg-page-offices .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__tablist {
-    flex: 0 0 22%;
-  }
-
-  .hx-pg-page-offices .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel[aria-hidden="false"] {
-    display: grid;
-    grid-template-columns: 3fr 2fr;
-    align-items: stretch;
-  }
-
-  .hx-pg-page-offices .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel .pb-image {
-    align-self: stretch;
-  }
-}
-
-/* Offices. */
-@media (min-width: 62rem) {
-  .hx-pg-page-offices .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__tabset.pb-u-vertical-tabs .pb-tabs__tablist {
-    flex: 0 0 22%;
-  }
-
-  .hx-pg-page-offices .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel[aria-hidden="false"] > .paragraph--type--simple-bundle {
-    align-content: center;
-    justify-items: start;
-    padding: clamp(20px, 3vw, 48px);
-    background: var(--r-form-background);
-  }
-
-  .hx-pg-page-offices .node__content > .paragraphs-bundles.hx-sc-features-grid-entries .pb-grid__wrapper > .paragraph {
-    padding-block: 16px;
-  }
-
-  .hx-pg-page-offices .node__content > .paragraphs-bundles.hx-sc-features-grid-entries .pb-grid__wrapper > .paragraph h3.pb-content__title {
-    font-size: 1.125rem;
-    line-height: 1.2;
-  }
-
-  .hx-pg-page-offices .node__content > .paragraphs-bundles.hx-sc-features-grid-entries .pb-grid__wrapper > .paragraph .field--name-pb-content-body p {
-    margin-block: 0;
-    line-height: 1.55;
-  }
-}
-
-/* Offices. */
-@media (min-width: 62rem) {
-  .hx-pg-page-offices .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel[aria-hidden="false"] > .pb-image {
-    position: relative;
-    min-height: 0;
-  }
-
-  .hx-pg-page-offices .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel[aria-hidden="false"] > .pb-image .pb-image__wrapper {
-    position: absolute;
-    inset: 0;
-    overflow: hidden;
-    container-type: size;
-  }
-
-  .hx-pg-page-offices .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel[aria-hidden="false"] > .pb-image .pb-svg--art > svg {
-    position: absolute;
-    inset-block-start: 50%;
-    inset-inline-start: 50%;
-    width: max(100cqw, 134cqh);
-    height: auto;
-    transform: translate(-50%, -50%);
-  }
-}
-
-@media (min-width: 62rem) {
-  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__tabset.pb-u-vertical-tabs .pb-tabs__tablist {
-    flex: 0 0 22%;
-    height: auto;
-  }
-
-  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel[aria-hidden="false"] {
-    display: grid;
-    grid-template-columns: 3fr 2fr;
-    align-items: stretch;
-  }
-
-  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel[aria-hidden="false"] > .paragraph--type--simple-bundle {
-    align-content: center;
-    justify-items: start;
-    padding: clamp(20px, 3vw, 48px);
-    background: var(--r-form-background);
-  }
-
-  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel[aria-hidden="false"] > .pb-image {
-    position: relative;
-    align-self: stretch;
-    min-height: 0;
-  }
-
-  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel[aria-hidden="false"] > .pb-image .pb-image__wrapper {
-    position: absolute;
-    inset: 0;
-    overflow: hidden;
-    container-type: size;
-  }
-
-  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel[aria-hidden="false"] > .pb-image .pb-svg--art > svg {
-    position: absolute;
-    inset-block-start: 50%;
-    inset-inline-start: 50%;
-    width: max(100cqw, 134cqh);
-    height: auto;
-    transform: translate(-50%, -50%);
-  }
-}
-
-@media (max-width: 61.99rem) {
   body:not(.path-admin) .apex-page main.apex-main__slot--content {
     --apex-text-base: 1.0625rem;
 
@@ -1002,141 +435,7 @@
   }
 }
 
-/* About us. */
-@media (min-width: 62rem) {
-  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-tabs-text-side) {
-    padding-block-start: clamp(40px, 4.6vw, 68px);
-    border-block-start: 1px solid var(--r-heading);
-  }
-
-  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-tabs-text-side) .pb-content__full {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 12px;
-    align-items: end;
-    padding-block-end: 20px;
-    border-block-end: 3px solid var(--r-heading);
-  }
-
-  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-tabs-text-side) .pb-content__title {
-    margin-block: 0;
-  }
-
-  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-tabs-text-side) .pb-content__full > :last-child {
-    justify-self: end;
-    text-align: end;
-  }
-
-  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-prose-simple:has(+ .hx-sc-tabs-text-side) .pb-content__full > :last-child p {
-    margin-block: 0;
-  }
-
-  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-tabs-text-side {
-    padding-block: 12px clamp(40px, 4.6vw, 68px);
-  }
-
-  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel[aria-hidden="false"] .pb-content__title {
-    margin-block: 0 12px;
-    font-size: 1.75rem;
-  }
-
-  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel[aria-hidden="false"] .field--name-pb-content-body p {
-    margin-block: 12px 0;
-    font-size: 1.125rem;
-    line-height: 1.55;
-  }
-
-  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-tabs-text-side .pb-tabs__panel[aria-hidden="false"] .field--name-pb-content-body p:first-child {
-    margin-block-start: 0;
-  }
-
-  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-features-two-columns-picture-text {
-    padding-block: clamp(40px, 4.6vw, 68px);
-  }
-}
-
-/* About us. */
-@media (min-width: 62rem) {
-  .hx-pg-about-us .node__content > .paragraphs-bundles.hx-sc-features-grid-icon-stats {
-    padding-block: clamp(40px, 4.6vw, 68px);
-  }
-}
-
-/* The "How we help" tabs. */
-@media (min-width: 62rem) {
-  article:is(.hx-pg-landing-energy, .hx-pg-landing-industrials, .hx-pg-landing-sciences, .hx-pg-landing-financial-services, .hx-pg-landing-transport, .hx-pg-landing-chemicals-process) .node__content > .paragraphs-bundles.hx-sc-band-tabs-folder .pb-tabs__panel[aria-hidden="false"] {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: stretch;
-  }
-
-  article:is(.hx-pg-landing-energy, .hx-pg-landing-industrials, .hx-pg-landing-sciences, .hx-pg-landing-financial-services, .hx-pg-landing-transport, .hx-pg-landing-chemicals-process) .node__content > .paragraphs-bundles.hx-sc-band-tabs-folder .pb-tabs__panel[aria-hidden="false"] > .paragraph--type--simple-bundle {
-    align-content: center;
-    justify-items: start;
-    padding: 16px 0 16px 28px;
-  }
-
-  article:is(.hx-pg-landing-energy, .hx-pg-landing-industrials, .hx-pg-landing-sciences, .hx-pg-landing-financial-services, .hx-pg-landing-transport, .hx-pg-landing-chemicals-process) .node__content > .paragraphs-bundles.hx-sc-band-tabs-folder .pb-tabs__panel[aria-hidden="false"] > .pb-image {
-    position: relative;
-    align-self: stretch;
-    min-height: 0;
-  }
-
-  article:is(.hx-pg-landing-energy, .hx-pg-landing-industrials, .hx-pg-landing-sciences, .hx-pg-landing-financial-services, .hx-pg-landing-transport, .hx-pg-landing-chemicals-process) .node__content > .paragraphs-bundles.hx-sc-band-tabs-folder .pb-tabs__panel[aria-hidden="false"] > .pb-image .pb-image__wrapper {
-    position: absolute;
-    inset: 0;
-    overflow: hidden;
-    container-type: size;
-  }
-
-  article:is(.hx-pg-landing-energy, .hx-pg-landing-industrials, .hx-pg-landing-sciences, .hx-pg-landing-financial-services, .hx-pg-landing-transport, .hx-pg-landing-chemicals-process) .node__content > .paragraphs-bundles.hx-sc-band-tabs-folder .pb-tabs__panel[aria-hidden="false"] > .pb-image .pb-svg--art > svg {
-    position: absolute;
-    inset-block-start: 50%;
-    inset-inline-start: 50%;
-    width: max(100cqw, 160cqh);
-    height: auto;
-    transform: translate(-50%, -50%);
-  }
-}
-
 /* The six practices tabs. */
-@media (min-width: 62rem) {
-  article.hx-pg-listing-solutions.hx-pg-listing-solutions.hx-pg-listing-solutions .node__content > .paragraphs-bundles.hx-sc-tabs-image-side .pb-tabs__tabset.pb-u-vertical-tabs.pb__992 .pb-tabs__panel[aria-hidden="false"] {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: stretch;
-    padding: 0 32px;
-  }
-
-  article.hx-pg-listing-solutions.hx-pg-listing-solutions.hx-pg-listing-solutions .node__content > .paragraphs-bundles.hx-sc-tabs-image-side .pb-tabs__panel[aria-hidden="false"] > .paragraph--type--simple-bundle {
-    align-content: center;
-    justify-items: start;
-    padding: 16px 0 16px 28px;
-  }
-
-  article.hx-pg-listing-solutions.hx-pg-listing-solutions.hx-pg-listing-solutions .node__content > .paragraphs-bundles.hx-sc-tabs-image-side .pb-tabs__panel[aria-hidden="false"] > .pb-image {
-    position: relative;
-    align-self: stretch;
-    min-height: 0;
-  }
-
-  article.hx-pg-listing-solutions.hx-pg-listing-solutions.hx-pg-listing-solutions .node__content > .paragraphs-bundles.hx-sc-tabs-image-side .pb-tabs__panel[aria-hidden="false"] > .pb-image .pb-image__wrapper {
-    position: absolute;
-    inset: 0;
-    overflow: hidden;
-    container-type: size;
-  }
-
-  article.hx-pg-listing-solutions.hx-pg-listing-solutions.hx-pg-listing-solutions .node__content > .paragraphs-bundles.hx-sc-tabs-image-side .pb-tabs__panel[aria-hidden="false"] > .pb-image .pb-svg--art > svg {
-    position: absolute;
-    inset-block-start: 50%;
-    inset-inline-start: 50%;
-    width: max(100cqw, 160cqh);
-    height: auto;
-    transform: translate(-50%, -50%);
-  }
-}
-
 .apex-page .vvj-pattern.vvj-pattern.vvj-pattern {
   --vvj-font-display: var(--apex-font-heading), var(--apex-font-heading-fallback, sans-serif);
   --vvj-font-ui: var(--apex-font-global);
@@ -1175,6 +474,7 @@
   }
 }
 
+/* An empty label field prints an empty pill. */
 .apex-page .node .paragraphs-bundles.hx-sc-prose-simple-action-band {
   padding-inline: 0;
 }
@@ -1346,14 +646,6 @@
   padding-block-end: 0;
 }
 
-.apex-page .hx-pg-landing-energy .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures {
-  padding-block-end: 0.5rem;
-}
-
-.apex-page .hx-pg-listing-solutions .paragraphs-bundles.hx-sc-features-grid-index.hx-sc-features-grid-index.hx-sc-features-grid-index {
-  padding-block-end: 1rem;
-}
-
 .apex-page .hx-pg-project-halden .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight,
 .apex-page .hx-pg-listing-case-studies .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight,
 .apex-page .hx-pg-listing-solutions .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout,
@@ -1395,14 +687,6 @@
 .apex-page .hx-pg-listing-industries .paragraphs-bundles.hx-sc-rows-vvjb-ledger.hx-sc-rows-vvjb-ledger.hx-sc-rows-vvjb-ledger,
 .apex-page .hx-pg-about-this-design .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text {
   padding-block-end: 4.5rem;
-}
-
-.apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(4) {
-  padding-block-end: 5rem;
-}
-
-.apex-page .hx-pg-service-finance .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
-  padding-block-end: 5.5rem;
 }
 
 .apex-page .hx-pg-listing-solutions .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
@@ -1495,14 +779,6 @@
   padding-block-start: 3rem;
 }
 
-.apex-page .hx-pg-listing-case-studies .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(4) {
-  padding-block-start: 4rem;
-}
-
-.apex-page .hx-pg-listing-solutions .paragraphs-bundles.hx-sc-features-three-columns-layout.hx-sc-features-three-columns-layout.hx-sc-features-three-columns-layout {
-  padding-block-start: 4.5rem;
-}
-
 .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight,
 .apex-page .hx-pg-listing-solutions .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side {
   padding-block-start: 5rem;
@@ -1519,14 +795,6 @@
   .apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout,
   .apex-page .hx-pg-landing-energy .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(7) {
     padding-block-end: 0;
-  }
-
-  .apex-page .hx-pg-about-helena-vasquez .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
-    padding-block-end: 0.5rem;
-  }
-
-  .apex-page .hx-pg-service-finance .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(3) {
-    padding-block-end: 1rem;
   }
 
   .apex-page :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup {
@@ -1552,10 +820,6 @@
     padding-block-end: 3rem;
   }
 
-  .apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(2) {
-    padding-block-end: 3.5rem;
-  }
-
   .apex-page .hx-pg-about-this-design .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards,
   .apex-page .hx-pg-article-erp-close .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup,
   .apex-page :is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
@@ -1576,10 +840,6 @@
     padding-block-end: 4.5rem;
   }
 
-  .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid {
-    padding-block-end: 5rem;
-  }
-
   .apex-page .hx-pg-about-us .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
   .apex-page .hx-pg-listing-solutions .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
   .apex-page .hx-pg-landing-energy .paragraphs-bundles.hx-sc-band-tabs-folder.hx-sc-band-tabs-folder.hx-sc-band-tabs-folder {
@@ -1589,14 +849,6 @@
   .apex-page .hx-pg-listing-solutions .paragraphs-bundles.hx-sc-features-three-columns-layout.hx-sc-features-three-columns-layout.hx-sc-features-three-columns-layout,
   .apex-page .hx-pg-about-this-design .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text {
     padding-block-end: 6rem;
-  }
-
-  .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight {
-    padding-block-end: 7.5rem;
-  }
-
-  .apex-page .hx-pg-page-not-found .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links {
-    padding-block-end: 9rem;
   }
 
   .apex-page .hx-pg-listing-solutions .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout,
@@ -1639,17 +891,9 @@
     padding-block-start: 2rem;
   }
 
-  .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
-    padding-block-start: 2.5rem;
-  }
-
   .apex-page .hx-pg-listing-industries .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(3),
   .apex-page .hx-pg-landing-energy .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text {
     padding-block-start: 3rem;
-  }
-
-  .apex-page .hx-pg-about-us .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text {
-    padding-block-start: 3.5rem;
   }
 
   .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(1),
@@ -1693,10 +937,6 @@
     padding-block-start: 4.5rem;
   }
 
-  .apex-page .hx-pg-project-halden .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight {
-    padding-block-start: 4.14rem;
-  }
-
   .apex-page .hx-pg-listing-case-studies .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight,
   .apex-page .hx-pg-about-leadership .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
   .apex-page .hx-pg-about-helena-vasquez .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout,
@@ -1705,26 +945,12 @@
     padding-block-start: 6rem;
   }
 
-  .apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(4) {
-    padding-block-start: 7.5rem;
-  }
-
-  .apex-page .hx-pg-page-not-found .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links {
-    padding-block-start: 8rem;
-  }
-
-  .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight {
-    padding-block-start: 8.5rem;
-  }
-
   .apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout,
   .apex-page .hx-pg-landing-energy .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(7),
   .apex-page .hx-pg-page-not-found .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
     padding-block-start: 10rem;
   }
-}
 
-@media (min-width: 62rem) {
   :is(.apex-page .hx-pg-about-this-design .hx-sc-prose-simple, .apex-page .hx-pg-article-announcement .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-project-halden .hx-sc-prose-simple:nth-child(5), .apex-page .hx-pg-project-halden .hx-sc-prose-simple:nth-child(7), .apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .hx-sc-prose-simple, .apex-page .hx-pg-page-faq .hx-sc-prose-simple, .apex-page .hx-pg-listing-case-studies .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-listing-industries .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-landing-energy .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-landing-energy .hx-sc-prose-simple:nth-child(4), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(5), .apex-page .hx-pg-listing-solutions .hx-sc-prose-simple:nth-child(7), .apex-page .hx-pg-page-offices .hx-sc-prose-simple:nth-child(1), .apex-page .hx-pg-page-offices .hx-sc-prose-simple:nth-child(3), .apex-page .hx-pg-about-helena-vasquez .hx-sc-prose-simple:nth-child(3), .apex-page .hx-pg-service-finance .hx-sc-prose-simple:nth-child(2), .apex-page .hx-pg-service-finance .hx-sc-prose-simple:nth-child(5)) .pb-content__full {
     display: grid;
     grid-template-rows: 1fr auto auto;
@@ -1758,71 +984,7 @@
   }
 }
 
-.hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-band-slideshow-pillar), :has(+ .hx-sc-band-grid), :has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-cards-card-spotlight), :has(+ .hx-sc-rows-vvja-faq)) {
-  --apex-region-padding-inline: 0px;
-
-  padding-block-end: 0;
-  padding-inline: clamp(16px, 3.4vw, 48px);
-  border-block-end: 0;
-}
-
-.hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-band-slideshow-pillar), :has(+ .hx-sc-band-grid), :has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-cards-card-spotlight), :has(+ .hx-sc-rows-vvja-faq)) .pb-content__full {
-  padding-block-end: 20px;
-  border-block-end: 3px solid;
-}
-
-.hx-pg-home .paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > p:first-child:has(+ h2) {
-  font-weight: 600;
-}
-
-/* Arrow links and the filled button. */
-.hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-band-slideshow-pillar), :has(+ .hx-sc-band-grid), :has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-cards-card-spotlight), :has(+ .hx-sc-rows-vvja-faq)) .field--name-pb-content-link a,
-.hx-pg-home .paragraphs-bundles.hx-sc-band-slideshow-pillar .pb-slideshow__slide .field--name-pb-content-link a {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-weight: 600;
-}
-
-.hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-band-slideshow-pillar), :has(+ .hx-sc-band-grid), :has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-cards-card-spotlight), :has(+ .hx-sc-rows-vvja-faq)) .field--name-pb-content-link a::after,
-.hx-pg-home .paragraphs-bundles.hx-sc-band-slideshow-pillar .pb-slideshow__slide .field--name-pb-content-link a::after {
-  content: "\2192" / "";
-}
-
-.hx-pg-home .paragraphs-bundles.hx-sc-band-slideshow-pillar .pb-slideshow__slide .field--name-pb-content-link a {
-  margin-block-start: 12px;
-  text-decoration: none;
-  border-radius: 2px;
-  min-block-size: 48px;
-  padding-inline: 22px;
-}
-
-/* Slide text beside the picture: its own panel, padded. */
-@media (min-width: 62rem) {
-  .hx-pg-home .paragraphs-bundles.hx-sc-band-slideshow-pillar .pb-slideshow__slide > .pb-slideshow__slide-inner > .paragraph--type--simple-bundle {
-    align-content: center;
-    padding: clamp(20px, 3vw, 48px);
-  }
-}
-
-.hx-pg-home .paragraphs-bundles.hx-sc-band-slideshow-pillar .pb-slideshow__slide .field--name-pb-content-body > p:first-child {
-  margin-block-end: 8px;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
-  font-weight: 600;
-}
-
 /* Sector cards. */
-.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-band-grid .pb-3d-flip-box .pb-ui-inner h3 {
-  font-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
-  font-weight: 600;
-  line-height: 1.25;
-}
-
-.hx-pg-home .paragraphs-bundles.hx-sc-rows-vvjb-ledger {
-  --apex-region-padding-inline: 0px;
-}
-
 .apex-page .vvj-pattern.vvj-pattern.vvjb.vvj-pattern--vvjb-ledger .vvjb-carousel-wrapper {
   inline-size: 100%;
   max-inline-size: none;
@@ -1875,76 +1037,6 @@
 }
 
 /* Phones: the slide text keeps room inside its white panel. */
-@media (max-width: 61.99rem) {
-  .hx-pg-home .paragraphs-bundles.hx-sc-band-slideshow-pillar .pb-slideshow__slide > .pb-slideshow__slide-inner > .paragraph--type--simple-bundle {
-    padding: 20px;
-  }
-}
-
-.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout {
-  --apex-region-padding-inline: 0px;
-
-  padding: clamp(40px, 4.6vw, 68px) clamp(16px, 3.4vw, 48px);
-}
-
-.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout .field--name-pb-content-body > h2 {
-  margin: 0;
-}
-
-.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout dl {
-  margin: 20px 0 0;
-  border-block-start: 3px solid;
-}
-
-.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout dt {
-  margin: 0;
-  padding-block-start: 18px;
-  font-family: var(--apex-font-heading);
-  font-size: 1.25rem;
-  font-weight: 600;
-  line-height: 1.4;
-}
-
-.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout dd {
-  margin: 0;
-  padding-block-end: 18px;
-  border-block-end: 1px solid;
-}
-
-.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout dd a {
-  display: table;
-  margin-block-start: 8px;
-  font-weight: 600;
-}
-
-.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout dd a::after {
-  content: " \2192" / "";
-}
-
-@media (min-width: 48rem) {
-  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout dl {
-    display: grid;
-    grid-template-columns: 200px minmax(0, 1fr);
-  }
-
-  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout dt {
-    align-content: center;
-    padding-block: 18px;
-    border-block-end: 1px solid;
-  }
-
-  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout dd {
-    padding-block: 18px;
-  }
-}
-
-@media (min-width: 62rem) {
-  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout .pb-two-columns.pb-two-columns.pb-two-columns {
-    grid-template-columns: 3fr 2fr;
-    gap: 56px;
-  }
-}
-
 .apex-page .apex-main .paragraphs-bundles.pb-sl-two-col--signup.hx-sc-features-two-columns-signup {
   padding-block: clamp(40px, 4.6vw, 68px);
 }
@@ -1959,17 +1051,6 @@
 }
 
 /* Home: closing band buttons. */
-@media (min-width: 48rem) {
-  .apex-page .hx-pg-home .paragraphs-bundles.paragraph--type--simple-bundle.pb-pattern--simple-action-band.hx-sc-prose-simple-action-band .field--name-pb-content-link {
-    grid-row: 1;
-  }
-
-  .apex-page .hx-pg-home .paragraphs-bundles.paragraph--type--simple-bundle.pb-pattern--simple-action-band.hx-sc-prose-simple-action-band .field--name-pb-content-link-secondary {
-    grid-row: 2;
-    align-self: start;
-  }
-}
-
 .apex-page .apex-main .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid .pb-pattern--3d-flip-box-hinge .pb-content__full > .field--name-pb-content-body > p:first-child,
 .apex-page .apex-main .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid .pb-pattern--3d-flip-box-hinge .pb-content__full > .field--name-pb-content-link > a,
 .apex-page .apex-main .paragraphs-bundles.hx-sc-band-slideshow-pillar.hx-sc-band-slideshow-pillar .pb-ui-row.pb-slideshow__slide-inner > .pb-ui-row.pb-slideshow__title,
@@ -2089,12 +1170,6 @@
   line-height: 1.4;
 }
 
-.apex-page .hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-content__full > .field--name-pb-content-body > p:first-child,
-.apex-page .hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > p:first-child {
-  font-weight: 500;
-  line-height: 1;
-}
-
 .apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through):is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-content__full > .field--name-pb-content-link > a,
 .apex-page .hx-pg-about-helena-vasquez.hx-pg-about-helena-vasquez .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-content__full > .field--name-pb-content-link > a,
 .apex-page .hx-pg-page-offices.hx-pg-page-offices .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side .pb-content__full > .field--name-pb-content-link > a {
@@ -2189,15 +1264,12 @@
     order: 2;
   }
 
-  .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.pb-layout.hx-sc-band-two-columns:last-child .pb-two-columns--l6-l6 {
-    gap: 0;
-  }
-
   .apex-page .apex-main .paragraphs-bundles.pb-layout.hx-sc-features-two-columns-picture-text .pb-two-columns {
     gap: 0;
   }
 }
 
+/* Inner pages. */
 .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through, .hx-pg-about-helena-vasquez) .paragraphs-bundles.pb-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-content__full > .field--name-pb-content-link > a {
   display: inline-block;
   padding: 12px 22px;
@@ -2234,6 +1306,7 @@
   }
 }
 
+/* Inner pages. */
 .apex-page .apex-main .paragraphs-bundles.pb-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-two-columns--l8-l4 .field--name-pb-content-body:has(> h2:only-child) {
   padding-block-end: 16px;
   border-block-end: 3px solid var(--r-heading);
@@ -2302,81 +1375,9 @@
   .apex-page .apex-main .hx-sc-prose-simple .field--name-pb-content-body > ol:has(> li > p) {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
-
-  .apex-page .apex-main .hx-pg-article-erp-close .hx-sc-features-two-columns-sticky-aside .pb-col-right .field--name-pb-content-body:has(> h2) {
-    display: grid;
-    grid-template-columns: minmax(0, 4fr) minmax(0, 9fr);
-    column-gap: 40px;
-    max-inline-size: none;
-  }
-
-  .apex-page .apex-main .hx-pg-article-erp-close .hx-sc-features-two-columns-sticky-aside .pb-col-right .field--name-pb-content-body > h2 {
-    grid-row: 1 / span 4;
-  }
-
-  .apex-page .apex-main .hx-pg-article-erp-close .hx-sc-features-two-columns-sticky-aside .pb-col-right .field--name-pb-content-body > p {
-    grid-column: 2;
-    max-inline-size: 38rem;
-  }
-}
-
-/* Case studies: list side room. */
-.apex-page .apex-main .hx-pg-listing-case-studies .paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette {
-  padding-inline: clamp(16px, 3.4vw, 48px);
 }
 
 /* Energy: five figures. */
-.apex-page .apex-main .hx-pg-landing-energy .hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures .vvj-flipbox,
-.apex-page .apex-main .hx-pg-landing-energy .hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures :is(vvjf-flipbox, .flipbox-inner) {
-  inline-size: 100%;
-  max-inline-size: none;
-}
-
-.apex-page .apex-main .hx-pg-landing-energy .hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures .flipbox-item:not(:first-child) .vvj-count {
-  white-space: nowrap;
-  font-size: 4.5rem;
-}
-
-@media (min-width: 62rem) {
-  .apex-page .apex-main .hx-pg-listing-solutions .paragraphs-bundles.pb-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-two-columns.pb-two-columns--l6-l6 {
-    grid-template-columns: minmax(0, 1fr);
-    grid-auto-flow: row;
-    gap: 28px;
-  }
-
-  .apex-page .apex-main .hx-pg-listing-solutions .paragraphs-bundles.pb-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-col-left .pb-content__full {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    align-items: end;
-    padding-block-end: 20px;
-    border-block-end: 3px solid;
-  }
-
-  .apex-page .apex-main .hx-pg-listing-solutions .paragraphs-bundles.pb-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-col-left .pb-content__title {
-    grid-row: 1 / 3;
-  }
-
-  .apex-page .apex-main .hx-pg-listing-solutions .paragraphs-bundles.pb-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-col-left .field--name-pb-content-link {
-    text-align: end;
-  }
-
-  .apex-page .apex-main .hx-pg-listing-solutions .paragraphs-bundles.pb-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
-    padding-block: 66px;
-  }
-}
-
-.apex-page .apex-main .hx-pg-listing-solutions .paragraphs-bundles.pb-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-col-left .paragraphs-bundles.paragraphs-bundles {
-  padding: 0;
-}
-
-.apex-page .apex-main .hx-pg-listing-solutions .hx-sc-features-three-columns-layout .pb-content__title--below {
-  padding: 24px 24px 0;
-}
-
-.apex-page .apex-main .hx-pg-listing-solutions .paragraphs-bundles.pb-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-col-left :is(.pb-simple__inner, .pb-content__full) {
-  inline-size: 100%;
-}
-
 .apex-page .apex-main .paragraphs-bundles.pb-layout:is(.hx-sc-features-two-columns-layout, .hx-sc-band-two-columns) .pb-two-columns--l6-l6 .paragraphs-bundles > .pb-simple__inner {
   flex: 0 0 auto;
   block-size: auto;
@@ -2387,18 +1388,8 @@
   border-block-end: 3px solid var(--r-heading);
 }
 
-/* Case studies: the "all" link closes the list. */
-.apex-page .apex-main .hx-pg-listing-case-studies .hx-sc-rows-views-gazette + .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple {
-  padding-block: 0 48px;
-  border: 0;
-}
-
 /* Contact page: the right column is one panel, no second inset. */
 .apex-page .apex-main :is(.hx-pg-contact, .hx-pg-page-request-a-proposal-an) .paragraphs-bundles.pb-layout.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-two-columns--l6-l6 .pb-layout-col__content > .paragraphs-bundles.paragraphs-bundles:has(> .pb-simple__inner) {
-  padding: 0;
-}
-
-.apex-page .apex-main .hx-pg-listing-solutions .paragraphs-bundles.pb-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-two-columns--l6-l6 > .pb-col-left > .pb-layout-col__content > .paragraphs-bundles:has(> .pb-simple__inner) {
   padding: 0;
 }
 
@@ -2406,16 +1397,6 @@
 .apex-page .apex-main .hx-pg-service-finance .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns,
 .apex-page .apex-main .hx-pg-project-halden .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns {
   padding-block-end: 64px;
-}
-
-.apex-page .apex-main .hx-pg-about-leadership .paragraphs-bundles.hx-sc-prose-simple:first-child > .pb-ui-inner {
-  margin-inline: clamp(16px, 3.4vw, 48px);
-}
-
-.apex-page .apex-main .hx-pg-about-leadership .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:first-child > .pb-ui-inner > .pb-content__full {
-  padding-inline: 0;
-  padding-block-end: 20px;
-  border-block-end: 3px solid var(--r-heading);
 }
 
 /* Card icons. */
@@ -2426,7 +1407,6 @@
 }
 
 /* Inner pages: list rows, panels and spacing. */
-
 body .apex-page .apex-main :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain {
   padding: 64px clamp(16px, 3.4vw, 48px) 72px;
 }
@@ -2517,10 +1497,7 @@ body .apex-page .apex-main :is(.hx-pg-listing-articles, .hx-pg-landing-apex-anno
     grid-area: 1 / 4 / 3 / 5;
     align-self: center;
   }
-}
 
-/* Closing band: the buttons start level with the heading. */
-@media (min-width: 62rem) {
   body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band:has(.field--name-pb-content-link-secondary) .pb-content__full {
     grid-template-rows: auto 1fr;
     align-items: start;
@@ -2540,87 +1517,6 @@ body .apex-page .apex-main :is(.hx-pg-listing-articles, .hx-pg-landing-apex-anno
   body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band:not(:has(.field--name-pb-content-link-secondary)) .field--name-pb-content-link {
     grid-row: 1 / span 2;
     align-self: center;
-  }
-}
-
-/* Page not found: a dark panel and the list of ways on, side by side. */
-body .apex-page .apex-main .hx-pg-page-not-found .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro,
-body .apex-page .apex-main .hx-pg-page-not-found .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-quick-links {
-  border: 1px solid #cfdbe2;
-}
-
-body .apex-page .apex-main .hx-pg-page-not-found .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro :is(.pb-simple__inner, .pb-content__full, h1, .field, p) {
-  margin-inline: 0;
-  padding-inline: 0;
-  border: 0;
-}
-
-body .apex-page .apex-main .hx-pg-page-not-found .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro,
-body .apex-page .apex-main .hx-pg-page-not-found .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-quick-links {
-  margin: 0;
-  padding: 40px clamp(16px, 3.4vw, 48px);
-}
-
-body .apex-page .apex-main .hx-pg-page-not-found .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-quick-links :is(.pb-link__inner, .pb-content__full) {
-  margin: 0;
-  padding: 0;
-}
-
-@media (min-width: 62rem) {
-  body .apex-page .apex-main .hx-pg-page-not-found .node__content {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    padding: 44px clamp(16px, 3.4vw, 48px) 60px;
-  }
-
-  body .apex-page .apex-main .hx-pg-page-not-found .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro {
-    display: grid;
-    align-content: center;
-    padding: 48px 52px;
-  }
-
-  body .apex-page .apex-main .hx-pg-page-not-found .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-quick-links {
-    padding: 48px 52px;
-    border-inline-start: 0;
-  }
-
-  body .apex-page .apex-main .hx-pg-page-not-found .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-quick-links .pb-content__full {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-  }
-}
-
-/* Site map: no frame around the heading, the columns on the page edge. */
-body .apex-page .apex-main .hx-pg-page-sitemap .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro {
-  margin: 0;
-  padding: 52px clamp(16px, 3.4vw, 48px) 44px;
-  border: 0;
-}
-
-body .apex-page .apex-main .hx-pg-page-sitemap .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro :is(.pb-simple__inner, .pb-content__full, h1, .field, p) {
-  margin-inline: 0;
-  padding-inline: 0;
-  border: 0;
-}
-
-@media (min-width: 62rem) {
-  body .apex-page .apex-main .hx-pg-page-sitemap .node__content {
-    padding-inline: clamp(16px, 3.4vw, 48px);
-  }
-
-  body .apex-page .apex-main .hx-pg-page-sitemap .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro {
-    padding-inline: 0;
-  }
-
-  body .apex-page .apex-main .hx-pg-page-sitemap .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-contents {
-    padding-inline: 0;
-  }
-}
-
-/* The words first, the picture at the right. */
-@media (min-width: 62rem) {
-  body .apex-page .apex-main .hx-pg-about-this-design .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-left.pb-col-left {
-    order: 2;
   }
 }
 
@@ -2651,6 +1547,7 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
   }
 }
 
+/* Folder tabs: the picture in full beside a white panel. */
 body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-tabs-folder.hx-sc-band-tabs-folder.hx-sc-band-tabs-folder > .pb-ui-inner.pb-ui-inner.pb-ui-inner {
   padding-block: 0;
 }
@@ -2670,16 +1567,6 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
 }
 
 /* Dark ledger: the figure at the right, the heading on the page edge. */
-body .apex-page .apex-main .hx-pg-listing-industries .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvjb-ledger.hx-sc-rows-vvjb-ledger.hx-sc-rows-vvjb-ledger .vvjb-item .vvj-kicker {
-  grid-area: 1 / 3 / -1 / 4;
-  align-self: center;
-  justify-self: end;
-}
-
-body .apex-page .apex-main .hx-pg-listing-industries .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvjb-ledger.hx-sc-rows-vvjb-ledger.hx-sc-rows-vvjb-ledger .vvjb-item .vvj-media {
-  display: none;
-}
-
 body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-rows-vvja-faq), :has(+ .hx-sc-band-grid)):not(:has(+ .hx-sc-rows-vvja-faq)) > .pb-ui-inner.pb-ui-inner {
   padding-inline: 0;
 }
@@ -2694,11 +1581,6 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
 
 body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-rows-vvja-faq), :has(+ .hx-sc-band-grid)) > .pb-ui-inner > .pb-content__full :is(h2, .field--name-pb-content-title) {
   padding-inline: 0;
-}
-
-body .apex-page .apex-main .hx-pg-listing-industries .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-rows-vvjb-ledger) > .pb-ui-inner > .pb-content__full {
-  padding-block-end: 20px;
-  border-block-end: 3px solid currentColor;
 }
 
 @media (min-width: 62rem) {
@@ -2720,6 +1602,7 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
   }
 }
 
+/* Rows beside a picture start right under their heading. */
 body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats .pb-icon__header .icon-wrapper {
   inline-size: 64px;
   block-size: 64px;
@@ -2737,7 +1620,6 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
 body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats .field--name-pb-content-body p {
   margin-block: 0;
 }
-
 /* Steps beside a picture: the picture wider, the steps at the top. */
 @media (min-width: 62rem) {
   body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through, .hx-pg-service-finance) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-two-columns--l8-l4 {
@@ -2763,6 +1645,7 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
   }
 }
 
+/* Steps beside a picture: the picture wider, the steps at the top. */
 body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through, .hx-pg-service-finance) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-sl-accordion--timeline.pb-accordion.pb-accordion {
   padding-block-start: 12px;
 }
@@ -2775,7 +1658,6 @@ body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webin
 body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through, .hx-pg-service-finance) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-sl-accordion--timeline .pb-grid__expand-button {
   padding-block: 0;
 }
-
 /* Phones: the rows, tiles and pictures keep one page margin. */
 @media (max-width: 61.99rem) {
   .apex-page .apex-nav-footer .apex-menu__menubar--footer.apex-menu__menubar--footer {
@@ -2795,44 +1677,12 @@ body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webin
     padding-inline: 0;
   }
 
-  body .apex-page .apex-main .hx-pg-page-sitemap .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro {
-    padding-inline: 0;
-  }
-
-  body .apex-page .apex-main .hx-pg-page-sitemap .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-contents {
-    padding-inline: 0;
-  }
-
   body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures .vvjf.vvj-pattern--vvjf-figures.vvj-pattern--vvjf-figures {
     padding-inline: 16px;
   }
 
-  body .apex-page .apex-main .hx-pg-page-not-found .node__content {
-    padding: 24px 16px 40px;
-  }
-
-  body .apex-page .apex-main .hx-pg-page-not-found .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro,
-  body .apex-page .apex-main .hx-pg-page-not-found .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-quick-links {
-    padding: 28px 24px;
-  }
-
   body .apex-page .apex-main :is(.hx-pg-service-finance, .hx-pg-listing-solutions) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-3d-flip-box__scene {
     max-block-size: calc((100vw - 32px) * 0.625);
-  }
-
-  body .apex-page .apex-main .hx-pg-about-leadership .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid .pb-3d-flip-box__front .pb-svg--art {
-    position: relative;
-    display: block;
-    overflow: hidden;
-  }
-
-  body .apex-page .apex-main .hx-pg-about-leadership .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid .pb-3d-flip-box__front .pb-svg--art svg {
-    position: absolute;
-    inset-block: 0;
-    inset-inline-end: 0;
-    inline-size: auto;
-    max-inline-size: none;
-    block-size: 100%;
   }
 }
 
@@ -2853,54 +1703,22 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
 }
 
 /* Sign-up band on an article: the words on the page edge. */
-body .apex-page .apex-main .hx-pg-article-erp-close .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup {
-  margin-block-end: calc(-1 * var(--apex-region-padding-block, 24px));
-  padding-inline: 0;
-}
-
 body .apex-page .apex-main :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup {
   padding-block-end: 68px;
-}
-
-body .apex-page .apex-main .hx-pg-article-erp-close .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-grid-figures.hx-sc-features-grid-figures.hx-sc-features-grid-figures .pb-simple__inner > .pb-content__full {
-  padding-inline: 0;
-}
-
-body .apex-page .apex-main .hx-pg-article-erp-close .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right .field--name-pb-content-body :is(h2, p) {
-  margin-block: 0 12px;
-}
-
-body .apex-page .apex-main .hx-pg-about-leadership .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:first-child > .pb-ui-inner.pb-ui-inner {
-  margin-block: 0;
-}
-
-body .apex-page .apex-main .hx-pg-about-leadership .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:first-child {
-  padding-block: 68px 0;
 }
 
 body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through, .hx-pg-service-finance) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-two-columns--l8-l4 .pb-image__wrapper {
   margin-block-start: 6px;
 }
 
-body .apex-page .apex-main .hx-pg-about-leadership .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid {
-  padding-block-start: 20px;
-}
-
 @media (min-width: 62rem) {
-  body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-two-columns--l8-l4 .pb-image__wrapper svg {
-    inset-block: 50% auto;
-    inset-inline-start: 0;
-    translate: 0 -50%;
-    inline-size: 100%;
-    block-size: auto;
-  }
-
   body .apex-page .apex-main :is(.hx-pg-listing-articles, .hx-pg-landing-apex-announcements, .hx-pg-landing-apex-case-studies, .hx-pg-landing-apex-resources, .hx-pg-landing-apex-testimonials) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-plain.hx-sc-rows-views-plain.hx-sc-rows-views-plain .exposed-form.exposed-form {
     inline-size: 100%;
     max-inline-size: none;
   }
 }
 
+/* Sign-up band on an article: the words on the page edge. */
 .path-user-login.path-user-login {
   --apex-auth-max-width: none;
 }
@@ -3043,675 +1861,10 @@ body:is(.path-user-login, .path-user-password).path-user .apex-page .apex-main .
   }
 }
 
-body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-search-result__excerpt,
-body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .node__content {
-  padding: 0;
-  border: 0;
-  background: none;
-  box-shadow: none;
-}
-
-body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result.apex-search-result {
-  border-inline: 0;
-  border-radius: 0;
-  background: none;
-}
-
-@media (min-width: 48rem) {
-  body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-ct.apex-ct {
-    border: 0;
-    background: none;
-  }
-
-  body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-ct.apex-ct:has(> .apex-ct__media) {
-    grid-template-columns: minmax(0, 1fr) 4rem;
-  }
-
-  body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-ct .apex-ct__media.apex-ct__media {
-    grid-area: 1 / 2;
-  }
-
-  body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-ct .apex-ct__body.apex-ct__body {
-    display: grid;
-    grid-area: 1 / 1;
-    grid-template-columns: calc(40% + 2.25rem) minmax(0, 1fr);
-    align-content: start;
-    padding: 0;
-    gap: 0 1.5rem;
-  }
-
-  body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-ct:not(:has(> .apex-ct__media)) .apex-ct__body.apex-ct__body {
-    grid-template-columns: calc(40% - 0.6rem) minmax(0, 1fr);
-  }
-
-  body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-ct .apex-ct__body.apex-ct__body > * {
-    grid-column: 1;
-    margin: 0;
-  }
-
-  body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-ct .apex-ct__body.apex-ct__body > .apex-ct__summary {
-    grid-row: 1 / span 5;
-    grid-column: 2;
-  }
-}
-
-body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-ct h3.apex-listing__heading a {
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
-}
-
-body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .apex-main__slot--content.apex-main__slot--content > .apex-main__slot-inner.apex-main__slot-inner {
-  padding-inline: 0;
-}
-
-body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro,
-body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro > .pb-simple__inner {
-  padding-inline: 0;
-  margin-inline: 0;
-  border: 0;
-}
-
-body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-filters .views-exposed-form.views-exposed-form,
-body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-filters .exposed-form.exposed-form {
-  display: block;
-  inline-size: 100%;
-  max-inline-size: none;
-}
-
-body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-filters .exposed-form.exposed-form {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 12px 16px;
-  align-items: end;
-}
-
-body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-filters .exposed-form :is(.form-item, .form-actions) {
-  inline-size: 100%;
-  margin: 0;
-  padding: 0;
-  border: 0;
-}
-
-body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-filters .exposed-form label {
-  font-weight: 700;
-}
-
-body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-filters .exposed-form input {
-  inline-size: 100%;
-  min-block-size: 48px;
-  margin: 0;
-}
-
-body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-filters .exposed-form input.form-submit {
-  padding: 10px 26px;
-  border: 0;
-  border-radius: 2px;
-  font-weight: 700;
-}
-
-@media (min-width: 62rem) {
-  .hx-pg-article-announcement .apex-hero .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns {
-    padding-block: 78px 66px;
-  }
-
-  .hx-pg-article-announcement .apex-hero .pb-two-columns--l8-l4.pb-two-columns--l8-l4 {
-    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
-    align-items: stretch;
-    column-gap: 56px;
-  }
-
-  .hx-pg-article-announcement .apex-hero .pb-sl-text--essay.pb-sl-text--essay.pb-sl-text--essay {
-    padding: 0;
-  }
-
-  .hx-pg-article-announcement .apex-hero .pb-sl-text--essay.pb-sl-text--essay .pb-content__full {
-    gap: 32px;
-  }
-
-  .hx-pg-article-announcement .apex-hero .pb-sl-text--essay .field--name-pb-content-body,
-  .hx-pg-article-announcement .apex-hero .pb-sl-text--essay .apex-field--text-formatted {
-    font-size: 18px;
-    line-height: 1.75;
-  }
-
-  .hx-pg-article-announcement .apex-hero .pb-sl-text--essay .apex-field--text-formatted p {
-    margin-block-end: 18px;
-    font-size: 18px;
-    line-height: 1.75;
-  }
-
-  .hx-pg-article-announcement .apex-hero .pb-sl-text--essay .apex-field--text-formatted h2 {
-    margin-block-end: 11px;
-    font-size: 31.25px;
-    line-height: 1.25;
-  }
-
-  .hx-pg-article-announcement .apex-hero .pb-image .pb-image__wrapper {
-    position: relative;
-    overflow: hidden;
-    flex: 1 1 auto;
-    min-block-size: 0;
-  }
-
-  .hx-pg-article-announcement .apex-hero .pb-image .pb-svg--art {
-    position: absolute;
-    inset: 0;
-    block-size: 100%;
-  }
-
-  .hx-pg-article-announcement .apex-hero .pb-image .pb-svg--art svg {
-    position: absolute;
-    inset-block: 0;
-    inset-inline-start: 50%;
-    translate: -50% 0;
-    inline-size: auto;
-    max-inline-size: none;
-    block-size: 100%;
-  }
-}
-
-@media (min-width: 62rem) {
-  .apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(2) {
-    padding-block-end: 66px;
-  }
-
-  .apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(2) .pb-col-left > .pb-layout-col__content > .paragraphs-bundles {
-    padding-block-end: 0;
-  }
-
-  .apex-page :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(4) {
-    padding-block: 66px;
-  }
-}
-
-@media (max-width: 61.99rem) {
-  .hx-pg-article-announcement .apex-hero .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns {
-    padding-block: 32px 40px;
-  }
-
-  .hx-pg-article-announcement .apex-hero .pb-sl-text--essay.pb-sl-text--essay.pb-sl-text--essay {
-    padding: 0 0 32px;
-  }
-
-  .hx-pg-article-announcement .apex-hero .pb-sl-text--essay .field--name-pb-content-body,
-  .hx-pg-article-announcement .apex-hero .pb-sl-text--essay .apex-field--text-formatted {
-    max-inline-size: none;
-  }
-
-  .hx-pg-article-announcement .apex-hero .pb-sl-text--essay .apex-field--text-formatted p {
-    font-size: 18px;
-    line-height: 1.75;
-  }
-}
-
-@media (max-width: 47.9375rem) {
-  /* Event: tighter bands and panels. */
-  body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
-    padding-block: 40px;
-  }
-
-  body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:last-child {
-    padding-block: 40px;
-  }
-
-  body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .hx-it-content-page-event-team-speaker-i2.hx-it-content-page-event-team-speaker-i2.hx-it-content-page-event-team-speaker-i2.hx-it-content-page-event-team-speaker-i2.hx-it-content-page-event-team-speaker-i2,
-  body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .hx-it-content-page-event-form-register-i1.hx-it-content-page-event-form-register-i1.hx-it-content-page-event-form-register-i1.hx-it-content-page-event-form-register-i1.hx-it-content-page-event-form-register-i1,
-  body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .hx-it-content-page-event-form-register-i2.hx-it-content-page-event-form-register-i2.hx-it-content-page-event-form-register-i2.hx-it-content-page-event-form-register-i2.hx-it-content-page-event-form-register-i2 {
-    padding: 20px;
-  }
-
-  /* Announcement: hero picture cropped to a square. */
-  body.hx-pg-article-announcement .apex-hero .pb-image__wrapper:has(> .pb-svg--art) {
-    position: relative;
-    overflow: hidden;
-    aspect-ratio: 1;
-  }
-
-  body.hx-pg-article-announcement .apex-hero .pb-image__wrapper > .pb-svg--art.pb-svg--art {
-    position: absolute;
-    display: block;
-    inset: 0;
-  }
-
-  body.hx-pg-article-announcement .apex-hero .pb-image__wrapper > .pb-svg--art svg {
-    position: absolute;
-    inset-block-start: 0;
-    inset-inline-start: 50%;
-    translate: -50% -24%;
-    inline-size: 100%;
-    max-inline-size: none;
-    block-size: auto;
-  }
-
-  /* Announcement: fact links on their own line, with an arrow. */
-  .apex-page .apex-main .hx-pg-article-announcement .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body > dl > dd {
-    display: grid;
-  }
-
-  .apex-page .apex-main .hx-pg-article-announcement .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body > dl > dd > a {
-    display: flex;
-    align-items: center;
-    gap: 0.4em;
-    padding-block: 10px;
-  }
-
-  .apex-page .apex-main .hx-pg-article-announcement .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body > dl > dd > a::after {
-    content: "\2192" / "";
-  }
-
-  /* Announcement: rule under the "More announcements" strip. */
-  .apex-page .apex-main .hx-pg-article-announcement .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2) > .pb-ui-inner {
-    padding-block-end: 20px;
-    border-block-end: 2px solid var(--r-heading);
-  }
-
-  .apex-page .apex-main .hx-pg-article-announcement .pb-sl-listing.pb-sl-listing.pb-sl-listing {
-    padding-block-start: 12px;
-  }
-}
-
-@media (max-width: 47.9375rem) {
-  .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.pb-layout:is(.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout, .hx-sc-band-two-columns.hx-sc-band-two-columns) .pb-two-columns--l6-l6 :is(.pb-col-left, .pb-col-right):not(:has(.pb-grid)) > .pb-layout-col__content > .paragraphs-bundles:has(> .pb-simple__inner),
-  .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .hx-sc-band-two-columns.hx-sc-band-two-columns:last-child .pb-col-right > .pb-layout-col__content > .paragraphs-bundles {
-    padding: 20px;
-  }
-
-  /* Event: agenda accordion without the extra padding above and below. */
-  body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-sl-accordion--timeline.pb-accordion.pb-accordion.pb-accordion {
-    padding-block: 0;
-  }
-
-  body .apex-page .apex-main :is(.hx-pg-page-event, .hx-pg-page-csrd-finance-webinar, .hx-pg-page-working-through) .paragraphs-bundles.pb-accordion.pb-accordion.pb-accordion :is(.pb-is-expand-all, .pb-is-collapse-all) {
-    margin-block-start: 0;
-  }
-}
-
-@media (min-width: 62rem) {
-  /* Case studies: numbers band and list spacing. */
-  .apex-page .apex-main .hx-pg-listing-case-studies .pb-sl-grid--stats.pb-sl-grid--stats.pb-sl-grid--stats {
-    padding-block-end: 71px;
-  }
-
-  body .apex-page .apex-main .hx-pg-listing-case-studies .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette {
-    padding-block-start: 20px;
-  }
-
-  body .apex-page .apex-main .hx-pg-listing-case-studies .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row .views-field-fw-row-text p {
-    margin-block: 0;
-  }
-
-  body .apex-page .apex-main .hx-pg-listing-case-studies .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row:not(:first-child) h3.field-content {
-    font-size: 1.4rem;
-    line-height: 1.25;
-  }
-
-  /* Case studies: the quote row sits closer to the rule above it. */
-  .apex-page .apex-main .hx-pg-listing-case-studies .hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight {
-    padding-block: 67px 66px;
-  }
-}
-
-@media (max-width: 47.9375rem) {
-  body .apex-page .apex-main .hx-pg-listing-case-studies .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row .views-field-fw-row-text p {
-    margin-block: 8px 0;
-  }
-
-  body .apex-page .apex-main .hx-pg-listing-case-studies .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row:not(:first-child) h3.field-content {
-    font-size: 1.4rem;
-    line-height: 1.25;
-  }
-}
-
-@media (max-width: 47.9375rem) {
-  /* Case studies: the cards run the full content width. */
-  body .apex-page .apex-main .hx-pg-listing-case-studies .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .pb-content__full {
-    padding-inline: 0;
-  }
-
-  /* Case studies: smaller card titles. */
-  body .apex-page .apex-main .hx-pg-listing-case-studies .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row.views-row:not(:first-child) h3.field-content {
-    font-size: 1.1786rem;
-    line-height: 1.25;
-  }
-
-  /* Case studies: the first summary in the body font, regular. */
-  body .apex-page .apex-main .hx-pg-listing-case-studies .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row.views-row:first-child .views-field-fw-row-text {
-    font-family: inherit;
-    font-style: normal;
-  }
-
-  body .apex-page .apex-main .hx-pg-listing-case-studies .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row.views-row:first-child .views-field-fw-row-text p {
-    font-size: 15.661px;
-    line-height: 1.55;
-  }
-
-  /* Case studies: the number tiles use the 48px icon. */
-  body .apex-page .apex-main .hx-pg-listing-case-studies .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats .pb-icon__header .icon-wrapper {
-    inline-size: 48px;
-    block-size: 48px;
-  }
-
-  body .apex-page .apex-main .hx-pg-listing-case-studies .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats .pb-icon__header .icon-wrapper :is(.pb-svg, svg) {
-    inline-size: 48px;
-    block-size: 48px;
-  }
-
-  /* Case studies: tile padding. */
-  body .apex-page .apex-main .hx-pg-listing-case-studies .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats .pb-icon__inner {
-    padding-block: 26px;
-  }
-}
-
-@media (min-width: 62rem) {
-  body .apex-page .apex-main .hx-pg-listing-solutions .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side {
-    padding-block: 61px 113px;
-  }
-
-  /* Solutions index: sector head, link sits right under the line of text. */
-  body .apex-page .apex-main .hx-pg-listing-solutions .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body,
-  body .apex-page .apex-main .hx-pg-listing-solutions .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-link {
-    margin-block: 0;
-  }
-
-  /* Solutions index: sector list as three columns with a rule over each. */
-  body .apex-page .apex-main .hx-pg-listing-solutions .paragraphs-bundles.hx-sc-features-grid-index.hx-sc-features-grid-index.hx-sc-features-grid-index {
-    padding-block: 28px 66px;
-  }
-
-  body .apex-page .apex-main .hx-pg-listing-solutions .hx-sc-features-grid-index.hx-sc-features-grid-index.hx-sc-features-grid-index .pb-grid__wrapper {
-    display: flex;
-    flex-wrap: wrap;
-    border-block-start: 0;
-  }
-
-  body .apex-page .apex-main .hx-pg-listing-solutions .hx-sc-features-grid-index.hx-sc-features-grid-index.hx-sc-features-grid-index .pb-grid__wrapper > .paragraph {
-    flex: 0 0 calc((100% - 80px) / 3);
-    margin-block-end: 24px;
-    margin-inline-end: 40px;
-    padding: 14px 0 0;
-    border-block-start: 1px solid var(--r-heading);
-    border-block-end: 0;
-    border-inline: 0;
-  }
-
-  body .apex-page .apex-main .hx-pg-listing-solutions .hx-sc-features-grid-index.hx-sc-features-grid-index.hx-sc-features-grid-index .pb-grid__wrapper > .paragraph:nth-child(3n) {
-    margin-inline-end: 0;
-  }
-
-  body .apex-page .apex-main .hx-pg-listing-solutions .hx-sc-features-grid-index.hx-sc-features-grid-index.hx-sc-features-grid-index .pb-grid__wrapper > .paragraph:nth-last-child(-n + 3) {
-    margin-block-end: 0;
-  }
-
-  body .apex-page .apex-main .hx-pg-listing-solutions .hx-sc-features-grid-index.hx-sc-features-grid-index.hx-sc-features-grid-index .pb-grid__wrapper > .paragraph h3 {
-    margin-block-end: 8px;
-    font-size: 1.5rem;
-    line-height: 1.2;
-  }
-
-  body .apex-page .apex-main .hx-pg-listing-solutions .hx-sc-features-grid-index.hx-sc-features-grid-index.hx-sc-features-grid-index .pb-grid__wrapper > .paragraph p {
-    line-height: 1.55;
-  }
-
-  /* Solutions index: the diagnostic strip, head and three columns. */
-  body .apex-page .apex-main .hx-pg-listing-solutions .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-col-left :is(p, .field--name-pb-content-link) {
-    margin-block: 0;
-  }
-
-  body .apex-page .apex-main .hx-pg-listing-solutions .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-col-right .pb-grid__wrapper {
-    display: flex;
-    flex-wrap: wrap;
-  }
-
-  body .apex-page .apex-main .hx-pg-listing-solutions .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-col-right .pb-grid__wrapper > * {
-    flex: 0 0 calc((100% - 80px) / 3);
-    margin-inline-end: 20px;
-  }
-
-  body .apex-page .apex-main .hx-pg-listing-solutions .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-col-right .pb-grid__wrapper > :nth-child(3n) {
-    margin-inline-end: 0;
-  }
-
-  /* Solutions index: three service cards, tighter title and text. */
-  body .apex-page .apex-main .hx-pg-listing-solutions .paragraphs-bundles.hx-sc-features-three-columns-layout.hx-sc-features-three-columns-layout.hx-sc-features-three-columns-layout {
-    padding-block: 75px 114px;
-  }
-
-  body .apex-page .apex-main .hx-pg-listing-solutions .hx-sc-features-three-columns-layout.hx-sc-features-three-columns-layout.hx-sc-features-three-columns-layout .pb-image__wrapper {
-    border: 0;
-  }
-
-  body .apex-page .apex-main .hx-pg-listing-solutions .hx-sc-features-three-columns-layout.hx-sc-features-three-columns-layout.hx-sc-features-three-columns-layout .pb-content__title--below {
-    margin-block-end: 0;
-    padding-block-start: 20px;
-  }
-
-  body .apex-page .apex-main .hx-pg-listing-solutions .hx-sc-features-three-columns-layout.hx-sc-features-three-columns-layout.hx-sc-features-three-columns-layout .pb-image__desc p {
-    margin-block: 0;
-    line-height: 1.55;
-  }
-
-  body .apex-page .apex-main .hx-pg-listing-solutions .hx-sc-features-three-columns-layout.hx-sc-features-three-columns-layout.hx-sc-features-three-columns-layout .pb-image__desc p + p {
-    margin-block-start: 8px;
-  }
-}
-
-@media (max-width: 47.9375rem) {
-  /* Solutions index on a phone: service cards and sector list. */
-  body .apex-page .apex-main .hx-pg-listing-solutions .paragraphs-bundles.hx-sc-features-three-columns-layout.hx-sc-features-three-columns-layout.hx-sc-features-three-columns-layout {
-    padding-block: 48px 70px;
-  }
-
-  body .apex-page .apex-main .hx-pg-listing-solutions .hx-sc-features-three-columns-layout.hx-sc-features-three-columns-layout.hx-sc-features-three-columns-layout .pb-image__wrapper {
-    border: 0;
-  }
-
-  body .apex-page .apex-main .hx-pg-listing-solutions .hx-sc-features-three-columns-layout.hx-sc-features-three-columns-layout.hx-sc-features-three-columns-layout .pb-content__title--below {
-    margin-block-end: 0;
-    padding-block-start: 20px;
-  }
-
-  body .apex-page .apex-main .hx-pg-listing-solutions .hx-sc-features-three-columns-layout.hx-sc-features-three-columns-layout.hx-sc-features-three-columns-layout .pb-image__desc p {
-    margin-block: 0;
-    line-height: 1.55;
-  }
-
-  body .apex-page .apex-main .hx-pg-listing-solutions .hx-sc-features-three-columns-layout.hx-sc-features-three-columns-layout.hx-sc-features-three-columns-layout .pb-image__desc p + p {
-    margin-block-start: 8px;
-  }
-
-  body .apex-page .apex-main .hx-pg-listing-solutions .hx-sc-features-grid-index.hx-sc-features-grid-index.hx-sc-features-grid-index .pb-grid__wrapper > .paragraph {
-    padding: 14px 0 0;
-    border-block-start: 1px solid var(--r-heading);
-    border-block-end: 0;
-    border-inline: 0;
-  }
-
-  body .apex-page .apex-main .hx-pg-listing-solutions .hx-sc-features-grid-index.hx-sc-features-grid-index.hx-sc-features-grid-index .pb-grid__wrapper > .paragraph p {
-    line-height: 1.55;
-  }
-
-  body .apex-page .apex-main .hx-pg-listing-solutions .hx-sc-features-grid-index.hx-sc-features-grid-index.hx-sc-features-grid-index .pb-grid__wrapper > .paragraph:not(:last-child) {
-    margin-block-end: 24px;
-  }
-}
-
-@media (min-width: 62rem) {
-  /* Finance solution: opening pair spacing. */
-  body .apex-page .apex-main .hx-pg-service-finance .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
-    padding-block: 66px;
-  }
-
-  body .apex-page .apex-main .hx-pg-service-finance .hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(3) .pb-col-left .paragraphs-bundles {
-    padding-block: 0;
-  }
-
-  body .apex-page .apex-main .hx-pg-service-finance .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(3) {
-    padding-block-end: 66px;
-  }
-}
-
-@media (max-width: 47.9375rem) {
-  body .apex-page .apex-main .hx-pg-service-finance .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
-    padding-block: 41px 40px;
-  }
-
-  body .apex-page .apex-main .hx-pg-service-finance .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .apex-wg-definition-list__list {
-    margin-block: 23px 8px;
-  }
-
-  body .apex-page .apex-main .hx-pg-service-finance .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .apex-wg-definition-list__term {
-    padding-block-start: 16px;
-    line-height: 1.4;
-  }
-
-  body .apex-page .apex-main .hx-pg-service-finance .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .apex-wg-definition-list__description {
-    padding-block-end: 16px;
-    line-height: 1.55;
-  }
-
-  body .apex-page .apex-main .hx-pg-service-finance .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2) .pb-content__full {
-    padding-block-end: 0;
-  }
-
-  body .apex-page .apex-main .hx-pg-service-finance .hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(3) .pb-col-left .paragraphs-bundles {
-    padding-block: 0 4px;
-  }
-
-  body .apex-page .apex-main .hx-pg-service-finance .hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(4) .pb-col-right:not(:has(.pb-grid)) > .pb-layout-col__content > .paragraphs-bundles:has(> .pb-simple__inner) {
-    padding: 20px;
-  }
-
-  body .apex-page .apex-main .hx-pg-service-finance .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(3) {
-    padding-block-end: 41px;
-  }
-}
-
-@media (max-width: 47.9375rem) {
-  body .apex-page .apex-main .hx-pg-article-erp-close .pb-sl-two-col .pb-col-right .pb-simple__inner {
-    padding-block: 26px;
-  }
-
-  body .apex-page .apex-main .hx-pg-article-erp-close .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right .field--name-pb-content-body > p:last-child {
-    margin-block-end: 0;
-  }
-}
-
-@media (min-width: 62rem) {
-  body .apex-page .apex-main .hx-pg-home .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full {
-    grid-template-rows: auto minmax(1.8rem, auto);
-  }
-}
-
-@media (min-width: 62rem) {
-  body .apex-page .apex-main .hx-pg-page-faq .paragraphs-bundles.hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo {
-    padding-block: 15px 66px;
-  }
-
-  body .apex-page .apex-main .hx-pg-page-faq .hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo .pb-sl-accordion {
-    padding-block: 3rem;
-  }
-
-  body .apex-page .apex-main .hx-pg-page-faq .hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo .pb-accordion__heading {
-    margin-block-end: 8.75px;
-  }
-
-  body .apex-page .apex-main .hx-pg-page-faq .hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo .pb-accordion__button {
-    padding-block: 12px;
-    font-size: 1.25rem;
-    line-height: 1.25;
-  }
-}
-
-@media (max-width: 47.9375rem) {
-  body .apex-page .apex-main .hx-pg-page-faq .paragraphs-bundles.hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo {
-    padding-block: 12px 40px;
-  }
-}
-
-@media (max-width: 47.9375rem) {
-  body .apex-page .apex-main .hx-pg-listing-case-studies .hx-sc-rows-views-gazette + .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple {
-    padding-block: 0 8px;
-  }
-
-  body .apex-page .apex-main .hx-pg-listing-case-studies .hx-sc-rows-views-gazette + .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body p {
-    margin-block: 0;
-    text-align: end;
-  }
-
-  body .apex-page .apex-main .hx-pg-listing-case-studies .hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-card-text-section__inner {
-    padding: 26px;
-  }
-
-  body .apex-page .apex-main .hx-pg-listing-case-studies .hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-card-text-section__inner .field--name-pb-content-body p {
-    margin-block: 12px 0;
-  }
-
-  body .apex-page .apex-main .hx-pg-listing-case-studies .hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-card-text-section__inner .field--name-pb-content-body p:first-child {
-    margin-block-start: 0;
-  }
-
-  body .apex-page .apex-main .hx-pg-listing-case-studies .hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-card-text-section__inner .field--name-pb-content-body p strong {
-    display: block;
-  }
-}
-
 /* FAQ at phone width. */
 @media (max-width: 47.9375rem) {
   .apex-hero__inner:has(.hx-sc-hero-block-hero-faq) {
     padding-block-end: 0;
-  }
-
-  body .apex-page .apex-main .hx-pg-page-faq .hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo .pb-sl-accordion {
-    padding-block: 2.44rem;
-  }
-
-  body .apex-page .apex-main .hx-pg-page-faq .hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo .pb-accordion__heading {
-    font-size: 1.1786rem;
-  }
-
-  body .apex-page .apex-main .hx-pg-page-faq .hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band .field--name-pb-content-body {
-    padding-block-end: 12px;
-  }
-
-  body .apex-page .apex-main .hx-pg-page-faq .hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band .field--name-pb-content-body p {
-    line-height: 1.55;
-  }
-}
-
-.hx-pg-landing-energy .hx-sc-rows-vvjf-figures .flipbox-item:first-child .flipbox-front > img {
-  display: block;
-  inline-size: min(100%, 42rem);
-  block-size: auto;
-  margin-block: -0.75rem 1.5rem;
-  margin-inline: auto;
-  object-fit: contain;
-}
-
-@media (max-width: 57.99rem) {
-  .hx-pg-landing-energy .hx-sc-rows-vvjf-figures .flipbox-item:first-child {
-    block-size: 25rem;
-  }
-}
-
-@media (min-width: 62rem) {
-  body .apex-page .apex-main .hx-pg-project-halden .hx-sc-facts-widget-compare.hx-sc-facts-widget-compare {
-    padding-block-end: 1.25rem;
-  }
-
-  body .apex-page .apex-main .hx-pg-project-halden .hx-sc-facts-widget-compare.hx-sc-facts-widget-compare .apex-wg-compare__heading {
-    margin-block-end: 0;
-  }
-
-  body .apex-page .apex-main .hx-pg-project-halden .hx-sc-facts-widget-compare.hx-sc-facts-widget-compare .apex-wg-compare__value {
-    line-height: 1.15;
-  }
-
-  body .apex-page .apex-main .hx-pg-project-halden .hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight {
-    padding-block-end: 4.14rem;
-  }
-
-  body.hx-pg-project-halden .apex-page .apex-main .apex-main__slot-inner.apex-main__slot-inner {
-    padding-block-start: 0;
   }
 }
 
@@ -3723,6 +1876,7 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
   }
 }
 
+/* The opening hero runs straight into the first band. */
 .apex-page .paragraphs-bundles.hx-sc-hero-keyline .field--name-pb-content-body > dl {
   display: grid;
   grid-template-rows: auto auto;
@@ -3744,10 +1898,4 @@ body.page-view-apex-search.page-view-apex-search .apex-page .apex-main .view-fil
 
 .apex-page .paragraphs-bundles.hx-sc-hero-keyline .field--name-pb-content-body > dl > dd {
   margin: 0;
-}
-
-@media (min-width: 62rem) {
-  body.hx-pg-article-erp-close .apex-hero > .apex-hero__inner.apex-hero__inner {
-    padding-block-end: 2.5rem;
-  }
 }

@@ -1,0 +1,66 @@
+/* cspell:ignore vvja vvjb */
+/**
+ * @file
+ * APEX Corporate: Service and programme pages.
+ */
+
+/* Small label above a title: uppercase, spaced. */
+.apex-page .hx-pg-service-finance .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
+  padding-block-end: 5.5rem;
+}
+
+@media (min-width: 62rem) {
+  .apex-page .hx-pg-service-finance .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(3) {
+    padding-block-end: 1rem;
+  }
+
+  /* Finance solution: opening pair spacing. */
+  body .apex-page .apex-main .hx-pg-service-finance .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
+    padding-block: 66px;
+  }
+
+  body .apex-page .apex-main .hx-pg-service-finance .hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(3) .pb-col-left .paragraphs-bundles {
+    padding-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-service-finance .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(3) {
+    padding-block-end: 66px;
+  }
+}
+
+/* Sign-up band on an article: the words on the page edge. */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-service-finance .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
+    padding-block: 41px 40px;
+  }
+
+  body .apex-page .apex-main .hx-pg-service-finance .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .apex-wg-definition-list__list {
+    margin-block: 23px 8px;
+  }
+
+  body .apex-page .apex-main .hx-pg-service-finance .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .apex-wg-definition-list__term {
+    padding-block-start: 16px;
+    line-height: 1.4;
+  }
+
+  body .apex-page .apex-main .hx-pg-service-finance .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .apex-wg-definition-list__description {
+    padding-block-end: 16px;
+    line-height: 1.55;
+  }
+
+  body .apex-page .apex-main .hx-pg-service-finance .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2) .pb-content__full {
+    padding-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-service-finance .hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(3) .pb-col-left .paragraphs-bundles {
+    padding-block: 0 4px;
+  }
+
+  body .apex-page .apex-main .hx-pg-service-finance .hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(4) .pb-col-right:not(:has(.pb-grid)) > .pb-layout-col__content > .paragraphs-bundles:has(> .pb-simple__inner) {
+    padding: 20px;
+  }
+
+  body .apex-page .apex-main .hx-pg-service-finance .paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns:nth-child(3) {
+    padding-block-end: 41px;
+  }
+}

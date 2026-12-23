@@ -38,7 +38,7 @@ default:
               value: true
           pb_content_body:
             -
-              value: '<p>Wrenlow Financial now builds its regulatory reports from one governed data layer. They take five days instead of fifteen, and none has been late since.</p><dl><dt>15 to 5</dt><dd>days to produce regulatory reports</dd><dt>0</dt><dd>late reports since</dd></dl>'
+              value: '<p>Wrenlow Financial now builds its regulatory reports from one governed data layer. They take five days instead of fifteen, and none has been late since.</p><dl><dt>15 to 5</dt><dd>days to produce regulatory reports</dd><dt>0</dt><dd>late reports since the new data layer</dd></dl>'
               format: fw_basic
           pb_content_svg_hero:
             -

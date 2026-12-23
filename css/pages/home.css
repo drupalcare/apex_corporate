@@ -1,0 +1,268 @@
+/* cspell:ignore vvja vvjb */
+/**
+ * @file
+ * APEX Corporate: The home page.
+ */
+
+/* The selector at 0,4,1 beats the section heading rule below it, which would make this label heading-sized. */
+.hx-pg-home .paragraphs-bundles.hx-it-block-apex-corporate-hero-home-hero-statement-i1 .pb-ui-inner h2 {
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--r-text);
+  font-size: var(--apex-text-base);
+  font-weight: 500;
+  line-height: 1.4;
+  margin-block: 2.25rem var(--apex-px12);
+}
+
+/* Section headings. */
+.hx-pg-home .apex-main .paragraphs-bundles .pb-ui-inner h2 {
+  letter-spacing: -0.02em;
+  color: var(--r-heading);
+  font-size: clamp(1.625rem, 1.3rem + 1.2vw, 2.25rem);
+  font-weight: 600;
+  line-height: 1.12;
+}
+
+/* Phones: buttons stack. */
+.hx-pg-home main {
+  --apex-text-base: clamp(0.875rem, 0.838rem + 0.1852vw, 1rem);
+  --apex-text-lg: clamp(0.96rem, 0.8741rem + 0.4296vw, 1.25rem);
+  --apex-text-xl: clamp(1.152rem, 1.0304rem + 0.6081vw, 1.5625rem);
+  --apex-text-2xl: clamp(1.3824rem, 1.2133rem + 0.8455vw, 1.9531rem);
+  --apex-text-3xl: clamp(1.6589rem, 1.427rem + 1.1593vw, 2.4414rem);
+  --apex-text-4xl: clamp(1.9907rem, 1.6763rem + 1.572vw, 3.0518rem);
+}
+/* Slides: image and text side by side. */
+@media (min-width: 62rem) {
+  .hx-pg-home .paragraphs-bundles.hx-sc-band-slideshow-pillar .pb-slideshow__slide > .pb-slideshow__slide-inner {
+    display: grid;
+    grid-template-areas: none;
+    grid-template-rows: auto;
+    grid-template-columns: 7fr 5fr;
+    align-items: stretch;
+  }
+
+  .hx-pg-home .paragraphs-bundles.hx-sc-band-slideshow-pillar .pb-slideshow__slide > .pb-slideshow__slide-inner > .paragraphs-bundles:nth-child(1) {
+    grid-area: 1 / 1;
+  }
+
+  .hx-pg-home .paragraphs-bundles.hx-sc-band-slideshow-pillar .pb-slideshow__slide > .pb-slideshow__slide-inner > .paragraphs-bundles:nth-child(2) {
+    grid-area: 1 / 2;
+  }
+
+  .hx-pg-home .paragraphs-bundles.hx-sc-band-slideshow-pillar .pb-slideshow__slide-inner > .pb-simple {
+    display: grid;
+    align-content: center;
+    justify-items: start;
+    padding: clamp(20px, 3vw, 48px);
+  }
+
+  .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-band-slideshow-pillar), :has(+ .hx-sc-band-grid), :has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-cards-card-spotlight), :has(+ .hx-sc-rows-vvja-faq)) .pb-content__full {
+    row-gap: 0;
+  }
+
+  .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-band-slideshow-pillar), :has(+ .hx-sc-band-grid), :has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-cards-card-spotlight), :has(+ .hx-sc-rows-vvja-faq)) .field--name-pb-content-body > p,
+  .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-band-slideshow-pillar), :has(+ .hx-sc-band-grid), :has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-cards-card-spotlight), :has(+ .hx-sc-rows-vvja-faq)) .field--name-pb-content-body > h2 {
+    margin-block: 0;
+  }
+
+  .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-band-slideshow-pillar), :has(+ .hx-sc-band-grid), :has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-cards-card-spotlight), :has(+ .hx-sc-rows-vvja-faq)) .field--name-pb-content-body > p:first-child {
+    margin-block-end: var(--apex-px12);
+    font-size: 1rem;
+    line-height: 1;
+  }
+}
+
+/* Slides: image and text side by side. */
+.hx-pg-home .paragraphs-bundles.hx-sc-rows-vvja-faq .vvj-pattern.vvja.vvj-pattern--vvja-faq {
+  padding: 0;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-rows-vvja-faq .vvj-pattern.vvja.vvj-pattern--vvja-faq .global-toggle {
+  display: none;
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-band-slideshow-pillar), :has(+ .hx-sc-band-grid), :has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-cards-card-spotlight), :has(+ .hx-sc-rows-vvja-faq)) {
+    padding-block-end: calc(var(--apex-px20) + 16px);
+  }
+
+  .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid {
+    padding-block-end: 5rem;
+  }
+
+  .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight {
+    padding-block-end: 7.5rem;
+  }
+
+  .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
+    padding-block-start: 2.5rem;
+  }
+
+  .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight {
+    padding-block-start: 8.5rem;
+  }
+}
+
+/* Small label above a title: uppercase, spaced. */
+.hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-band-slideshow-pillar), :has(+ .hx-sc-band-grid), :has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-cards-card-spotlight), :has(+ .hx-sc-rows-vvja-faq)) {
+  --apex-region-padding-inline: 0px;
+
+  padding-block-end: 0;
+  padding-inline: clamp(16px, 3.4vw, 48px);
+  border-block-end: 0;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-band-slideshow-pillar), :has(+ .hx-sc-band-grid), :has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-cards-card-spotlight), :has(+ .hx-sc-rows-vvja-faq)) .pb-content__full {
+  padding-block-end: 20px;
+  border-block-end: 3px solid;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > p:first-child:has(+ h2) {
+  font-weight: 600;
+}
+
+/* Arrow links and the filled button. */
+.hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-band-slideshow-pillar), :has(+ .hx-sc-band-grid), :has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-cards-card-spotlight), :has(+ .hx-sc-rows-vvja-faq)) .field--name-pb-content-link a,
+.hx-pg-home .paragraphs-bundles.hx-sc-band-slideshow-pillar .pb-slideshow__slide .field--name-pb-content-link a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:is(:has(+ .hx-sc-band-slideshow-pillar), :has(+ .hx-sc-band-grid), :has(+ .hx-sc-rows-vvjb-ledger), :has(+ .hx-sc-cards-card-spotlight), :has(+ .hx-sc-rows-vvja-faq)) .field--name-pb-content-link a::after,
+.hx-pg-home .paragraphs-bundles.hx-sc-band-slideshow-pillar .pb-slideshow__slide .field--name-pb-content-link a::after {
+  content: "\2192" / "";
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-band-slideshow-pillar .pb-slideshow__slide .field--name-pb-content-link a {
+  margin-block-start: 12px;
+  text-decoration: none;
+  border-radius: 2px;
+  min-block-size: 48px;
+  padding-inline: 22px;
+}
+/* Slide text beside the picture: its own panel, padded. */
+@media (min-width: 62rem) {
+  .hx-pg-home .paragraphs-bundles.hx-sc-band-slideshow-pillar .pb-slideshow__slide > .pb-slideshow__slide-inner > .paragraph--type--simple-bundle {
+    align-content: center;
+    padding: clamp(20px, 3vw, 48px);
+  }
+}
+
+/* Slide text beside the picture: its own panel, padded. */
+.hx-pg-home .paragraphs-bundles.hx-sc-band-slideshow-pillar .pb-slideshow__slide .field--name-pb-content-body > p:first-child {
+  margin-block-end: 8px;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+/* Sector cards. */
+.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-band-grid .pb-3d-flip-box .pb-ui-inner h3 {
+  font-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.hx-pg-home .paragraphs-bundles.hx-sc-rows-vvjb-ledger {
+  --apex-region-padding-inline: 0px;
+}
+/* Phones: the slide text keeps room inside its white panel. */
+@media (max-width: 61.99rem) {
+  .hx-pg-home .paragraphs-bundles.hx-sc-band-slideshow-pillar .pb-slideshow__slide > .pb-slideshow__slide-inner > .paragraph--type--simple-bundle {
+    padding: 20px;
+  }
+}
+
+/* Phones: the slide text keeps room inside its white panel. */
+.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout {
+  --apex-region-padding-inline: 0px;
+
+  padding: clamp(40px, 4.6vw, 68px) clamp(16px, 3.4vw, 48px);
+}
+
+.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout .field--name-pb-content-body > h2 {
+  margin: 0;
+}
+
+.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout dl {
+  margin: 20px 0 0;
+  border-block-start: 3px solid;
+}
+
+.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout dt {
+  margin: 0;
+  padding-block-start: 18px;
+  font-family: var(--apex-font-heading);
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout dd {
+  margin: 0;
+  padding-block-end: 18px;
+  border-block-end: 1px solid;
+}
+
+.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout dd a {
+  display: table;
+  margin-block-start: 8px;
+  font-weight: 600;
+}
+
+.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout dd a::after {
+  content: " \2192" / "";
+}
+
+@media (min-width: 48rem) {
+  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout dl {
+    display: grid;
+    grid-template-columns: 200px minmax(0, 1fr);
+  }
+
+  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout dt {
+    align-content: center;
+    padding-block: 18px;
+    border-block-end: 1px solid;
+  }
+
+  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout dd {
+    padding-block: 18px;
+  }
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout .pb-two-columns.pb-two-columns.pb-two-columns {
+    grid-template-columns: 3fr 2fr;
+    gap: 56px;
+  }
+}
+
+/* Home: closing band buttons. */
+@media (min-width: 48rem) {
+  .apex-page .hx-pg-home .paragraphs-bundles.paragraph--type--simple-bundle.pb-pattern--simple-action-band.hx-sc-prose-simple-action-band .field--name-pb-content-link {
+    grid-row: 1;
+  }
+
+  .apex-page .hx-pg-home .paragraphs-bundles.paragraph--type--simple-bundle.pb-pattern--simple-action-band.hx-sc-prose-simple-action-band .field--name-pb-content-link-secondary {
+    grid-row: 2;
+    align-self: start;
+  }
+}
+
+/* Home: closing band buttons. */
+.apex-page .hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-content__full > .field--name-pb-content-body > p:first-child,
+.apex-page .hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > p:first-child {
+  font-weight: 500;
+  line-height: 1;
+}
+/* Sign-up band on an article: the words on the page edge. */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-home .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full {
+    grid-template-rows: auto minmax(1.8rem, auto);
+  }
+}

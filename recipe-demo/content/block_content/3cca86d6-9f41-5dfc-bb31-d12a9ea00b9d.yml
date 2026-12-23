@@ -38,7 +38,7 @@ default:
               value: true
           pb_content_body:
             -
-              value: '<p>Your network was built for a load that no longer exists, and the outage data that would prove it sits in four systems that disagree.</p><p>31%</p><p>fewer unplanned outage hours at Merrowdale Utilities</p><p>$18M</p><p>avoided in penalties and emergency repair</p><p><a href="/contact-talk-to-sales">Book a 30-minute call</a> <a href="/resources/utility-outage-economics-2026">Read the outage report</a></p>'
+              value: '<p>Your network was built for a load that no longer exists, and the outage data that would prove it sits in four systems that disagree.</p><dl><dt>31%</dt><dd>fewer unplanned outage hours at Merrowdale Utilities</dd><dt>$18M</dt><dd>avoided in penalties and emergency repair</dd></dl><p><a href="/contact-talk-to-sales">Book a 30-minute call</a> <a href="/resources/utility-outage-economics-2026">Read the outage report</a></p>'
               format: fw_basic
           pb_content_svg_hero:
             -
