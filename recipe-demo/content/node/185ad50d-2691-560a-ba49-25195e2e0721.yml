@@ -46,7 +46,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"APEX Corporate is a consulting firm that fixes the operating model under your ERP: finance, supply chain and data programs."}'
+      value: '{"description":"APEX Corporate is a consulting firm that fixes the operating model under your ERP: finance, supply chain and data programs.","robots":"index, follow"}'
   pb_content_type_body:
     -
       entity:
@@ -63,9 +63,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>01</p><h2>What we do</h2><p>Three of our six practices, each with the client result behind it.</p>'
@@ -97,9 +94,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_slideshow_section:
             -
               entity:
@@ -116,9 +110,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -135,9 +126,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_corporate:corporate-four-day-close-d82155'
@@ -165,9 +153,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Halden Group: 11 days to 4</p><h3>Finance Transformation</h3><p>Close the books in days, not weeks. At Halden Group we rebuilt the close calendar and cut 340 manual journals to 61.</p>'
@@ -202,9 +187,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -221,9 +203,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_corporate:corporate-plant-network-917ff6'
@@ -251,9 +230,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Calderwick Manufacturing: +22%</p><h3>Supply Chain and Operations</h3><p>See and act on demand across every plant. Calderwick Manufacturing now gets 22 percent more from the same equipment in 14 plants.</p>'
@@ -288,9 +264,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -307,9 +280,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_corporate:corporate-data-layer-a2b9c3'
@@ -337,9 +307,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Wrenlow Financial: 15 days to 5</p><h3>Data and AI Engineering</h3><p>One governed data layer that your regulators and your forecasters can both trust. Wrenlow Financial has not filed late since.</p>'
@@ -395,9 +362,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>02</p><h2>Sectors we serve</h2><p>Six sectors, a deliberate limit. Turn a card to read what we fix there.</p>'
@@ -429,9 +393,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_grid_body:
             -
               entity:
@@ -448,9 +409,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -467,9 +425,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Plant data is plentiful, yet decisions are still made in spreadsheets. We work on plant networks, inventory and cost to serve.</p>'
@@ -502,9 +457,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_corporate:corporate-sector-manufacturing-a23b47'
@@ -553,9 +505,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -572,9 +521,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>The asset base was built for a load that no longer exists. We work on outage planning, assets and field crews.</p>'
@@ -607,9 +553,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_corporate:corporate-sector-energy-00b237'
@@ -658,9 +601,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -677,9 +617,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Clinical and claims data can no longer live apart. We work on supply, finance and reporting for care groups.</p>'
@@ -712,9 +649,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_corporate:corporate-sector-healthcare-a946f7'
@@ -763,9 +697,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -782,9 +713,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Regulatory reporting is now a data engineering problem. We build the data behind a report you can defend.</p>'
@@ -817,9 +745,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_corporate:corporate-sector-finance-1c3960'
@@ -868,9 +793,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -887,9 +809,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>The margin lives in the few shipments that go wrong. We work on fleet, warehouse and demand planning.</p>'
@@ -922,9 +841,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_corporate:corporate-sector-logistics-96b299'
@@ -973,9 +889,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -992,9 +905,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Working capital sits in stock rules written for another time. We rewrite the inventory policy.</p>'
@@ -1027,9 +937,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_corporate:corporate-sector-chemicals-a5d564'
@@ -1093,9 +1000,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>03</p><h2>Client results</h2><p>Every result is named, carries its number and has somebody who will take your reference call.</p>'
@@ -1127,9 +1031,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_views:
             -
               target_id: fw_rows_results
@@ -1156,9 +1057,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_card_left:
             -
               entity:
@@ -1175,9 +1073,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>We had three consultancies tell us what good looked like. APEX Corporate was the only one that stayed until my controllers could run the close without them.</p><p><strong>Ingrid Halden</strong> Group Chief Financial Officer, Halden Group</p>'
@@ -1216,9 +1111,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_image_link_new_tab:
                     -
                       value: false
@@ -1244,9 +1136,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Halden Group had finished its ERP program and still could not report before the board met.</p><p>Manual journals went from 340 to 61. The close takes four days and has held for six quarters.</p><p><a href="/apex-testimonials">What other clients say</a></p>'
@@ -1296,9 +1185,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>04</p><h2>Latest insights</h2><p>What we learn on client work, written so you can use it on Monday.</p>'
@@ -1330,9 +1216,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_views:
             -
               target_id: fw_rows_insights
@@ -1359,9 +1242,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -1378,9 +1258,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Newsletter</p><h2>The Operating Brief</h2><p>One email a month: one benchmark, one client story and one change in regulation, written for finance and operations leaders.</p>'
@@ -1407,9 +1284,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_webform:
                     -
                       target_id: fw_newsletter
@@ -1482,9 +1356,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -1501,9 +1372,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>05</p><h2>The firm</h2><dl><dt>People</dt><dd>1,840 people in 14 offices across 11 countries. The head office is in London. <a href="/about-us">About us</a></dd><dt>Strategic alliances</dt><dd>Cloud, ERP and data platform alliances, with technology and channel partners behind them. <a href="/partners-and-alliances">Partners and alliances</a></dd><dt>Sustainability</dt><dd>Scope 1 and 2 emissions down 62 percent against our 2019 baseline. Renewable electricity in every office since 2023. <a href="/sustainability-esg">Sustainability and ESG</a></dd></dl>'
@@ -1530,9 +1398,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_corporate:corporate-head-office-4196a0'
@@ -1608,9 +1473,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Most engagements start with a two-hour diagnostic and a written point of view within ten working days.</p>'

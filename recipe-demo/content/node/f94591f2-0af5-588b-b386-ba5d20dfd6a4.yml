@@ -35,7 +35,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"About the APEX Corporate theme for Drupal: an invented consulting firm that shows the patterns, color scheme, fonts and regions."}'
+      value: '{"description":"About the APEX Corporate theme for Drupal: an invented consulting firm that shows the patterns, color scheme, fonts and regions.","robots":"index, follow"}'
   pb_content_type_body:
     -
       entity:
@@ -52,9 +52,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -71,9 +68,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_corporate:corporate-theme-sketch-4300eb'
@@ -102,9 +96,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>A real theme, an invented firm</p><h1>About this design</h1><p>This is a demo of the APEX Corporate theme for Drupal. The consulting firm, its people and results are invented. Nothing here is an offer, and no form sends or keeps your data.</p><p>We wrote a whole firm instead of filler text, so you can see how the theme holds long articles, case studies, office lists and forms. Good pages to start with are <a href="/">Home</a>, <a href="/case-studies/halden-group">a case study</a> and <a href="/industries/energy-and-utilities">an industry page</a>.</p><p>The theme was made by <a href="https://flashwebcenter.com/">Flash Web Center</a>, which builds Drupal sites like this.</p>'
@@ -183,9 +174,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Four things to look at while you click around.</p>'
@@ -217,9 +205,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_grid_body:
             -
               entity:
@@ -236,9 +221,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Every section is a ready-made pattern: heroes, flip cards, tabs, timelines, comparison tables and lists. Editors fill in the words.</p>'
@@ -300,9 +282,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Navy, teal and copper, taken from the logo. One scheme sets the headings, links, buttons and bands on every page.</p>'
@@ -364,9 +343,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Inter Tight for headings, Source Sans 3 for reading and IBM Plex Mono for small labels. Body text is never under 16 pixels.</p>'
@@ -428,9 +404,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>The theme has 28 regions, from the top notice to the copyright line. A block moves from one to another without code.</p>'
