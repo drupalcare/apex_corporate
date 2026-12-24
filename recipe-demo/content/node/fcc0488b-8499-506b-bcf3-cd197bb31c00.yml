@@ -78,9 +78,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<dl><dt>Date</dt><dd>August 18, 2026. <a href="/apex-announcements">All announcements</a></dd><dt>Place</dt><dd>Amsterdam, home of our energy and utilities team. <a href="/offices-locations">All offices</a></dd><dt>Contact</dt><dd>Helena Vasquez, partner, for press and network questions. <a href="/contact-talk-to-sales">Contact Helena</a></dd><dt>Report</dt><dd>The 2026 Utility Outage Economics Report: 44 pages, PDF. <a href="/resources/utility-outage-economics-2026">Read the report</a></dd></dl>'
@@ -112,9 +109,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Two more from this year, and the next webinar.</p>'
@@ -152,9 +146,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_views:
             -
               target_id: fw_cards_announcements
@@ -176,4 +167,4 @@ default:
       entity: 6f7de389-6830-58c3-94a6-babca59c5ad1
   field_meta_tags:
     -
-      value: '{"description":"APEX Corporate has published what one outage hour costs at 38 European distribution networks, with the model for any network to run.","title":"APEX Corporate publishes the 2026 Utility Outage Economics Report"}'
+      value: '{"description":"APEX Corporate has published what one outage hour costs at 38 European distribution networks, with the model for any network to run.","title":"2026 Utility Outage Economics Report published"}'

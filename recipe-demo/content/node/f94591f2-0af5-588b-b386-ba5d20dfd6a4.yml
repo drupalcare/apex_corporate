@@ -35,7 +35,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"About the APEX Corporate theme for Drupal: an invented consulting firm that shows the patterns, color scheme, fonts and regions.","robots":"index, follow"}'
+      value: '{"description":"About the APEX Corporate theme for Drupal: an invented consulting firm that shows the patterns, color scheme, fonts and regions."}'
   pb_content_type_body:
     -
       entity:

@@ -69,9 +69,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -88,9 +85,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_display_css_classes:
                     -
                       value: 'hx-it-content-project-manufacturing-the-problem-the-work-the-result-i2 pb-sl-widget pb-sl-widget--spec'
@@ -120,9 +114,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_corporate:corporate-one-plan-cac3b3'
@@ -198,9 +189,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_display_css_classes:
             -
               value: 'pb-sl-widget pb-sl-widget--compare hx-sc-facts-widget-compare'
@@ -240,9 +228,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -259,9 +244,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_corporate:corporate-calderwick-before-40dd5f'
@@ -290,9 +272,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_corporate:corporate-calderwick-after-5fce78'
@@ -368,9 +347,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_card_left:
             -
               entity:
@@ -387,9 +363,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<blockquote><p>One weekly plan for fourteen plants. The line managers own it, which is why it has not turned back into fourteen plans.</p></blockquote><p>Anneke Visser, Operations Director, Calderwick Manufacturing</p>'
@@ -428,9 +401,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_image_link_new_tab:
                     -
                       value: false
@@ -467,9 +437,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2>Eight months, start to finish</h2>'
@@ -495,9 +462,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: "<ol><li>November 2025<p>The two-hour diagnostic. Three people from Calderwick bring last quarter's output figures from three plants.</p></li><li>January 2026<p>One measure of equipment effectiveness is agreed, and two pilot plants report it the same way.</p></li><li>April 2026<p>All fourteen plants meet each week on one plan for sales, stock and production.</p></li><li>June 2026<p>The line managers run the weekly plan alone, while we watch from the back of the room.</p></li></ol>"
@@ -523,9 +487,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_title:
             -
               value: 'More client results'
@@ -558,9 +519,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p><a href="/apex-case-studies">All case studies</a></p>'
@@ -586,9 +544,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: "<p>Bring one plant's last quarter of figures to a 30-minute call with Tomasz Wilk, who leads the sector from Warsaw.</p>"
@@ -627,4 +582,4 @@ default:
       entity: 9fff47de-3d7e-5bb9-8680-e34950652c5b
   field_meta_tags:
     -
-      value: '{"description":"Fourteen Calderwick plants now plan sales, stock and production together every week, and get 22 percent more from the same equipment.","title":"Calderwick Manufacturing: 22 percent more from the same equipment"}'
+      value: '{"description":"Fourteen Calderwick plants now plan sales, stock and production together every week, and get 22 percent more from the same equipment.","title":"Calderwick Manufacturing: 22 percent more output"}'

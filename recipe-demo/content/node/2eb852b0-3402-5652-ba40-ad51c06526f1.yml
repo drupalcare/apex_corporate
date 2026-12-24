@@ -70,9 +70,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -89,9 +86,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_title:
                     -
                       value: 'On this page'
@@ -123,9 +117,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_link_section_url:
                             -
                               uri: 'internal:#what-it-measures'
@@ -149,9 +140,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_link_section_url:
                             -
                               uri: 'internal:#how-it-was-made'
@@ -175,9 +163,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_link_section_url:
                             -
                               uri: 'internal:#how-to-use-it'
@@ -201,9 +186,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_link_section_url:
                             -
                               uri: 'internal:#download'
@@ -228,9 +210,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<h2 id="what-it-measures">What it measures</h2><p>Working capital is the money tied up between paying for goods and being paid for them. The benchmark looks at its three parts: inventory, receivables and payables. It gives each part for 240 manufacturers in 9 countries, so you can see which part holds you back.</p>'
@@ -256,9 +235,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_corporate:corporate-benchmark-method-162210'
@@ -286,9 +262,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<h2 id="how-it-was-made">How it was made</h2><p>Each manufacturer answered the same questionnaire, and we checked every answer with the person who gave it. The questionnaire and the method are published with the report. No company is named.</p>'
@@ -314,9 +287,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<h2 id="how-to-use-it">How to use it</h2><p>Start with your own three figures. Find the manufacturers like you, and read where yours sit. A gap in one part is a question for the team who owns that part. Verrier Chemical used the same comparison before rewriting its inventory policy.</p><p>If your sector is not a manufacturer, our benchmark study runs the same method for your sector.</p>'
@@ -342,9 +312,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<h2 id="download">Download</h2><p>The report is a PDF. The questionnaire is part of it, so your own team can run it before you read the results.</p>'
@@ -418,9 +385,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_grid_body:
             -
               entity:
@@ -437,9 +401,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>manufacturers in the benchmark</p>'
@@ -474,9 +435,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>countries they work in</p>'
@@ -511,9 +469,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>parts of working capital: inventory, receivables and payables</p>'
@@ -563,9 +518,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p><a href="/resources/working-capital-benchmark-2026">Download the report (PDF)</a></p>'
@@ -591,9 +543,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_title:
             -
               value: 'Keep reading'
@@ -626,9 +575,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -645,9 +591,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<h2>The Operating Brief</h2><p>One email a month: one benchmark, one client story and one change in regulation, written for finance and operations leaders.</p><p>Subscribe</p>'
@@ -674,9 +617,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_webform:
                     -
                       target_id: fw_newsletter
@@ -744,4 +684,4 @@ default:
       entity: 9fff47de-3d7e-5bb9-8680-e34950652c5b
   field_meta_tags:
     -
-      value: '{"description":"Inventory, receivables and payables for 240 manufacturers in 9 countries, with the method behind them. Read what it covers and download the report."}'
+      value: '{"description":"Inventory, receivables and payables for 240 manufacturers in 9 countries, with the method behind them. Read what it covers and download the report.","title":"The 2026 Industrial Working Capital Benchmark"}'

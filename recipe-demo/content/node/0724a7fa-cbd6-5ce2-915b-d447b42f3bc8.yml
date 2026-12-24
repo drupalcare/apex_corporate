@@ -84,9 +84,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>April 21, 2026.</p><h2>Place</h2><p>London, our head office.</p><h2>Contact</h2><p>Helena Vasquez, partner, for press questions.</p><p><a href="/leadership/helena-vasquez">Contact Helena</a></p><h2>Topic</h2><p>Sustainability and ESG at APEX Corporate.</p><p><a href="/sustainability-esg">Sustainability and ESG</a></p>'
@@ -130,9 +127,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Two more from this year, and the next webinar.</p>'
@@ -164,9 +158,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_views:
             -
               target_id: fw_rows_more_announcements_2
@@ -193,9 +184,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p><a href="/apex-announcements">All announcements</a></p>'
@@ -226,4 +214,4 @@ default:
       entity: f5aca311-a823-5d16-88f6-b9544c7dc76e
   field_meta_tags:
     -
-      value: '{"description":"APEX Corporate reports Scope 1 and 2 emissions down 62 percent against its 2019 baseline across 14 offices, and says what is left to do.","title":"Scope 1 and 2 emissions down 62 percent against the 2019 baseline"}'
+      value: '{"description":"APEX Corporate reports Scope 1 and 2 emissions down 62 percent against its 2019 baseline across 14 offices, and says what is left to do.","title":"Scope 1 and 2 emissions down 62 percent since 2019"}'
