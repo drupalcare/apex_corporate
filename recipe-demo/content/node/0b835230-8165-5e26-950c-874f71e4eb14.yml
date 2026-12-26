@@ -43,5 +43,5 @@ default:
       entity: c0daaa82-2847-57e5-8f2e-299da8dd472f
   fw_row_text:
     -
-      value: '<p><strong>Article.</strong> Which data points need a source system, which can stay in a spreadsheet, and who signs each one.</p><p><a href="/insights/csrd-finance-systems">Read the article</a></p>'
+      value: '<p><strong>Article.</strong> Which data points need a source system, which can stay in a spreadsheet, and who signs each one.</p><p><a href="/insights/csrd-finance-systems">Read the CSRD article</a></p>'
       format: fw_basic

@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: c78a8bed-9bee-428a-b72c-330de147f2c7
+  default_langcode: und
+default:
+  path:
+    -
+      value: /webform/fw_request_a_proposal_submit_an/submissions
+  alias:
+    -
+      value: /form/fw-request-a-proposal-submit-an/submissions
+  status:
+    -
+      value: true

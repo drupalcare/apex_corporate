@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: 45398bf3-94e3-4f5f-9f34-a18e509710fb
+  default_langcode: en
+default:
+  path:
+    -
+      value: /webform/contact/confirmation
+  alias:
+    -
+      value: /form/contact/confirmation
+  status:
+    -
+      value: true

@@ -43,5 +43,5 @@ default:
       entity: 4f4c4ae0-3250-5377-8baf-46709a6c77e7
   fw_row_text:
     -
-      value: '<p><strong>Article.</strong> Why agreeing on the cost of an outage hour took longer than building the model that uses it.</p><p><a href="/insights/cost-per-outage-hour">Read the article</a></p>'
+      value: '<p><strong>Article.</strong> Why agreeing on the cost of an outage hour took longer than building the model that uses it.</p><p><a href="/insights/cost-per-outage-hour">Read the outage-cost article</a></p>'
       format: fw_basic

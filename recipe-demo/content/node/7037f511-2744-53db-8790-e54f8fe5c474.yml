@@ -20,7 +20,7 @@ default:
       target_id: 1
   title:
     -
-      value: 'Halden Group: 11 days to 4'
+      value: 'Halden Group: 11 days to 4 (Sample)'
   created:
     -
       value: 1796130000
@@ -69,9 +69,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -88,9 +85,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<h2>How Halden Group closed faster</h2>'
@@ -116,9 +110,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_display_css_classes:
                     -
                       value: 'hx-it-content-project-halden-rows-story-i2 pb-sl-widget pb-sl-widget--spec'
@@ -148,9 +139,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_corporate:corporate-close-steps-3da650'
@@ -226,9 +214,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_display_css_classes:
             -
               value: 'pb-sl-widget pb-sl-widget--compare hx-sc-facts-widget-compare'
@@ -268,9 +253,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -287,9 +269,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_corporate:corporate-close-before-fab179'
@@ -318,9 +297,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_corporate:corporate-close-after-4d71af'
@@ -396,9 +372,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_card_left:
             -
               entity:
@@ -415,9 +388,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>We had three consultancies tell us what good looked like. APEX Corporate was the only one that stayed until my controllers could run the close without them.</p><p><strong>Ingrid Halden</strong> Group Chief Financial Officer, Halden Group</p>'
@@ -456,9 +426,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_image_link_new_tab:
                     -
                       value: false
@@ -484,9 +451,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>The people who run the close designed the calendar, so nobody had to be persuaded to keep it.</p><p>When a step slips, its owner sees it the same morning, not at the end of the month.</p><p><a href="/apex-testimonials">What other clients say</a></p>'
@@ -536,9 +500,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>From the first meeting to the first four-day close.</p>'
@@ -570,9 +531,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<ol><li>September 2024<p>The two-hour diagnostic. Three people from Halden Group bring last quarter’s numbers and see where eleven days go.</p></li><li>November 2024<p>Every journal is traced for one full month. The list of 340 is sorted into keep, change and remove.</p></li><li>February 2025<p>One close calendar goes live. Reconciliation moves to every working day, and each journal has an owner.</p></li><li>April 2025<p>The first four-day close. The controllers run it themselves, and we watch from the back of the room.</p></li></ol>'
@@ -598,9 +556,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Three more programs, each with its number.</p>'
@@ -638,9 +593,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_views:
             -
               target_id: fw_cards_more_cases
@@ -667,9 +619,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Bring last quarter’s calendar to a two-hour diagnostic. You leave with a written point of view within ten working days.</p>'

@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: bab2dbd3-1a51-4cd6-b53d-6993b0d08d05
+  default_langcode: und
+default:
+  path:
+    -
+      value: /webform/fw_register/submissions
+  alias:
+    -
+      value: /form/fw-register/submissions
+  status:
+    -
+      value: true

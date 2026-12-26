@@ -20,7 +20,7 @@ default:
       target_id: 1
   title:
     -
-      value: 'Verrier Chemical: 12.4 million dollars of working capital released'
+      value: 'Verrier Chemical: 12.4 million dollars of working capital released (Sample)'
   created:
     -
       value: 1796119200
@@ -69,9 +69,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -88,9 +85,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_display_css_classes:
                     -
                       value: 'hx-it-content-project-verrier-chemical-the-problem-the-work-the-result-i2 pb-sl-widget pb-sl-widget--spec'
@@ -120,9 +114,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_corporate:corporate-benchmark-c8ecb7'
@@ -198,9 +189,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_display_css_classes:
             -
               value: 'pb-sl-widget pb-sl-widget--compare hx-sc-facts-widget-compare'
@@ -240,9 +228,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -259,9 +244,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_corporate:corporate-verrier-before-f08b2c'
@@ -290,9 +272,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_corporate:corporate-verrier-after-55a2d0'
@@ -368,9 +347,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_card_left:
             -
               entity:
@@ -387,9 +363,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<blockquote><p>The stock rules were old and nobody had questioned them. The new policy released cash, and the plants did not change.</p></blockquote><p>Joseph Adeyemi, Treasurer, Verrier Chemical</p>'
@@ -428,9 +401,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_image_link_new_tab:
                     -
                       value: false
@@ -467,9 +437,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2>Eight months, start to finish</h2>'
@@ -495,9 +462,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: "<ol><li>October 2025<p>The two-hour diagnostic. Three people from Verrier bring last quarter's stock and cash figures.</p></li><li>December 2025<p>Verrier's figures are set beside our benchmark data, and the stock families with the widest gap are listed.</p></li><li>February 2026<p>The new inventory policy goes live, one product family at a time.</p></li><li>May 2026<p>The released working capital is counted by Verrier's own finance team and agreed.</p></li></ol>"
@@ -523,9 +487,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_title:
             -
               value: 'More client results'
@@ -558,9 +519,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p><a href="/apex-case-studies">All case studies</a></p>'
@@ -586,9 +544,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Bring your safety stock list to a 30-minute call with Priya Raman, who leads the sector from Singapore.</p>'

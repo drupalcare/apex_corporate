@@ -43,5 +43,5 @@ default:
       entity: c0daaa82-2847-57e5-8f2e-299da8dd472f
   fw_row_text:
     -
-      value: '<p><strong>Article.</strong> Reconcile daily, lock the calendar and give every journal an owner. The article shows the order.</p><p><a href="/insights/erp-close-cycle-target">Read the article</a></p>'
+      value: '<p><strong>Article.</strong> Reconcile daily, lock the calendar and give every journal an owner. The article shows the order.</p><p><a href="/insights/erp-close-cycle-target">Read the close-cycle article</a></p>'
       format: fw_basic
