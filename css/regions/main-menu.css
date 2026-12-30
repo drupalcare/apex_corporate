@@ -5,7 +5,7 @@
 
 @layer apex.subtheme {
   .hx-sc-main-menu.apex-menu {
-    --apex-menu-padding-inline: 0;
+    --apex-menu-padding-inline: var(--apex-px6);
     --apex-menu-gap: calc(var(--apex-px12) + var(--apex-border-thin));
     --apex-menu-toggler-size: var(--apex-px24);
     --apex-menu-toggler-icon-size: var(--apex-px16);
@@ -15,6 +15,10 @@
     border-width: 0 0 var(--apex-px2);
     border-style: solid;
     font-weight: var(--apex-font-medium);
+  }
+
+  .hx-sc-main-menu .apex-menu__toggler {
+    padding-inline: 0;
   }
 
   .hx-sc-main-menu [aria-current="page"],
@@ -47,7 +51,7 @@
 
     .hx-sc-main-menu .apex-menu__menubar {
       justify-content: flex-end;
-      gap: calc(var(--apex-px12) + var(--apex-border-thin));
+      gap: calc(var(--apex-px12) + var(--apex-border-thin)) 0;
     }
   }
 
