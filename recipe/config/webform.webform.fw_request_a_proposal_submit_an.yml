@@ -56,7 +56,7 @@ elements: |-
     '#required': true
   note:
     '#type': webform_markup
-    '#markup': '<p>Demo form: nothing is sent or kept. Read the <a href="https://flashwebcenter.com/privacy-policy">privacy policy</a>.</p>'
+    '#markup': '<p>Demo form: nothing is sent or kept.</p>'
   actions:
     '#type': webform_actions
     '#submit__label': Send

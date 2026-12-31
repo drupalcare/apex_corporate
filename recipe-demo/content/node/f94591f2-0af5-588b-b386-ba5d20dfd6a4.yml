@@ -107,7 +107,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<p>A real theme, an invented firm</p><h1>About this design</h1><p>This is a demo of the APEX Corporate theme for Drupal. The consulting firm, its people and results are invented. Nothing here is an offer, and no form sends or keeps your data.</p><p>We wrote a whole firm instead of filler text, so you can see how the theme holds long articles, case studies, office lists and forms. Good pages to start with are <a href="/">Home</a>, <a href="/case-studies/halden-group">a case study</a> and <a href="/industries/energy-and-utilities">an industry page</a>.</p><p>The theme was made by <a href="https://flashwebcenter.com/">Flash Web Center</a>, which builds Drupal sites like this.</p>'
+                      value: '<p>A real theme, an invented firm</p><h1>About this design</h1><p>This is a demo of the APEX Corporate theme for Drupal. The consulting firm, its people and results are invented. Nothing here is an offer, and no form sends or keeps your data.</p><p>We wrote a whole firm instead of filler text, so you can see how the theme holds long articles, case studies, office lists and forms. Good pages to start with are <a href="/">Home</a>, <a href="/case-studies/halden-group">a case study</a> and <a href="/industries/energy-and-utilities">an industry page</a>.</p><p>The theme was made by <a href="https://flashwebcenter.com/" rel="nofollow">Flash Web Center</a>, which builds Drupal sites like this.</p>'
                       format: fw_full
                   pb_content_link:
                     -

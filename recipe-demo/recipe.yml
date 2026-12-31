@@ -32,6 +32,102 @@ install:
 config:
   strict: true
   actions:
+    block.block.apex_corporate_page_title:
+      setProperties:
+        visibility:
+          request_path:
+            id: request_path
+            negate: true
+            pages: |-
+              <front>
+              /about-this-design
+              /about-us
+              /announcements/emissions-down-62-percent
+              /announcements/utility-outage-economics-report-2026
+              /announcements/working-capital-benchmark-2026
+              /apex-announcements
+              /apex-articles
+              /apex-case-studies
+              /apex-resources
+              /apex-testimonials
+              /careers
+              /case-studies-index
+              /case-studies/calderwick-manufacturing
+              /case-studies/halden-group
+              /case-studies/merrowdale-utilities
+              /case-studies/verrier-chemical
+              /case-studies/wrenlow-financial
+              /contact-talk-to-sales
+              /events-and-webinars-index
+              /events/csrd-finance-systems-webinar
+              /events/securing-plant-control-networks
+              /events/working-capital-benchmark-walk-through
+              /faq
+              /industries-index
+              /industries/chemicals-and-process
+              /industries/energy-and-utilities
+              /industries/financial-services
+              /industries/healthcare-and-life-sciences
+              /industries/logistics-and-transport
+              /industries/manufacturing-and-industrials
+              /insights-resource-library
+              /insights/cost-per-outage-hour
+              /insights/csrd-finance-systems
+              /insights/erp-close-cycle-target
+              /investor-relations
+              /leadership-our-people
+              /leadership/helena-vasquez
+              /newsroom-press-releases
+              /offices-locations
+              /partners-and-alliances
+              /request-a-proposal-submit-an
+              /resources/utility-outage-economics-2026
+              /resources/working-capital-benchmark-2026
+              /search
+              /sitemap
+              /solutions-index
+              /solutions/90-day-check-in
+              /solutions/benchmark-study
+              /solutions/change-and-workforce-transformation
+              /solutions/cloud-and-erp-modernization
+              /solutions/cybersecurity-and-risk
+              /solutions/data-and-ai-engineering
+              /solutions/finance-transformation
+              /solutions/supply-chain-and-operations
+              /solutions/two-hour-diagnostic
+              /sustainability-esg
+              /user/login
+    metatag.metatag_defaults.front:
+      setProperties:
+        tags.robots: 'noindex, follow'
+        tags.title: 'Drupal Corporate Theme Demo | APEX Corporate'
+    metatag.metatag_defaults.global:
+      setProperties:
+        tags.robots: 'noindex, follow'
+        tags.description: 'APEX Corporate: an introduction to the site, its pages and how to get in touch.'
+        tags.og_image: '[site:url]themes/contrib/apex_corporate/images/social-card.png'
+        tags.twitter_cards_image: '[site:url]themes/contrib/apex_corporate/images/social-card.png'
+    simple_sitemap.bundle_settings.default.node.apex_announcement:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_article:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_case_study:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_event:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_person:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_resource:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.pb_content:
+      simpleConfigUpdate:
+        index: false
     views.view.apex_vl_announcement:
       setProperties:
         display.page_card.display_options.display_extenders.metatag_display_extender.metatags.description: 'Announcement (card layout) on the APEX Corporate site: browse the full list and open any entry to read it in full.'
